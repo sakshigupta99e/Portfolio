@@ -15,12 +15,14 @@
 .sp-text{margin:0;font-size:20px;line-height:1.6;letter-spacing:.5px;color:#5e5e5e}
 .sp-by{display:flex;flex-direction:column;gap:13px;font-family:var(--serif);font-size:18px;color:#202020}
 .sp-by p{margin:0}
-.sp-arrow{position:absolute;top:50%;width:48px;height:48px;margin-top:-24px;padding:0;border:0;border-radius:4px;background:none;cursor:pointer;z-index:2;transition:opacity .2s,transform .2s}
-.sp-arrow img{display:block;width:48px;height:48px}
+.sp-arrow{position:absolute;top:50%;display:grid;place-items:center;width:52px;height:52px;margin-top:-26px;padding:0;border:0;border-radius:50%;background:#f3e4ec;cursor:pointer;z-index:2;transition:transform .2s}
+.sp-arrow img{display:block;width:28px;height:28px;transition:opacity .2s}
 .sp-arrow.prev{left:-43px}.sp-arrow.prev img{transform:scaleX(-1)}
 .sp-arrow.next{right:-44px}
 .sp-arrow:hover{transform:scale(1.06)}
-.sp-arrow:disabled{opacity:.3;cursor:default;transform:none}
+.sp-arrow:disabled{cursor:default;transform:none}
+/* The circle keeps its colour when disabled; only the chevron fades */
+.sp-arrow:disabled img{opacity:.3}
 .sp-arrow:focus-visible{outline:2px solid #3c79d1;outline-offset:2px}
 .sp-dots{display:flex;justify-content:center;gap:16px;margin-top:40px}
 .sp-dot{width:10px;height:10px;padding:0;border:0;border-radius:2px;background:#aaa6a6;cursor:pointer;position:relative;transition:background .25s}
