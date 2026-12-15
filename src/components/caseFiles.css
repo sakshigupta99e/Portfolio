@@ -14,8 +14,6 @@
 .cf-card:hover .cf-face{box-shadow:0 30px 60px -30px rgba(0,0,0,.35)}
 .dark .cf-face{color:#fff;--chip:#fff;--btn-line:rgba(243,243,243,.47);--btn-hover:rgba(255,255,255,.12)}
 .light .cf-face{color:#202020;--chip:#202020;--btn-line:rgba(136,136,136,.47);--btn-hover:rgba(0,0,0,.06)}
-.cf-glare{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .4s;background:radial-gradient(420px circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.14),transparent 60%)}
-.cf-card:hover .cf-glare{opacity:1}
 .cf-top{display:flex;flex-direction:column;gap:24px;align-items:flex-start}
 .cf-tags{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
 .cf-tags li{border:1px solid var(--chip);border-radius:4px;padding:.5px 4px;font:400 11px/16.5px var(--mono);letter-spacing:.72px;text-transform:uppercase}

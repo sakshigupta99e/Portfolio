@@ -29,8 +29,6 @@ function Card({ c, index }: { c: CaseFile; index: number }) {
     const x = (e.clientX - b.left) / b.width - 0.5
     const y = (e.clientY - b.top) / b.height - 0.5
     setTilt(`${-y * 4}deg`, `${x * 5}deg`)
-    el.style.setProperty('--gx', `${(x + 0.5) * 100}%`)
-    el.style.setProperty('--gy', `${(y + 0.5) * 100}%`)
   }
 
   const flip = (to: boolean) => {
@@ -51,7 +49,6 @@ function Card({ c, index }: { c: CaseFile; index: number }) {
         <div className={`cf-inner ${flipped ? 'is-flipped' : ''}`}>
           {/* front */}
           <div className="cf-face cf-front" aria-hidden={flipped}>
-            <span className="cf-glare" />
             <div className="cf-top">
               <ul className="cf-tags">{c.tags.map((t) => <li key={t}>{t}</li>)}</ul>
               {c.logo &&
