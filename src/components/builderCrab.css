@@ -1,0 +1,14 @@
+/* Sits on the top edge of the selection box, towards its right end,
+   so its tools land just inside the top-right handle. */
+.builder-crab {
+  position: absolute;
+  right: -2px;
+  bottom: calc(100% - 1px);
+  width: 140px;
+  height: 82px;
+  pointer-events: none;
+  filter: drop-shadow(0 3px 2px rgba(31, 31, 31, 0.12));
+}
+@media (max-width: 640px) {
+  .builder-crab { width: 60px; height: 35px; }
+}
