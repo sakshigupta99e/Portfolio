@@ -8,10 +8,10 @@
 .sp-quote img{position:absolute;width:139px;height:129px}
 .sp-quote img:first-child{left:5px;top:0}.sp-quote img:last-child{left:0;top:4px}
 .sp-stage{position:relative;margin-top:18px}
-.sp-track{display:flex;align-items:flex-start;gap:50px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;overscroll-behavior-x:contain}
+.sp-track{display:flex;align-items:stretch;gap:50px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;overscroll-behavior-x:contain}
 .sp-track::-webkit-scrollbar{display:none}
 .sp-track:focus-visible{outline:2px solid #3c79d1;outline-offset:4px}
-.sp-card{flex:0 0 min(660px,100%);display:flex;flex-direction:column;justify-content:flex-start;align-items:center;gap:28px;padding:28px;border:1px solid #e4d7e2;border-radius:10px;text-align:center;scroll-snap-align:start}
+.sp-card{flex:0 0 min(660px,100%);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:28px;padding:28px;border:1px solid #e4d7e2;border-radius:10px;text-align:center;scroll-snap-align:start}
 .sp-text{margin:0;font-size:20px;line-height:1.6;letter-spacing:.5px;color:#5e5e5e}
 .sp-by{display:flex;flex-direction:column;gap:13px;font-family:var(--serif);font-size:18px;color:#202020}
 .sp-by p{margin:0}
