@@ -1,0 +1,26 @@
+/* Three beliefs (Figma 11:1105) */
+.bf{background:#fff;padding-bottom:120px;--mono:'JetBrains Mono',ui-monospace,monospace;font-family:var(--sans);color:#202020}
+.bf *{box-sizing:border-box}
+.bf-head{padding:52px 0 0;display:flex;flex-direction:column;gap:15px;min-height:186px}
+.bf-eyebrow{margin:0;font:400 12px/18px var(--mono);letter-spacing:.72px;color:#777}
+.bf-heading{margin:0;font-weight:600;font-size:49px;line-height:52.92px;letter-spacing:-2.695px}
+.bf-heading em{font-family:var(--serif);font-weight:400;font-style:italic;letter-spacing:-2px}
+.bf-list{list-style:none;margin:0;padding:0;display:grid;gap:60px}
+.bf-row{border-top:1px solid #8c8c8c;display:grid;grid-template-columns:minmax(0,413fr) minmax(0,691fr);align-items:center;gap:40px;padding:40px 0 0;min-height:415px}
+.bf-row.flip{grid-template-columns:minmax(0,640fr) minmax(0,342fr);gap:80px}
+.bf-row.flip .bf-text{order:2}
+.bf-num{margin:0;font-family:var(--serif);font-style:italic;font-weight:400;font-size:99px;line-height:110.88px}
+.bf-title{margin:13px 0 0;font-weight:600;font-size:29px;line-height:31.32px;letter-spacing:-1.595px;max-width:342px}
+.bf-row:first-child .bf-title{max-width:300px}
+.bf-media{position:relative;width:100%;aspect-ratio:var(--ar);background:var(--bg,#f9f9f8);overflow:hidden;justify-self:end}
+.bf-row.flip .bf-media{justify-self:start}
+.bf-media img,.bf-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:900px){
+  .bf-row,.bf-row.flip{grid-template-columns:1fr;gap:28px;padding-top:32px;min-height:0}
+  .bf-row.flip .bf-text{order:0}
+  .bf-media,.bf-row.flip .bf-media{justify-self:stretch}
+  .bf-num{font-size:72px;line-height:80px}
+  .bf-title{font-size:24px;line-height:28px}
+  .bf-list{gap:48px}
+}
+@media (max-width:760px){.bf-heading{font-size:38px;line-height:44px;letter-spacing:-1.8px}}

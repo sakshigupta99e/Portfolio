@@ -1,0 +1,14 @@
+/* Sky behind the hero: a soft white glow from the top, fading out over the last 170px
+   so the hero melts into the next section. */
+.hero-space {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+  background: radial-gradient(120% 90% at 50% -12%, #ffffff 0%, #f4f6f8 50%, #eceef1 100%);
+  -webkit-mask-image: linear-gradient(#000 calc(100% - 170px), transparent);
+  mask-image: linear-gradient(#000 calc(100% - 170px), transparent);
+}

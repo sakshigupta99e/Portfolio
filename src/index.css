@@ -1,0 +1,14 @@
+/* Global tokens, reset and layout container */
+:root{--ink:#424141;--ink-soft:#666;--black:#000;--plum:#8f4e60;--plum-deep:#69375d;--mint-bg:#f0fff0;--mint-ink:#0e770c;--select-fill:#b8c6e580;--select-line:#3c79d1;--highlight:#fbf289;--redline:#e83e3e;--hero-gradient:linear-gradient(180deg, #fc0b781a 18%, #f867a103 84%);--sans:"Inter", "Helvetica Neue", Arial, sans-serif;--serif:"Libre Baskerville", Baskerville, Georgia, serif;--container:1120px;--mono:"JetBrains Mono",ui-monospace,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-font-smoothing:antialiased}
+body{font-family:var(--sans);color:var(--black);background:#f4f4f4}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;background:0 0;border:0}
+@media (prefers-reduced-motion:reduce){*,:before,:after{transition-duration:.001ms!important;animation-duration:.001ms!important;animation-iteration-count:1!important}
+}
+.container{width:100%;max-width:1640px;margin-inline:auto;padding-inline:100px}
+@media (width<=900px){.container{padding-inline:40px}
+}
+@media (width<=640px){.container{padding-inline:24px}
+}
