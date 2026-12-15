@@ -1,5 +1,5 @@
 import { motion, type Variants } from 'framer-motion'
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { hero as Q } from '../hero'
 import HeroSpace from './HeroSpace'
 import BuilderCrab from './BuilderCrab'
@@ -12,12 +12,39 @@ const line: Variants = {
   show: (i: number) => ({ opacity: 1, y: 0, transition: { duration: 0.7, ease, delay: 0.15 + i * 0.09 } }),
 }
 
-/** The "INTERFACE · surface" tag: click or press Enter to cycle design tokens. */
+/** The "INTERFACE · surface" tag: cycles through design tokens by itself every 3 seconds.
+ *  It holds still while the pointer is over it, and for visitors who turn off motion. */
+const TOKEN_GAP_MS = 3000
+const TOKEN_FADE_MS = 250
+
 function useTokens() {
   const [i, setI] = useState(0)
-  const t = Q.tokens[i]
-  const next = () => setI((n) => (n + 1) % Q.tokens.length)
-  return { t, next }
+  const [swapping, setSwapping] = useState(false)
+  const [paused, setPaused] = useState(false)
+  const [still, setStill] = useState(() => window.matchMedia('(prefers-reduced-motion: reduce)').matches)
+
+  useEffect(() => {
+    const mq = window.matchMedia('(prefers-reduced-motion: reduce)')
+    const onChange = () => setStill(mq.matches)
+    mq.addEventListener('change', onChange)
+    return () => mq.removeEventListener('change', onChange)
+  }, [])
+
+  useEffect(() => {
+    if (still || paused) return
+    let fade = 0
+    const tick = window.setInterval(() => {
+      if (document.hidden) return
+      setSwapping(true) // the label fades out, changes, then fades back in
+      fade = window.setTimeout(() => {
+        setI((n) => (n + 1) % Q.tokens.length)
+        setSwapping(false)
+      }, TOKEN_FADE_MS)
+    }, TOKEN_GAP_MS)
+    return () => { window.clearInterval(tick); window.clearTimeout(fade) }
+  }, [still, paused])
+
+  return { t: Q.tokens[i], swapping, setPaused }
 }
 
 /** Viewfinder frame: REC dot, pulsing play button, and the video once it exists. */
@@ -69,7 +96,7 @@ function Media() {
 
 export default function Hero() {
   const h = Q.headline
-  const { t, next } = useTokens()
+  const { t, swapping, setPaused } = useTokens()
 
   return (
     <section className="hero">
@@ -91,18 +118,13 @@ export default function Hero() {
       <div className="container hero-grid">
         <div className="hero-copy">
           <motion.span
-            className="tag"
+            className={`tag${swapping ? ' tok-swap' : ''}`}
             variants={line}
             initial="hidden"
             animate="show"
             custom={0}
-            role="button"
-            tabIndex={0}
-            aria-label={`Design token: ${t.a}, ${t.b}. Activate to show the next token.`}
-            onClick={next}
-            onKeyDown={(e) => {
-              if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); next() }
-            }}
+            onMouseEnter={() => setPaused(true)}
+            onMouseLeave={() => setPaused(false)}
           >
             <span className="tag-swatch" style={{ background: t.swatch }} />
             <span className="tag-a">{t.a}</span>
@@ -157,16 +179,8 @@ export default function Hero() {
 
           <motion.p className="sub" variants={line} initial="hidden" animate="show" custom={5}>{Q.sub}</motion.p>
 
-          <motion.div
-            className="redline"
-            aria-hidden="true"
-            initial={{ opacity: 0, scaleY: 0 }}
-            animate={{ opacity: 1, scaleY: 1 }}
-            transition={{ delay: 2.1, duration: 0.5, ease }}
-          >
-            <span className="redline-bar" />
-            <span className="redline-num">36</span>
-          </motion.div>
+          {/* keeps the 36px gap from the Figma spacing marker */}
+          <div className="cta-gap" aria-hidden="true" />
 
           <motion.div className="ctas" variants={line} initial="hidden" animate="show" custom={6}>
             <a href={Q.ctaPrimary.href} className="btn btn-primary">

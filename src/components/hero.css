@@ -36,13 +36,7 @@ to{opacity:0;transform:scale(2.6)}
 .marker-ink{background:var(--highlight);transform-origin:0;border-radius:2px;position:absolute;inset:2px 0 -2px}
 .marker-word{font-family:var(--serif);font-style:italic;font-weight:400;position:relative}
 .sub{max-width:589px;color:var(--ink-soft);margin-top:17px;font-size:16px;line-height:1.5}
-.redline{transform-origin:top;width:37px;height:36px;margin-left:2px;position:relative}
-.redline-bar{background:var(--redline);width:1px;position:absolute;top:0;bottom:0;left:14px}
-.redline-bar:before,.redline-bar:after{content:"";background:var(--redline);width:30px;height:1px;position:absolute;left:-14px}
-.redline-bar:before{top:0}
-.redline-bar:after{bottom:0}
-.redline:before{content:"";background:#e83e3e14;width:30px;position:absolute;top:0;bottom:0;left:0}
-.redline-num{color:var(--redline);font-size:9px;position:absolute;top:50%;left:34px;transform:translateY(-50%)}
+.cta-gap{height:36px}
 .ctas{flex-wrap:wrap;gap:37px;display:flex}
 .btn{border-radius:8px;align-items:center;gap:12px;padding:16px 19px;font-size:16px;font-weight:600;transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s,background .25s;display:inline-flex}
 .btn-primary{background:var(--plum);color:#fff}
@@ -126,15 +120,11 @@ to{opacity:0;transform:scale(2.6)}
 .vf-playing .vf-overlay { display: none; }
 .media-inner video { z-index: 2; }
 
-/* ---------- Inspectable tag ---------- */
-.hero .tag {
-  cursor: pointer; user-select: none; border: 1px solid transparent; margin: -1px;
-  transition: border-color .2s, transform .2s cubic-bezier(.22,1,.36,1), box-shadow .2s;
-}
-.hero .tag:hover { border-color: #d6d6d6; transform: translateY(-1px) !important; box-shadow: 0 3px 8px -4px rgba(0,0,0,.18); }
-.hero .tag:focus-visible { outline: 2px solid #3c79d1; outline-offset: 2px; }
-.hero .tag-swatch { transition: background-color .4s; }
-.hero .greeting-name { transition: color .4s; }
+/* ---------- Design-token tag: cycles by itself every 3s ---------- */
+.hero .tag-a, .hero .tag-b { transition: opacity .25s ease; }
+.hero .tag.tok-swap .tag-a, .hero .tag.tok-swap .tag-b { opacity: 0; }
+.hero .tag-swatch { transition: background-color .6s ease; }
+.hero .greeting-name { transition: color .6s ease; }
 .hero .greeting-name.tok-plum { color: #8f4e60; }
 .hero .greeting-name.tok-italic { font-family: 'Libre Baskerville', Georgia, serif; font-style: italic; }
 .hero .greeting-name.tok-blue { color: #3c79d1; }

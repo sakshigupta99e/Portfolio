@@ -16,7 +16,7 @@ export const hero = {
   photo: '', // put your photo in public/ and set e.g. '/photo.jpg'
   video: '', // set to the 60-second video file once it exists, e.g. '/hello.mp4'
   videoCaption: 'A 60 second hello',
-  // Clicking the tag cycles through these design tokens and restyles your name.
+  // The tag cycles through these design tokens every 3 seconds and restyles your name.
   tokens: [
     { a: 'Interface', b: 'surface', swatch: '#ffffff', cls: '' },
     { a: 'Colour', b: 'plum-600', swatch: '#8f4e60', cls: 'tok-plum' },
