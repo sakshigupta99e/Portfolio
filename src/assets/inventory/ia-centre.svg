@@ -1,0 +1,591 @@
+<svg width="1260" height="1296" viewBox="70 1404 1260 1296" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 1984077833">
+<rect width="1400" height="2748" fill="#F5F5F5"/>
+<g id="Frame 1707486488" filter="url(#filter0_d_3905_47801)">
+<rect x="70" y="150" width="1260" height="1204" rx="37.0328" fill="white" shape-rendering="crispEdges"/>
+<g id="Group 1707484358">
+<g id="Line 781">
+<path id="Line 777" d="M798.558 403.883L798.058 403.883L798.058 443.907L798.558 443.907L799.058 443.907L799.058 403.883L798.558 403.883ZM798.204 444.26C798.399 444.455 798.716 444.455 798.911 444.26L802.093 441.078C802.288 440.883 802.288 440.566 802.093 440.371C801.898 440.176 801.581 440.176 801.386 440.371L798.558 443.2L795.729 440.371C795.534 440.176 795.217 440.176 795.022 440.371C794.827 440.566 794.827 440.883 795.022 441.078L798.204 444.26Z" fill="#C4C4C4"/>
+</g>
+<g id="Line 777_2">
+<path id="Line 777_3" transform="translate(-4.816 22.8)" d="M803.558 669.883L803.058 669.883L803.058 709.907L803.558 709.907L804.058 709.907L804.058 669.883L803.558 669.883ZM803.204 710.26C803.399 710.455 803.716 710.455 803.911 710.26L807.093 707.078C807.288 706.883 807.288 706.566 807.093 706.371C806.898 706.176 806.581 706.176 806.386 706.371L803.558 709.2L800.729 706.371C800.534 706.176 800.217 706.176 800.022 706.371C799.827 706.566 799.827 706.883 800.022 707.078L803.204 710.26Z" fill="#C4C4C4"/>
+</g>
+<g id="Frame 1707483187">
+<g id="Frame 1707483146">
+<rect x="521.129" y="187.197" width="403.549" height="48.5164" rx="7.40655" fill="#F0F3FF"/>
+<text id="Inventory Management (National)" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="20" font-weight="500" letter-spacing="0em"><tspan x="549.329" y="218.455">Inventory Management (National)</tspan></text>
+</g>
+<line id="Line 459" x1="723.366" y1="239.417" x2="723.366" y2="306.417" stroke-width="0.925819" stroke="#C4C4C4"/>
+</g>
+<line id="Line 460" x1="1211" y1="306.28" x2="191" y2="306.28" stroke-width="0.925819" stroke="#C4C4C4"/>
+<g id="Group 1707484370">
+<g id="Frame 1707483185">
+<line id="Line 462" x1="391.742" y1="305.817" x2="391.742" y2="342.85" stroke-width="0.925819" stroke="#C4C4C4"/>
+<g id="Frame 1707483153">
+<g id="Frame 1707482063">
+<path d="M309.779 368.773C309.779 364.682 313.095 361.366 317.186 361.366H465.373C469.463 361.366 472.779 364.682 472.779 368.773V415.96C472.779 420.05 469.463 423.366 465.373 423.366H317.186C313.095 423.366 309.779 420.05 309.779 415.96V368.773Z" fill="#F0F3FF"/>
+<text id="Product Listings" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="333.553" y="397.551">Product Listings</tspan></text>
+</g>
+<g id="Line 782">
+<path id="Line 777_4" d="M391.279 428.366L390.779 428.366L390.779 468.39L391.279 468.39L391.779 468.39L391.779 428.366L391.279 428.366ZM390.926 468.744C391.121 468.939 391.438 468.939 391.633 468.744L394.815 465.562C395.01 465.366 395.01 465.05 394.815 464.854C394.62 464.659 394.303 464.659 394.108 464.854L391.279 467.683L388.451 464.854C388.256 464.659 387.939 464.659 387.744 464.854C387.548 465.05 387.548 465.366 387.744 465.562L390.926 468.744Z" fill="#C4C4C4"/>
+</g>
+<g id="Frame 1707482055">
+<rect x="309.132" y="474.616" width="164.296" height="192.791" rx="7.15655" stroke="#CFCFCF" stroke-width="0.5"/>
+<text id="Product Name &#38; Code" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="327.398" y="528.203">Product Name&#10;</tspan><tspan x="327.398" y="543.016"> &#38; Code</tspan></text>
+<text id="Package Name &#38; Code" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="327.398" y="567.461">Package Name &#38; </tspan><tspan x="327.398" y="582.274">Code</tspan></text>
+<text id="Category" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="327.398" y="606.72">Category</tspan></text>
+<text id="Price" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="327.398" y="630.977">Price</tspan></text>
+<text id="Status" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="327.398" y="655.236">Status</tspan></text>
+<g id="Frame 1707482068">
+<path d="M310 482.191C310 478.1 313.316 474.784 317.407 474.784H465.593C469.684 474.784 473 478.1 473 482.191V509.304H310V482.191Z" fill="#F6F6F6"/>
+<text id="Listing Screen" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="340.84" y="497.229">Listing Screen</tspan></text>
+</g>
+</g>
+<g id="Line 777_5">
+<path id="Line 777_6" d="M391.279 672.657L390.779 672.657L390.779 712.681L391.279 712.681L391.779 712.681L391.779 672.657L391.279 672.657ZM390.926 713.035C391.121 713.23 391.438 713.23 391.633 713.035L394.815 709.853C395.01 709.657 395.01 709.341 394.815 709.146C394.62 708.95 394.303 708.95 394.108 709.146L391.279 711.974L388.451 709.146C388.256 708.95 387.939 708.95 387.744 709.146C387.548 709.341 387.548 709.657 387.744 709.853L390.926 713.035Z" fill="#C4C4C4"/>
+</g>
+<g id="Frame 1707483135">
+<path d="M316.17 718.907H466.39C470.342 718.907 473.547 722.111 473.547 726.063V1117.12C473.547 1121.08 470.342 1124.28 466.39 1124.28H316.17C312.218 1124.28 309.014 1121.08 309.014 1117.12V726.063C309.014 722.111 312.218 718.907 316.17 718.907Z" stroke="#CFCFCF" stroke-width="0.5"/>
+<text id="Product Name" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="327.28" y="772.494">Product Name</tspan></text>
+<text id="Product Code" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="327.28" y="796.752">Product Code</tspan></text>
+<text id="Enrolment No" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="327.28" y="821.011">Type/Category</tspan></text>
+<text id="Class" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="327.28" y="845.268">Class</tspan></text>
+<text id="Current Centre" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="327.28" y="869.527">Price</tspan></text>
+<text id="Current Centre_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="327.28" y="893.785">SKU (Quantity)</tspan></text>
+<text id="Package Name" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="327.28" y="918.043">Package Name</tspan></text>
+<text id="Subject" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="327.28" y="942.302">Subject</tspan></text>
+<text id="Status_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="327.28" y="966.559">Status</tspan></text>
+<text id="Product Creation Date" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="327.28" y="990.817">Product Creation Date</tspan></text>
+<text id="Phase" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="327.28" y="1015.08">Phase</tspan></text>
+<text id="Session Year" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="327.28" y="1039.33">Session Year </tspan></text>
+<text id="Product Photo" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="327.28" y="1063.59">Product Photo</tspan></text>
+<text id="Program Name" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="327.28" y="1087.85">Program Name</tspan></text>
+<text id="Edit CTA" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="327.28" y="1112.11">Edit CTA</tspan></text>
+<g id="Frame 1707482070">
+<path d="M310 726.707C310 722.617 313.316 719.301 317.407 719.301H465.593C469.684 719.301 473 722.617 473 726.707V753.301H310V726.707Z" fill="#F6F6F6"/>
+<text id="Detail Screen" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="342.815" y="741.485">Detail Screen</tspan></text>
+</g>
+</g>
+</g>
+</g>
+<g id="Frame 1707483184">
+<line id="Line 463" x1="591.539" y1="305.817" x2="591.539" y2="342.85" stroke-width="0.925819" stroke="#C4C4C4"/>
+<g id="Frame 1707483154">
+<g id="Frame 1707482064">
+<path d="M509.575 368.773C509.575 364.682 512.891 361.366 516.982 361.366H665.169C669.259 361.366 672.575 364.682 672.575 368.773V415.96C672.575 420.05 669.259 423.366 665.169 423.366H516.982C512.891 423.366 509.575 420.05 509.575 415.96V368.773Z" fill="#F0F3FF"/>
+<text id="Package Listings" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="529.87" y="397.551">Package Listings</tspan></text>
+</g>
+<g id="Line 779">
+<path id="Line 777_7" d="M591.075 428.366L590.575 428.366L590.575 468.39L591.075 468.39L591.575 468.39L591.575 428.366L591.075 428.366ZM590.722 468.744C590.917 468.939 591.233 468.939 591.429 468.744L594.611 465.562C594.806 465.366 594.806 465.05 594.611 464.854C594.415 464.659 594.099 464.659 593.904 464.854L591.075 467.683L588.247 464.854C588.052 464.659 587.735 464.659 587.54 464.854C587.344 465.05 587.344 465.366 587.54 465.562L590.722 468.744Z" fill="#C4C4C4"/>
+</g>
+<g id="Frame 1707483138">
+<rect x="508.928" y="474.616" width="164.296" height="192.791" rx="7.15655" stroke="#CFCFCF" stroke-width="0.5"/>
+<text id="Package Name &#38; Code_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="527.194" y="528.203">Package Name &#38; </tspan><tspan x="527.194" y="543.016">Code</tspan></text>
+<text id="Program Name &#38; Code" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="527.194" y="567.461">Program Name &#38; </tspan><tspan x="527.194" y="582.274">Code</tspan></text>
+<text id="Total Price" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="527.194" y="606.72">Total Price</tspan></text>
+<text id="No. of products" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="527.194" y="630.977">No. of products</tspan></text>
+<text id="Status_3" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="527.194" y="655.236">Status</tspan></text>
+<g id="Frame 1707482068_2">
+<path d="M509.796 482.191C509.796 478.1 513.112 474.784 517.202 474.784H665.389C669.48 474.784 672.796 478.1 672.796 482.191V509.304H509.796V482.191Z" fill="#F6F6F6"/>
+<text id="Listing Screen_2" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="540.636" y="497.229">Listing Screen</tspan></text>
+</g>
+</g>
+<g id="Line 777_8">
+<path id="Line 777_9" d="M591.075 672.657L590.575 672.657L590.575 712.681L591.075 712.681L591.575 712.681L591.575 672.657L591.075 672.657ZM590.722 713.035C590.917 713.23 591.233 713.23 591.429 713.035L594.611 709.853C594.806 709.657 594.806 709.341 594.611 709.146C594.415 708.95 594.099 708.95 593.904 709.146L591.075 711.974L588.247 709.146C588.052 708.95 587.735 708.95 587.54 709.146C587.344 709.341 587.344 709.657 587.54 709.853L590.722 713.035Z" fill="#C4C4C4"/>
+</g>
+<g id="Frame 1707483139">
+<path d="M516.084 718.907H666.067C670.02 718.907 673.223 722.111 673.224 726.063V1068.61C673.223 1072.56 670.02 1075.76 666.067 1075.76H516.084C512.132 1075.76 508.928 1072.56 508.928 1068.61V726.063C508.928 722.111 512.132 718.907 516.084 718.907Z" stroke="#CFCFCF" stroke-width="0.5"/>
+<text id="Package Name_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="527.194" y="772.494">Package Name</tspan></text>
+<text id="Package Code" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="527.194" y="796.752">Package Code</tspan></text>
+<text id="Program Code" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="527.194" y="821.011">Program Code</tspan></text>
+<text id="Enrolment No_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="527.194" y="845.268">Program Name</tspan></text>
+<text id="Enrolment No_3" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="527.194" y="869.527">Batch (Optional)</tspan></text>
+<text id="Session Year_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="527.194" y="893.785">Session Year</tspan></text>
+<text id="Lot (Optional)" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="527.194" y="918.043">Lot (Optional)</tspan></text>
+<text id="Current Batch" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="527.194" y="942.302">Phase</tspan></text>
+<text id="Current Centre_3" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="527.194" y="966.559">No. of Products</tspan></text>
+<text id="Current Centre_4" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="527.194" y="990.817">Total Price</tspan></text>
+<text id="Status_4" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="527.194" y="1015.08">Status</tspan></text>
+<text id="SKU" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="527.194" y="1039.33">SKU </tspan></text>
+<text id="Product List" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="527.194" y="1063.59">Product List</tspan></text>
+<g id="Frame 1707482070_2">
+<path d="M509 726.707C509 722.617 512.316 719.301 516.407 719.301H665.593C669.684 719.301 673 722.617 673 726.707V753.301H509V726.707Z" fill="#F6F6F6"/>
+<text id="Detail Screen_2" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="542.315" y="741.485">Detail Screen</tspan></text>
+</g>
+</g>
+</g>
+</g>
+<g id="Group 1707484369">
+<path id="Frame 1707482065 -&#62; Frame 1707482075" d="M893 1292V1292.5H893.5V1292H893ZM893 512.516H892.5V513.647H893H893.5V512.516H893ZM874.484 494V493.5H862V494V494.5H874.484V494ZM893 513.647H892.5V1292H893H893.5V513.647H893ZM893 1292V1291.5H881.859V1292V1292.5H893V1292ZM893 512.516H893.5C893.5 502.014 884.986 493.5 874.484 493.5V494V494.5C884.434 494.5 892.5 502.566 892.5 512.516H893ZM881.506 1291.65C881.311 1291.84 881.311 1292.16 881.506 1292.35L884.688 1295.54C884.883 1295.73 885.2 1295.73 885.395 1295.54C885.59 1295.34 885.59 1295.02 885.395 1294.83L882.566 1292L885.395 1289.17C885.59 1288.98 885.59 1288.66 885.395 1288.46C885.2 1288.27 884.883 1288.27 884.688 1288.46L881.506 1291.65Z" fill="#C4C4C4"/>
+<g id="Frame 1707483183">
+<line id="Line 464" x1="799.204" y1="305.817" x2="799.204" y2="342.85" stroke-width="0.925819" stroke="#C4C4C4"/>
+<g id="Frame 1707483152">
+<g id="Frame 1707482065">
+<path d="M717.241 368.773C717.241 364.682 720.557 361.366 724.648 361.366H872.835C876.925 361.366 880.241 364.682 880.241 368.773V415.96C880.241 420.05 876.925 423.366 872.835 423.366H724.648C720.557 423.366 717.241 420.05 717.241 415.96V368.773Z" fill="#F0F3FF"/>
+<text id="Purchase Order" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="741.326" y="397.551">Purchase Order</tspan></text>
+</g>
+<g id="Frame 1707483138_2">
+<rect x="716.594" y="475.462" width="164.296" height="211.307" rx="7.15655" stroke="#CFCFCF" stroke-width="0.5"/>
+<text id="Order ID" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="734.86" y="529.049">Order ID</tspan></text>
+<text id="Package /Product" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="734.86" y="553.306">Package /Product</tspan></text>
+<text id="Total Quantity" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="734.86" y="577.565">Total Quantity</tspan></text>
+<text id="Requirement Date" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="734.86" y="601.823">Requirement Date</tspan></text>
+<text id="Order Placed Date" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="734.86" y="626.082">Order Placed Date</tspan></text>
+<text id="Centre" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="734.86" y="650.34">Centre</tspan></text>
+<text id="Status_5" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="734.86" y="674.597">Status</tspan></text>
+<g id="Frame 1707482068_3">
+<path d="M717.462 483.036C717.462 478.946 720.778 475.63 724.868 475.63H873.055C877.146 475.63 880.462 478.946 880.462 483.036V510.15H717.462V483.036Z" fill="#F6F6F6"/>
+<text id="Listing Screen_3" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="748.302" y="498.074">Listing Screen</tspan></text>
+</g>
+</g>
+<g id="Frame 1707483139_2">
+<path d="M723.75 739.115H873.733C877.686 739.115 880.889 742.319 880.89 746.271V1215.85C880.89 1219.8 877.686 1223 873.733 1223H723.75C719.798 1223 716.594 1219.8 716.594 1215.85V746.271C716.594 742.319 719.798 739.115 723.75 739.115Z" stroke="#CFCFCF" stroke-width="0.5"/>
+<text id="Centre Code" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="734.86" y="792.702">Centre Code</tspan></text>
+<text id="Centre_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="734.86" y="816.96">Centre</tspan></text>
+<text id="Order ID_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="734.86" y="841.219">Order ID</tspan></text>
+<text id="Requirement Date_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="734.86" y="865.476">Requirement Date</tspan></text>
+<text id="Order Given Date" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="734.86" y="889.735">Order Given Date</tspan></text>
+<text id="Current Centre_5" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="734.86" y="913.993">Total Price</tspan></text>
+<text id="Tracking Number" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="734.86" y="938.251">Tracking Number</tspan></text>
+<text id="Current Centre_6" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="734.86" y="962.51">Courier Company</tspan></text>
+<text id="Status_6" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="734.86" y="986.767">Status</tspan></text>
+<text id="Expected Delivery Date" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="734.86" y="1011.03">Expected Delivery </tspan><tspan x="734.86" y="1025.84">Date</tspan></text>
+<text id="Name" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="734.86" y="1050.47">Product/Package </tspan><tspan x="734.86" y="1065.29">Name with Code</tspan></text>
+<text id="Name_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="734.86" y="1089.73">Category</tspan></text>
+<text id="Name_3" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="734.86" y="1113.99">Quantity</tspan></text>
+<text id="Name_4" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="734.86" y="1138.25">Subject Name</tspan></text>
+<text id="Name_5" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="734.86" y="1162.5">Program Name</tspan></text>
+<text id="Name_6" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="734.86" y="1186.76">Price</tspan></text>
+<text id="Name_7" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="734.86" y="1211.02">Track Shipment</tspan></text>
+<g id="Frame 1707482070_3">
+<path d="M717 747.087C717 742.997 720.316 739.681 724.407 739.681H872.593C876.684 739.681 880 742.997 880 747.087V773.681H717V747.087Z" fill="#F6F6F6"/>
+<text id="Detail Screen_3" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="749.815" y="761.865">Detail Screen</tspan></text>
+</g>
+</g>
+</g>
+</g>
+<g id="Frame 1707483142">
+<path d="M716.474 1261.69C716.474 1257.6 719.79 1254.29 723.88 1254.29H871.085C875.176 1254.29 878.492 1257.6 878.492 1261.69V1309.4C878.492 1313.49 875.176 1316.8 871.085 1316.8H723.88C719.79 1316.8 716.474 1313.49 716.474 1309.4V1261.69Z" fill="#F6F6F6"/>
+<text id="Create Shipment / Order" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="729.066" y="1279.73">Create Shipment / </tspan><tspan x="776.536" y="1301.73">Order</tspan></text>
+</g>
+</g>
+<g id="Frame 1707483182">
+<line id="Line 465" x1="1011.04" y1="305.817" x2="1011.04" y2="342.85" stroke-width="0.925819" stroke="#C4C4C4"/>
+<g id="Frame 1707483155">
+<g id="Frame 1707482066">
+<path d="M929.071 368.773C929.071 364.682 932.387 361.366 936.478 361.366H1084.66C1088.76 361.366 1092.07 364.682 1092.07 368.773V416.476C1092.07 420.567 1088.76 423.883 1084.66 423.883H936.478C932.387 423.883 929.071 420.567 929.071 416.476V368.773Z" fill="#F0F3FF"/>
+<text id="Product Order Dispatch" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="958.921" y="386.809">Product Order </tspan><tspan x="977.698" y="408.809">Dispatch</tspan></text>
+</g>
+<g id="Line 781_2">
+<path id="Line 777_10" d="M1010.57 428.883L1010.07 428.883L1010.07 468.907L1010.57 468.907L1011.07 468.907L1011.07 428.883L1010.57 428.883ZM1010.22 469.26C1010.41 469.455 1010.73 469.455 1010.92 469.26L1014.11 466.078C1014.3 465.883 1014.3 465.566 1014.11 465.371C1013.91 465.176 1013.59 465.176 1013.4 465.371L1010.57 468.2L1007.74 465.371C1007.55 465.176 1007.23 465.176 1007.04 465.371C1006.84 465.566 1006.84 465.883 1007.04 466.078L1010.22 469.26Z" fill="#C4C4C4"/>
+</g>
+<g id="Frame 1707483138_3">
+<rect x="928.424" y="475.133" width="164.296" height="226.307" rx="7.15655" stroke="#CFCFCF" stroke-width="0.5"/>
+<text id="Order ID_3" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="946.69" y="528.72">Order ID</tspan></text>
+<text id="Centre name" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="946.69" y="552.977">Centre name</tspan></text>
+<text id="Order Date" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="946.69" y="577.236">Order Date</tspan></text>
+<text id="Package /Product Name" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="946.69" y="601.494">Package /Product </tspan><tspan x="946.69" y="616.307">Name</tspan></text>
+<text id="Dispatch Date" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="946.69" y="640.753">Dispatch Date</tspan></text>
+<text id="Tracking ID" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="946.69" y="665.011">Tracking ID</tspan></text>
+<text id="Status_7" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="946.69" y="689.268">Status</tspan></text>
+<g id="Frame 1707482068_4">
+<path d="M929.292 482.707C929.292 478.617 932.608 475.301 936.699 475.301H1084.89C1088.98 475.301 1092.29 478.617 1092.29 482.707V509.821H929.292V482.707Z" fill="#F6F6F6"/>
+<text id="Listing Screen_4" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="960.132" y="497.745">Listing Screen</tspan></text>
+</g>
+</g>
+<g id="Line 777_11">
+<path id="Line 777_12" d="M1010.57 706.689L1010.07 706.689L1010.07 746.713L1010.57 746.713L1011.07 746.713L1011.07 706.689L1010.57 706.689ZM1010.22 747.067C1010.41 747.262 1010.73 747.262 1010.92 747.067L1014.11 743.885C1014.3 743.69 1014.3 743.373 1014.11 743.178C1013.91 742.982 1013.59 742.982 1013.4 743.178L1010.57 746.006L1007.74 743.178C1007.55 742.982 1007.23 742.982 1007.04 743.178C1006.84 743.373 1006.84 743.69 1007.04 743.885L1010.22 747.067Z" fill="#C4C4C4"/>
+</g>
+<g id="Frame 1707483152_2">
+<path d="M935.58 752.939H1085.56C1089.52 752.94 1092.72 756.144 1092.72 760.096V1156.9C1092.72 1160.85 1089.52 1164.05 1085.56 1164.05H935.58C931.628 1164.05 928.424 1160.85 928.424 1156.9V760.096C928.424 756.143 931.628 752.94 935.58 752.939Z" stroke="#CFCFCF" stroke-width="0.5"/>
+<text id="Order ID_4" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="946.69" y="806.526">Order ID</tspan></text>
+<text id="Center Name" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="946.69" y="830.784">Center Name</tspan></text>
+<text id="Center Email ID" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="946.69" y="855.043">Center Email ID</tspan></text>
+<text id="Center Mobile Number" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="946.69" y="879.301">Center Mobile </tspan><tspan x="946.69" y="894.114">Number</tspan></text>
+<text id="Center Address" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="946.69" y="918.559">Center Address</tspan></text>
+<text id="Current Centre_7" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="946.69" y="942.817">Package name</tspan></text>
+<text id="Status_8" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="946.69" y="967.075">Status</tspan></text>
+<text id="Name_8" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="946.69" y="991.522">Package/Product  </tspan><tspan x="946.69" y="1006.33">Name &#38; Code</tspan></text>
+<text id="Name_9" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="946.69" y="1030.78">Category</tspan></text>
+<text id="Name_10" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="946.69" y="1055.04">Requested Quantity</tspan></text>
+<text id="Name_11" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="946.69" y="1079.3">Confirmed Quantity</tspan></text>
+<text id="Name_12" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="946.69" y="1103.55">Subject Name</tspan></text>
+<text id="Name_13" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="946.69" y="1127.81">Program Name</tspan></text>
+<text id="Name_14" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="946.69" y="1152.07">Price</tspan></text>
+<g id="Frame 1707482070_4">
+<path d="M928.174 760.74C928.174 756.649 931.49 753.333 935.58 753.333H1084.77C1088.86 753.333 1092.17 756.649 1092.17 760.74V787.333H928.174V760.74Z" fill="#F6F6F6"/>
+<text id="Detail Screen_4" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="961.489" y="775.518">Detail Screen</tspan></text>
+</g>
+</g>
+</g>
+</g>
+<g id="Frame 1707483186">
+<line id="Line 461" x1="191.022" y1="305.817" x2="191.022" y2="342.85" stroke-width="0.925819" stroke="#C4C4C4"/>
+<g id="Frame 1707483179">
+<g id="Frame 1707483147">
+<path d="M107.234 368.773C107.234 364.682 110.55 361.366 114.641 361.366H266.475C270.566 361.366 273.882 364.682 273.882 368.773V415.96C273.882 420.05 270.566 423.366 266.475 423.366H114.641C110.55 423.366 107.234 420.05 107.234 415.96V368.773Z" fill="#F0F3FF"/>
+<text id="Inventory Summary" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="117.881" y="397.551">Inventory Summary</tspan></text>
+</g>
+<g id="Line 777_13">
+<path id="Line 777_14" d="M190.558 428.366L190.058 428.366L190.058 468.39L190.558 468.39L191.058 468.39L191.058 428.366L190.558 428.366ZM190.204 468.744C190.399 468.939 190.716 468.939 190.911 468.744L194.093 465.562C194.288 465.366 194.288 465.05 194.093 464.854C193.898 464.659 193.581 464.659 193.386 464.854L190.558 467.683L187.729 464.854C187.534 464.659 187.217 464.659 187.022 464.854C186.827 465.05 186.827 465.366 187.022 465.562L190.204 468.744Z" fill="#C4C4C4"/>
+</g>
+<g id="Frame 1707483135_2">
+<path d="M115.964 474.616H265.151C269.104 474.616 272.307 477.82 272.308 481.772V670.283C272.308 674.236 269.104 677.439 265.151 677.439H115.964C112.012 677.439 108.808 674.236 108.808 670.283V481.772C108.808 477.82 112.012 474.616 115.964 474.616Z" stroke="#CFCFCF" stroke-width="0.5"/>
+<text id="myGoals" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="124.558" y="495.649">Low Stock Product</tspan></text>
+<text id="myGoals_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="124.558" y="519.908">Zero Stock Product</tspan></text>
+<text id="myGoals_3" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="124.558" y="544.165">Total Order Dispatched</tspan></text>
+<text id="myGoals_4" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="124.558" y="568.424">Total Sales</tspan></text>
+<text id="myGoals_5" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="124.558" y="592.682">Quantity Sold</tspan></text>
+<text id="myGoals_6" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="124.558" y="616.94">Shipments Done</tspan></text>
+<text id="myGoals_7" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="124.558" y="641.199">Total Products</tspan></text>
+<text id="myGoals_8" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="124.558" y="665.456">Total Packages</tspan></text>
+</g>
+</g>
+</g>
+<g id="Frame 1707483181">
+<line id="Line 466" x1="1210.83" y1="305.817" x2="1210.83" y2="342.85" stroke-width="0.925819" stroke="#C4C4C4"/>
+<g id="Frame 1707483180">
+<g id="Frame 1707483149">
+<path d="M1128.87 368.773C1128.87 364.682 1132.18 361.366 1136.27 361.366H1284.46C1288.55 361.366 1291.87 364.682 1291.87 368.773V416.476C1291.87 420.567 1288.55 423.883 1284.46 423.883H1136.27C1132.18 423.883 1128.87 420.567 1128.87 416.476V368.773Z" fill="#F0F3FF"/>
+<text id="Material Distribution List" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="1180.28" y="386.809">Material </tspan><tspan x="1154.85" y="408.809">Distribution List</tspan></text>
+</g>
+<g id="Line 777_15">
+<path id="Line 777_16" d="M1210.37 428.883L1209.87 428.883L1209.87 468.907L1210.37 468.907L1210.87 468.907L1210.87 428.883L1210.37 428.883ZM1210.01 469.26C1210.21 469.455 1210.53 469.455 1210.72 469.26L1213.9 466.078C1214.1 465.883 1214.1 465.566 1213.9 465.371C1213.71 465.176 1213.39 465.176 1213.2 465.371L1210.37 468.2L1207.54 465.371C1207.34 465.176 1207.03 465.176 1206.83 465.371C1206.64 465.566 1206.64 465.883 1206.83 466.078L1210.01 469.26Z" fill="#C4C4C4"/>
+</g>
+<g id="Frame 1707483138_4">
+<rect x="1128.22" y="475.133" width="164.296" height="211.307" rx="7.15655" stroke="#CFCFCF" stroke-width="0.5"/>
+<text id="Centre name_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1146.49" y="528.72">Centre name</tspan></text>
+<text id="Batch Name" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1146.49" y="552.977">Batch Name</tspan></text>
+<text id="Distribution Date" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1146.49" y="577.236">Distribution Date</tspan></text>
+<text id="Phase_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1146.49" y="601.494">Phase</tspan></text>
+<text id="Program" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1146.49" y="625.753">Program</tspan></text>
+<text id="Total Package" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1146.49" y="650.011">Total Package</tspan></text>
+<text id="Distributed Package" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1146.49" y="674.268">Distributed Package</tspan></text>
+<g id="Frame 1707482068_5">
+<path d="M1129.09 482.707C1129.09 478.617 1132.4 475.301 1136.49 475.301H1284.68C1288.77 475.301 1292.09 478.617 1292.09 482.707V509.821H1129.09V482.707Z" fill="#F6F6F6"/>
+<text id="Listing Screen_5" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="1159.93" y="497.745">Listing Screen</tspan></text>
+</g>
+</g>
+<g id="Line 781_3">
+<path id="Line 777_17" d="M1210.37 691.689L1209.87 691.689L1209.87 731.713L1210.37 731.713L1210.87 731.713L1210.87 691.689L1210.37 691.689ZM1210.01 732.067C1210.21 732.262 1210.53 732.262 1210.72 732.067L1213.9 728.885C1214.1 728.69 1214.1 728.373 1213.9 728.178C1213.71 727.982 1213.39 727.982 1213.2 728.178L1210.37 731.006L1207.54 728.178C1207.34 727.982 1207.03 727.982 1206.83 728.178C1206.64 728.373 1206.64 728.69 1206.83 728.885L1210.01 732.067Z" fill="#C4C4C4"/>
+</g>
+<g id="Frame 1707483139_3">
+<path d="M1135.38 737.939H1285.36C1289.31 737.94 1292.52 741.144 1292.52 745.096V942.09C1292.52 946.042 1289.31 949.247 1285.36 949.247H1135.38C1131.42 949.247 1128.22 946.042 1128.22 942.09V745.096C1128.22 741.143 1131.42 737.94 1135.38 737.939Z" stroke="#CFCFCF" stroke-width="0.5"/>
+<text id="Batch Name_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1146.49" y="791.526">Batch Name</tspan></text>
+<text id="Center Name_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1146.49" y="815.784">Center Name</tspan></text>
+<text id="Distribution Date_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1146.49" y="840.043">Distribution Date</tspan></text>
+<text id="Enrolment No_4" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1146.49" y="864.301">Phase</tspan></text>
+<text id="Enrolment No_5" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1146.49" y="888.559">Program</tspan></text>
+<text id="Total Package_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1146.49" y="912.817">Total Package</tspan></text>
+<text id="Distributed Package_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1146.49" y="937.075">Distributed Package</tspan></text>
+<g id="Frame 1707482070_5">
+<path d="M1127.97 745.74C1127.97 741.649 1131.29 738.333 1135.38 738.333H1284.56C1288.65 738.333 1291.97 741.649 1291.97 745.74V772.333H1127.97V745.74Z" fill="#F6F6F6"/>
+<text id="Detail Screen_5" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="1161.28" y="760.518">Detail Screen</tspan></text>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g id="Frame 1707486489" filter="url(#filter1_d_3905_47801)">
+<rect x="70" y="1404" width="1260" height="1296" rx="37.0328" fill="white" shape-rendering="crispEdges"/>
+<g id="Group 1707481553">
+<path id="Frame 1707482065 -&#62; Frame 1707482075_2" d="M1021 2638.24V2638.71H1021.46V2638.24H1021ZM1021 1770.76H1020.54V1773.97H1021H1021.46V1770.76H1021ZM1002.48 1752.24V1751.78H989V1752.24V1752.71H1002.48V1752.24ZM1021 1773.97H1020.54V2638.24H1021H1021.46V1773.97H1021ZM1021 2638.24V2637.78H1006.85V2638.24V2638.71H1021V2638.24ZM1021 1770.76H1021.46C1021.46 1760.28 1012.97 1751.78 1002.48 1751.78V1752.24V1752.71C1012.45 1752.71 1020.54 1760.79 1020.54 1770.76H1021ZM1006.53 2637.91C1006.35 2638.1 1006.35 2638.39 1006.53 2638.57L1009.47 2641.52C1009.65 2641.7 1009.95 2641.7 1010.13 2641.52C1010.31 2641.33 1010.31 2641.04 1010.13 2640.86L1007.51 2638.24L1010.13 2635.62C1010.31 2635.44 1010.31 2635.15 1010.13 2634.97C1009.95 2634.79 1009.65 2634.79 1009.47 2634.97L1006.53 2637.91Z" fill="#C4C4C4"/>
+<g id="Frame 1707483187_2">
+<g id="Frame 1707483146_2">
+<rect x="519.707" y="1440.76" width="386.549" height="48.5164" rx="7.40655" fill="#F0F3FF"/>
+<text id="Inventory Management (Centre)" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="20" font-weight="500" letter-spacing="0em"><tspan x="547.903" y="1472.02">Inventory Management (Centre)</tspan></text>
+</g>
+<line id="Line 459_2" x1="713.444" y1="1491.13" x2="713.444" y2="1558.13" stroke-width="0.925819" stroke="#C4C4C4"/>
+</g>
+<line id="Line 460_2" x1="1154.13" y1="1557.88" x2="273.681" y2="1557.88" stroke-width="0.925819" stroke="#C4C4C4"/>
+<g id="Frame 1707483185_2">
+<line id="Line 462_2" x1="480.6" y1="1557.41" x2="480.6" y2="1598.15" stroke-width="0.925819" stroke="#C4C4C4"/>
+<g id="Frame 1707483153_2">
+<g id="Frame 1707482063_2">
+<path d="M398.137 1627.77C398.137 1623.68 401.453 1620.37 405.543 1620.37H554.73C558.821 1620.37 562.137 1623.68 562.137 1627.77V1675.48C562.137 1679.57 558.821 1682.88 554.73 1682.88H405.543C401.453 1682.88 398.137 1679.57 398.137 1675.48V1627.77Z" fill="#F0F3FF"/>
+<text id="Product/Package Listings" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="415.676" y="1645.81">Product/Package </tspan><tspan x="453.114" y="1667.81">Listings</tspan></text>
+</g>
+<g id="Line 778">
+<path id="Line 777_18" d="M480.137 1687.88L479.637 1687.88L479.637 1728.88L480.137 1728.88L480.637 1728.88L480.637 1687.88L480.137 1687.88ZM479.783 1729.24C479.978 1729.43 480.295 1729.43 480.49 1729.24L483.672 1726.06C483.868 1725.86 483.868 1725.54 483.672 1725.35C483.477 1725.15 483.16 1725.15 482.965 1725.35L480.137 1728.18L477.308 1725.35C477.113 1725.15 476.796 1725.15 476.601 1725.35C476.406 1725.54 476.406 1725.86 476.601 1726.06L479.783 1729.24Z" fill="#C4C4C4"/>
+</g>
+<g id="Frame 1707483137">
+<rect x="397.989" y="1735.13" width="164.296" height="241.307" rx="7.15655" stroke="#CFCFCF" stroke-width="0.5"/>
+<text id="Product Name &#38; Code_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="416.256" y="1788.72">Product Name&#10;</tspan><tspan x="416.256" y="1803.53"> &#38; Code</tspan></text>
+<text id="Package Name &#38; Code_3" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="416.256" y="1827.98">Package Name &#38; </tspan><tspan x="416.256" y="1842.79">Code</tspan></text>
+<text id="Category_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="416.256" y="1867.24">Category</tspan></text>
+<text id="Quantity" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="416.256" y="1891.5">Quantity</tspan></text>
+<text id="Price_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="416.256" y="1915.75">Price</tspan></text>
+<text id="SKU_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="416.256" y="1940.01">SKU</tspan></text>
+<text id="Status_9" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="416.256" y="1964.27">Status</tspan></text>
+<g id="Frame 1707482068_6">
+<path d="M398.857 1742.71C398.857 1738.62 402.173 1735.3 406.264 1735.3H554.451C558.541 1735.3 561.857 1738.62 561.857 1742.71V1769.82H398.857V1742.71Z" fill="#F6F6F6"/>
+<text id="Product Listing" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="426.501" y="1757.75">Product Listing</tspan></text>
+</g>
+</g>
+<g id="Line 779_2">
+<path id="Line 777_19" d="M480.137 1981.69L479.637 1981.69L479.637 2022.69L480.137 2022.69L480.637 2022.69L480.637 1981.69L480.137 1981.69ZM479.783 2023.04C479.978 2023.24 480.295 2023.24 480.49 2023.04L483.672 2019.86C483.868 2019.67 483.868 2019.35 483.672 2019.16C483.477 2018.96 483.16 2018.96 482.965 2019.16L480.137 2021.98L477.308 2019.16C477.113 2018.96 476.796 2018.96 476.601 2019.16C476.406 2019.35 476.406 2019.67 476.601 2019.86L479.783 2023.04Z" fill="#C4C4C4"/>
+</g>
+<g id="Frame 1707483138_5">
+<path d="M405.027 2028.94H555.247C559.199 2028.94 562.404 2032.15 562.404 2036.1V2475.67C562.404 2479.63 559.2 2482.83 555.247 2482.83H405.027C401.075 2482.83 397.871 2479.63 397.871 2475.67V2036.1C397.871 2032.15 401.075 2028.94 405.027 2028.94Z" stroke="#CFCFCF" stroke-width="0.5"/>
+<text id="Product Name_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="416.138" y="2082.53">Product Name</tspan></text>
+<text id="Product Code_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="416.138" y="2106.79">Product Code</tspan></text>
+<text id="Enrolment No_6" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="416.138" y="2131.04">Type/Category</tspan></text>
+<text id="Class_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="416.138" y="2155.3">Class</tspan></text>
+<text id="Current Centre_8" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="416.138" y="2179.56">Price</tspan></text>
+<text id="Current Centre_9" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="416.138" y="2203.82">SKU </tspan></text>
+<text id="Current Centre_10" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="416.138" y="2228.08">Quantity</tspan></text>
+<text id="Current Centre_11" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="416.138" y="2252.34">Min/Max Buffer Stock</tspan></text>
+<text id="Package Name_3" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="416.138" y="2276.59">Package Name</tspan></text>
+<text id="Subject_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="416.138" y="2300.85">Subject</tspan></text>
+<text id="Status_10" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="416.138" y="2325.11">Status</tspan></text>
+<text id="Product Creation Date_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="416.138" y="2349.37">Product Creation Date</tspan></text>
+<text id="Phase_3" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="416.138" y="2373.63">Phase</tspan></text>
+<text id="Session Year_3" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="416.138" y="2397.88">Session Year </tspan></text>
+<text id="Product Photo_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="416.138" y="2422.14">Product Photo</tspan></text>
+<text id="Program Name_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="416.138" y="2446.4">Program Name</tspan></text>
+<text id="Edit CTA_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="416.138" y="2470.66">Edit CTA</tspan></text>
+<g id="Frame 1707482070_6">
+<path d="M398.857 2036.74C398.857 2032.65 402.173 2029.33 406.264 2029.33H554.451C558.541 2029.33 561.857 2032.65 561.857 2036.74V2063.33H398.857V2036.74Z" fill="#F6F6F6"/>
+<text id="Detail Screen_6" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="431.672" y="2051.52">Detail Screen</tspan></text>
+</g>
+</g>
+<g id="Line 777_20">
+<path id="Line 777_21" d="M480.137 2488.08L479.637 2488.08L479.637 2529.08L480.137 2529.08L480.637 2529.08L480.637 2488.08L480.137 2488.08ZM479.783 2529.43C479.978 2529.63 480.295 2529.63 480.49 2529.43L483.672 2526.25C483.868 2526.06 483.868 2525.74 483.672 2525.55C483.477 2525.35 483.16 2525.35 482.965 2525.55L480.137 2528.37L477.308 2525.55C477.113 2525.35 476.796 2525.35 476.601 2525.55C476.406 2525.74 476.406 2526.06 476.601 2526.25L479.783 2529.43Z" fill="#C4C4C4"/>
+</g>
+<g id="Frame 1707483136">
+<path d="M398.637 2542.49C398.637 2538.4 401.953 2535.08 406.043 2535.08H554.23C558.321 2535.08 561.637 2538.4 561.637 2542.49V2568.19C561.637 2572.28 558.321 2575.6 554.23 2575.6H406.043C401.953 2575.6 398.637 2572.28 398.637 2568.19V2542.49Z" fill="#F6F6F6"/>
+<text id="Edit Details" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="439.791" y="2560.52">Edit Details</tspan></text>
+</g>
+</g>
+</g>
+<g id="Frame 1707483183_2">
+<line id="Line 464_2" x1="919.438" y1="1557.41" x2="919.438" y2="1598.15" stroke-width="0.925819" stroke="#C4C4C4"/>
+<g id="Frame 1707483152_3">
+<g id="Frame 1707482065_2">
+<path d="M852.218 1627.77C852.218 1623.68 855.534 1620.37 859.624 1620.37H978.328C982.418 1620.37 985.734 1623.68 985.734 1627.77V1674.96C985.734 1679.05 982.418 1682.37 978.328 1682.37H859.624C855.534 1682.37 852.218 1679.05 852.218 1674.96V1627.77Z" fill="#F0F3FF"/>
+<text id="Purchase Order_2" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="861.56" y="1656.55">Purchase Order</tspan></text>
+</g>
+<g id="Line 780">
+<path id="Line 777_22" d="M918.976 1687.37L918.476 1687.37L918.476 1728.37L918.976 1728.37L919.476 1728.37L919.476 1687.37L918.976 1687.37ZM918.622 1728.72C918.817 1728.92 919.134 1728.92 919.329 1728.72L922.511 1725.54C922.706 1725.34 922.706 1725.03 922.511 1724.83C922.316 1724.64 921.999 1724.64 921.804 1724.83L918.976 1727.66L916.147 1724.83C915.952 1724.64 915.635 1724.64 915.44 1724.83C915.245 1725.03 915.245 1725.34 915.44 1725.54L918.622 1728.72Z" fill="#C4C4C4"/>
+</g>
+<g id="Frame 1707482055_2">
+<rect x="836.828" y="1734.62" width="164.296" height="250.566" rx="7.15655" stroke="#CFCFCF" stroke-width="0.5"/>
+<text id="Order ID_5" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="855.095" y="1788.2">Order ID</tspan></text>
+<text id="Package /Product_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="855.095" y="1812.46">Package /Product</tspan></text>
+<text id="Total Quantity_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="855.095" y="1836.72">Total Quantity</tspan></text>
+<text id="Requirement Date_3" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="855.095" y="1860.98">Requirement Date</tspan></text>
+<text id="Order Placed Date_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="855.095" y="1885.24">Order Placed Date</tspan></text>
+<text id="Expected Delivery Date_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="855.095" y="1909.5">Expected Delivery </tspan><tspan x="855.095" y="1924.31">Date</tspan></text>
+<text id="Total Cost" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="855.095" y="1948.75">Total Cost</tspan></text>
+<text id="Status_11" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="855.095" y="1973.01">Status</tspan></text>
+<g id="Frame 1707482068_7">
+<path d="M837.696 1742.19C837.696 1738.1 841.012 1734.79 845.103 1734.79H993.29C997.38 1734.79 1000.7 1738.1 1000.7 1742.19V1769.31H837.696V1742.19Z" fill="#F6F6F6"/>
+<text id="Purchase Listing" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="859.575" y="1757.23">Purchase Listing</tspan></text>
+</g>
+</g>
+<g id="Line 777_23">
+<path id="Line 777_24" d="M918.976 1990.43L918.476 1990.43L918.476 2031.43L918.976 2031.43L919.476 2031.43L919.476 1990.43L918.976 1990.43ZM918.622 2031.79C918.817 2031.98 919.134 2031.98 919.329 2031.79L922.511 2028.61C922.706 2028.41 922.706 2028.09 922.511 2027.9C922.316 2027.7 921.999 2027.7 921.804 2027.9L918.976 2030.73L916.147 2027.9C915.952 2027.7 915.635 2027.7 915.44 2027.9C915.245 2028.09 915.245 2028.41 915.44 2028.61L918.622 2031.79Z" fill="#C4C4C4"/>
+</g>
+<g id="Frame 1707483135_3">
+<path d="M843.984 2037.68H993.968C997.92 2037.68 1001.12 2040.89 1001.12 2044.84V2441.64C1001.12 2445.59 997.92 2448.8 993.968 2448.8H843.984C840.032 2448.8 836.828 2445.59 836.828 2441.64V2044.84C836.828 2040.89 840.032 2037.68 843.984 2037.68Z" stroke="#CFCFCF" stroke-width="0.5"/>
+<text id="Order ID_6" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="855.095" y="2091.27">Order ID</tspan></text>
+<text id="Requirement Date_4" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="855.095" y="2115.53">Requirement Date</tspan></text>
+<text id="Order Given Date_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="855.095" y="2139.79">Order Given Date</tspan></text>
+<text id="Current Centre_12" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="855.095" y="2164.04">Total Price</tspan></text>
+<text id="Expected Delivery Date_3" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="855.095" y="2188.3">Expected Delivery </tspan><tspan x="855.095" y="2203.12">Date</tspan></text>
+<text id="Current Centre_13" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="855.095" y="2227.56">Courier Company</tspan></text>
+<text id="Tracking Number_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="855.095" y="2251.82">Tracking Number</tspan></text>
+<text id="Name_15" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="855.095" y="2276.27">Product/Package </tspan><tspan x="855.095" y="2291.08">Name with Code</tspan></text>
+<text id="Name_16" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="855.095" y="2315.52">Category</tspan></text>
+<text id="Name_17" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="855.095" y="2339.78">Quantity</tspan></text>
+<text id="Name_18" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="855.095" y="2364.04">Subject Name</tspan></text>
+<text id="Name_19" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="855.095" y="2388.3">Program Name</tspan></text>
+<text id="Name_20" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="855.095" y="2412.56">Price</tspan></text>
+<text id="Name_21" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="855.095" y="2436.81">Academic Year</tspan></text>
+<g id="Frame 1707482070_7">
+<path d="M836.814 2045.48C836.814 2041.39 840.13 2038.08 844.221 2038.08H992.408C996.498 2038.08 999.814 2041.39 999.814 2045.48V2072.08H836.814V2045.48Z" fill="#F6F6F6"/>
+<text id="Detail Screen_7" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="869.629" y="2060.26">Detail Screen</tspan></text>
+</g>
+</g>
+<g id="Group 1707484359">
+<g id="Line 778_2">
+<path id="Line 777_25" d="M916.184 2454.05L915.684 2454.05L915.684 2495.05L916.184 2495.05L916.684 2495.05L916.684 2454.05L916.184 2454.05ZM915.83 2495.4C916.025 2495.6 916.342 2495.6 916.537 2495.4L919.719 2492.22C919.914 2492.03 919.914 2491.71 919.719 2491.51C919.524 2491.32 919.207 2491.32 919.012 2491.51L916.184 2494.34L913.355 2491.51C913.16 2491.32 912.843 2491.32 912.648 2491.51C912.453 2491.71 912.453 2492.03 912.648 2492.22L915.83 2495.4Z" fill="#C4C4C4"/>
+</g>
+<g id="Line 777_26">
+<path id="Line 777_27" d="M849.183 2578.23L848.683 2578.23L848.683 2578.73L849.183 2578.73L849.183 2578.23ZM849.183 2454.23L848.683 2454.23L848.683 2578.23L849.183 2578.23L849.683 2578.23L849.683 2454.23L849.183 2454.23ZM849.183 2578.23L849.183 2578.73L857.5 2578.73L857.5 2578.23L857.5 2577.73L849.183 2577.73L849.183 2578.23ZM857.854 2578.58C858.049 2578.38 858.049 2578.07 857.854 2577.87L854.672 2574.69C854.476 2574.5 854.16 2574.5 853.964 2574.69C853.769 2574.89 853.769 2575.2 853.964 2575.4L856.793 2578.23L853.964 2581.05C853.769 2581.25 853.769 2581.57 853.964 2581.76C854.16 2581.96 854.476 2581.96 854.672 2581.76L857.854 2578.58Z" fill="#C4C4C4"/>
+</g>
+<g id="Frame 1707483136_2">
+<path d="M858.252 2509.35C858.252 2505.26 861.568 2501.94 865.659 2501.94H985.362C989.452 2501.94 992.768 2505.26 992.768 2509.35V2535.05C992.768 2539.14 989.452 2542.46 985.362 2542.46H865.659C861.568 2542.46 858.252 2539.14 858.252 2535.05V2509.35Z" fill="#F6F6F6"/>
+<text id="Track Shipment" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="867.878" y="2527.39">Track Shipment</tspan></text>
+</g>
+<g id="Frame 1707483137_2">
+<path d="M859.552 2568.64C859.552 2564.55 862.868 2561.23 866.958 2561.23H951.662C955.752 2561.23 959.068 2564.55 959.068 2568.64V2594.34C959.068 2598.43 955.752 2601.75 951.662 2601.75H866.958C862.868 2601.75 859.552 2598.43 859.552 2594.34V2568.64Z" fill="#F6F6F6"/>
+<text id="Edit Details_2" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="868.964" y="2586.67">Edit Details</tspan></text>
+</g>
+</g>
+<g id="Frame 1707483142_2">
+<path d="M837.967 2625.52C837.967 2621.43 841.283 2618.12 845.373 2618.12H992.579C996.669 2618.12 999.985 2621.43 999.985 2625.52V2651.23C999.985 2655.32 996.669 2658.63 992.579 2658.63H845.373C841.283 2658.63 837.967 2655.32 837.967 2651.23V2625.52Z" fill="#F6F6F6"/>
+<text id="Create Order" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="870.681" y="2643.56">Create Order</tspan></text>
+</g>
+</g>
+</g>
+<g id="Frame 1707483186_2">
+<line id="Line 461_2" x1="274.143" y1="1557.41" x2="274.143" y2="1598.15" stroke-width="0.925819" stroke="#C4C4C4"/>
+<g id="Frame 1707483179_2">
+<g id="Frame 1707483147_2">
+<path d="M190.356 1627.77C190.356 1623.68 193.672 1620.37 197.763 1620.37H349.597C353.688 1620.37 357.004 1623.68 357.004 1627.77V1674.96C357.004 1679.05 353.688 1682.37 349.597 1682.37H197.763C193.672 1682.37 190.356 1679.05 190.356 1674.96V1627.77Z" fill="#F0F3FF"/>
+<text id="Inventory Summary_2" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="201.003" y="1656.55">Inventory Summary</tspan></text>
+</g>
+<g id="Line 777_28">
+<path id="Line 777_29" d="M273.68 1687.37L273.18 1687.37L273.18 1728.37L273.68 1728.37L274.18 1728.37L274.18 1687.37L273.68 1687.37ZM273.326 1728.72C273.521 1728.92 273.838 1728.92 274.033 1728.72L277.215 1725.54C277.41 1725.34 277.41 1725.03 277.215 1724.83C277.02 1724.64 276.703 1724.64 276.508 1724.83L273.68 1727.66L270.851 1724.83C270.656 1724.64 270.339 1724.64 270.144 1724.83C269.949 1725.03 269.949 1725.34 270.144 1725.54L273.326 1728.72Z" fill="#C4C4C4"/>
+</g>
+<g id="Frame 1707483135_4">
+<path d="M197.763 1734.62H349.598C353.55 1734.62 356.754 1737.82 356.754 1741.77V1945.29C356.754 1949.24 353.55 1952.44 349.598 1952.44H197.763C193.81 1952.44 190.606 1949.24 190.606 1945.29V1741.77C190.607 1737.82 193.81 1734.62 197.763 1734.62Z" stroke="#CFCFCF" stroke-width="0.5"/>
+<text id="myGoals_9" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="208.873" y="1755.65">Low Stock Product</tspan></text>
+<text id="myGoals_10" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="208.873" y="1779.91">Zero Stock Product</tspan></text>
+<text id="myGoals_11" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="208.873" y="1804.17">Total Order </tspan><tspan x="208.873" y="1818.98">Dispatched</tspan></text>
+<text id="myGoals_12" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="208.873" y="1843.43">Total Sales</tspan></text>
+<text id="myGoals_13" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="208.873" y="1867.68">Quantity Sold</tspan></text>
+<text id="myGoals_14" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="208.873" y="1891.94">Shipments Done</tspan></text>
+<text id="myGoals_15" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="208.873" y="1916.2">Total Products</tspan></text>
+<text id="myGoals_16" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="208.873" y="1940.46">Total Packages</tspan></text>
+</g>
+</g>
+</g>
+<g id="Frame 1707483181_2">
+<line id="Line 466_2" x1="1154.6" y1="1557.41" x2="1154.6" y2="1598.15" stroke-width="0.925819" stroke="#C4C4C4"/>
+<g id="Frame 1707483180_2">
+<g id="Frame 1707483149_2">
+<path d="M1071.98 1627.77C1071.98 1623.68 1075.29 1620.37 1079.38 1620.37H1228.89C1232.98 1620.37 1236.29 1623.68 1236.29 1627.77V1675.48C1236.29 1679.57 1232.98 1682.88 1228.89 1682.88H1079.38C1075.29 1682.88 1071.98 1679.57 1071.98 1675.48V1627.77Z" fill="#F0F3FF"/>
+<text id="Material Distribution List_2" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="1124.05" y="1645.81">Material </tspan><tspan x="1098.62" y="1667.81">Distribution List</tspan></text>
+</g>
+<g id="Line 779_3">
+<path id="Line 777_30" d="M1154.13 1687.88L1153.63 1687.88L1153.63 1728.88L1154.13 1728.88L1154.63 1728.88L1154.63 1687.88L1154.13 1687.88ZM1153.78 1729.24C1153.98 1729.43 1154.29 1729.43 1154.49 1729.24L1157.67 1726.06C1157.86 1725.86 1157.86 1725.54 1157.67 1725.35C1157.47 1725.15 1157.16 1725.15 1156.96 1725.35L1154.13 1728.18L1151.31 1725.35C1151.11 1725.15 1150.79 1725.15 1150.6 1725.35C1150.4 1725.54 1150.4 1725.86 1150.6 1726.06L1153.78 1729.24Z" fill="#C4C4C4"/>
+</g>
+<g id="Frame 1707482055_3">
+<rect x="1071.99" y="1735.13" width="164.296" height="274.824" rx="7.15655" stroke="#CFCFCF" stroke-width="0.5"/>
+<text id="Batch Name_3" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1090.25" y="1788.72">Batch Name</tspan></text>
+<text id="Distribution Date_3" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1090.25" y="1812.98">Distribution Date</tspan></text>
+<text id="Phase_4" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1090.25" y="1837.24">Phase</tspan></text>
+<text id="Program Name &#38; Code_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1090.25" y="1861.5">Program Name &#38;  </tspan><tspan x="1090.25" y="1876.31">Code</tspan></text>
+<text id="Distribution Date_4" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1090.25" y="1900.75">Distribution Date</tspan></text>
+<text id="Students Received" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1090.25" y="1925.01">Students Received</tspan></text>
+<text id="Total Package_3" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1090.25" y="1949.27">Total Package</tspan></text>
+<text id="Distributed Package_3" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1090.25" y="1973.53">Distributed Package</tspan></text>
+<text id="Status_12" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1090.25" y="1997.79">Status</tspan></text>
+<g id="Frame 1707482068_8">
+<path d="M1072.85 1742.71C1072.85 1738.62 1076.17 1735.3 1080.26 1735.3H1228.45C1232.54 1735.3 1235.85 1738.62 1235.85 1742.71V1769.82H1072.85V1742.71Z" fill="#F6F6F6"/>
+<text id="Material Distribution" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="1080.34" y="1757.75">Material Distribution</tspan></text>
+</g>
+</g>
+<g id="Line 778_3">
+<path id="Line 777_31" d="M1154.13 2015.21L1153.63 2015.21L1153.63 2056.21L1154.13 2056.21L1154.63 2056.21L1154.63 2015.21L1154.13 2015.21ZM1153.78 2056.56C1153.98 2056.76 1154.29 2056.76 1154.49 2056.56L1157.67 2053.38C1157.86 2053.18 1157.86 2052.87 1157.67 2052.67C1157.47 2052.48 1157.16 2052.48 1156.96 2052.67L1154.13 2055.5L1151.31 2052.67C1151.11 2052.48 1150.79 2052.48 1150.6 2052.67C1150.4 2052.87 1150.4 2053.18 1150.6 2053.38L1153.78 2056.56Z" fill="#C4C4C4"/>
+</g>
+<g id="Frame 1707483135_5">
+<path d="M1079.14 2062.46H1229.13C1233.08 2062.46 1236.28 2065.66 1236.28 2069.61V2290.87C1236.28 2294.82 1233.08 2298.02 1229.13 2298.02H1079.14C1075.19 2298.02 1071.99 2294.82 1071.99 2290.87V2069.61C1071.99 2065.66 1075.19 2062.46 1079.14 2062.46Z" stroke="#CFCFCF" stroke-width="0.5"/>
+<text id="Batch Name_4" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1090.25" y="2116.04">Batch Name</tspan></text>
+<text id="Center Name_3" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1090.25" y="2140.3">Center Name</tspan></text>
+<text id="Distribution Date_5" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1090.25" y="2164.56">Distribution Date</tspan></text>
+<text id="Enrolment No_7" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1090.25" y="2188.82">Phase</tspan></text>
+<text id="Enrolment No_8" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1090.25" y="2213.08">Program</tspan></text>
+<text id="Total Package_4" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1090.25" y="2237.34">Total Package</tspan></text>
+<text id="Distributed Package_4" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1090.25" y="2261.59">Distributed Package</tspan></text>
+<text id="Package Details" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="1090.25" y="2285.85">Package Details</tspan></text>
+<g id="Frame 1707482070_8">
+<path d="M1071.97 2070.26C1071.97 2066.17 1075.29 2062.85 1079.38 2062.85H1227.57C1231.66 2062.85 1234.97 2066.17 1234.97 2070.26V2096.85H1071.97V2070.26Z" fill="#F6F6F6"/>
+<text id="Detail Screen_8" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="1104.79" y="2085.04">Detail Screen</tspan></text>
+</g>
+</g>
+</g>
+</g>
+<g id="Frame 1707484360" clip-path="url(#clip0_3905_47801)">
+<path id="Frame 1707482065 -&#62; Frame 1707482073" d="M571.526 1750.44V1750.9H593.283V1750.44V1749.97H571.526V1750.44ZM593.283 1750.44V1750.9H614.577V1750.44V1749.97H593.283V1750.44ZM614.904 1750.76C615.085 1750.58 615.085 1750.29 614.904 1750.11L611.958 1747.16C611.778 1746.98 611.484 1746.98 611.304 1747.16C611.123 1747.34 611.123 1747.64 611.304 1747.82L613.922 1750.44L611.304 1753.05C611.123 1753.23 611.123 1753.53 611.304 1753.71C611.484 1753.89 611.778 1753.89 611.958 1753.71L614.904 1750.76Z" fill="#C4C4C4"/>
+<path id="Frame 1707482065 -&#62; Frame 1707482074" d="M614.577 1760.44V1760.9H592.82V1760.44V1759.97H614.577V1760.44ZM592.82 1760.44V1760.9H571.527V1760.44V1759.97H592.82V1760.44ZM571.199 1760.76C571.018 1760.58 571.018 1760.29 571.199 1760.11L574.145 1757.16C574.326 1756.98 574.619 1756.98 574.8 1757.16C574.981 1757.34 574.981 1757.64 574.8 1757.82L572.181 1760.44L574.8 1763.05C574.981 1763.23 574.981 1763.53 574.8 1763.71C574.619 1763.89 574.326 1763.89 574.145 1763.71L571.199 1760.76Z" fill="#C4C4C4"/>
+<g id="Frame 1707483138_6">
+<rect x="627.25" y="1735.01" width="164.296" height="241.307" rx="7.15655" stroke="#CFCFCF" stroke-width="0.5"/>
+<text id="Package Name &#38; Code_4" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="645.517" y="1788.6">Package Name&#10;</tspan><tspan x="645.517" y="1803.41"> &#38; Code</tspan></text>
+<text id="Program Name &#38; Code_3" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="645.517" y="1827.85">Program Name &#38; </tspan><tspan x="645.517" y="1842.67">Code</tspan></text>
+<text id="Session Year_4" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="645.517" y="1867.11">Session Year</tspan></text>
+<text id="Quantity_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="645.517" y="1891.37">Quantity</tspan></text>
+<text id="Total Price_2" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="645.517" y="1915.63">Total Price</tspan></text>
+<text id="No. of Products" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="645.517" y="1939.89">No. of Products</tspan></text>
+<text id="Status_13" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="645.517" y="1964.14">Status</tspan></text>
+<g id="Frame 1707482068_9">
+<path d="M628.118 1742.58C628.118 1738.49 631.434 1735.18 635.525 1735.18H783.712C787.802 1735.18 791.118 1738.49 791.118 1742.58V1769.7H628.118V1742.58Z" fill="#F6F6F6"/>
+<text id="Package Listing" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="652.282" y="1757.62">Package Listing</tspan></text>
+</g>
+</g>
+<g id="Line 780_2">
+<path id="Line 777_32" d="M709 1982.24L708.5 1982.24L708.5 2023.24L709 2023.24L709.5 2023.24L709.5 1982.24L709 1982.24ZM708.646 2023.6C708.842 2023.79 709.158 2023.79 709.354 2023.6L712.536 2020.41C712.731 2020.22 712.731 2019.9 712.536 2019.71C712.34 2019.51 712.024 2019.51 711.828 2019.71L709 2022.54L706.172 2019.71C705.976 2019.51 705.66 2019.51 705.464 2019.71C705.269 2019.9 705.269 2020.22 705.464 2020.41L708.646 2023.6Z" fill="#C4C4C4"/>
+</g>
+<g id="Frame 1707483137_3">
+<path d="M634.406 2029.49H784.39C788.342 2029.49 791.546 2032.7 791.546 2036.65V2433.45C791.546 2437.4 788.342 2440.61 784.39 2440.61H634.406C630.454 2440.61 627.25 2437.4 627.25 2433.45V2036.65C627.25 2032.7 630.454 2029.49 634.406 2029.49Z" stroke="#CFCFCF" stroke-width="0.5"/>
+<text id="Package Name &#38; Code_5" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="645.517" y="2083.08">Package Name &#38; </tspan><tspan x="645.517" y="2097.89">Code</tspan></text>
+<text id="Program Name &#38; Code_4" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="645.517" y="2122.34">Program Name  &#38; </tspan><tspan x="645.517" y="2137.15">Code</tspan></text>
+<text id="Enrolment No_9" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="645.517" y="2161.6">Type/Category</tspan></text>
+<text id="Lot" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="645.517" y="2185.85">Lot</tspan></text>
+<text id="Current Centre_14" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="645.517" y="2210.11">Total Price </tspan></text>
+<text id="Phase_5" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="645.517" y="2234.37">Phase</tspan></text>
+<text id="Current Centre_15" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="645.517" y="2258.63">Quantity</tspan></text>
+<text id="Package Name_4" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="645.517" y="2282.89">Package Name</tspan></text>
+<text id="Status_14" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="645.517" y="2307.14">Status</tspan></text>
+<text id="Current Centre_16" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="645.517" y="2331.4">Min/Max Buffer Stock</tspan></text>
+<text id="Session Year_5" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="645.517" y="2355.66">Session Year </tspan></text>
+<text id="Current Centre_17" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="645.517" y="2379.92">No. of Products</tspan></text>
+<text id="Current Centre_18" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="645.517" y="2404.18">All Product List</tspan></text>
+<text id="Edit CTA_3" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Roboto" font-size="12.9615" letter-spacing="0px"><tspan x="645.517" y="2428.44">Edit CTA</tspan></text>
+<g id="Frame 1707482070_9">
+<path d="M627.236 2037.29C627.236 2033.2 630.552 2029.89 634.643 2029.89H782.83C786.92 2029.89 790.236 2033.2 790.236 2037.29V2063.89H627.236V2037.29Z" fill="#F6F6F6"/>
+<text id="Detail Screen_9" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="660.051" y="2052.07">Detail Screen</tspan></text>
+</g>
+</g>
+<g id="Line 778_4">
+<path id="Line 777_33" d="M713 2445.86L712.5 2445.86L712.5 2486.86L713 2486.86L713.5 2486.86L713.5 2445.86L713 2445.86ZM712.646 2487.21C712.842 2487.41 713.158 2487.41 713.354 2487.21L716.536 2484.03C716.731 2483.83 716.731 2483.52 716.536 2483.32C716.34 2483.13 716.024 2483.13 715.828 2483.32L713 2486.15L710.172 2483.32C709.976 2483.13 709.66 2483.13 709.464 2483.32C709.269 2483.52 709.269 2483.83 709.464 2484.03L712.646 2487.21Z" fill="#C4C4C4"/>
+</g>
+<g id="Frame 1707483136_3">
+<path d="M627 2500.26C627 2496.17 630.316 2492.86 634.407 2492.86H783.593C787.684 2492.86 791 2496.17 791 2500.26V2525.97C791 2530.06 787.684 2533.37 783.593 2533.37H634.407C630.316 2533.37 627 2530.06 627 2525.97V2500.26Z" fill="#F6F6F6"/>
+<text id="Edit Details_3" fill="#333333" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="668.655" y="2518.3">Edit Details</tspan></text>
+</g>
+</g>
+</g>
+</g>
+<g id="Frame 1707486515">
+<text id="Information Architecture" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="FONTSPRING DEMO - Recoleta Alt Bold" font-size="32" letter-spacing="0em"><tspan x="70" y="80.74">Information Architecture</tspan></text>
+<g id="Vector">
+<path d="M70 104H130Z" fill-rule="evenodd" clip-rule="evenodd" fill="#40706D"/>
+<mask id="stroke0_3905_47801" maskUnits="userSpaceOnUse" x="67" y="101" width="66" height="6" fill="black">
+<rect fill="white" x="67" y="101" width="66" height="6"/>
+<path d="M70 104H130Z" fill-rule="evenodd" clip-rule="evenodd"/>
+</mask>
+<path d="M70 104H130" stroke-width="6" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#C4171B" mask="url(#stroke0_3905_47801)"/>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_3905_47801" x="36" y="146" width="1328" height="1272" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="30"/>
+<feGaussianBlur stdDeviation="17"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.05 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_3905_47801"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_3905_47801" result="shape"/>
+</filter>
+<filter id="filter1_d_3905_47801" x="36" y="1400" width="1328" height="1364" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="30"/>
+<feGaussianBlur stdDeviation="17"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.05 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_3905_47801"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_3905_47801" result="shape"/>
+</filter>
+<clipPath id="clip0_3905_47801">
+<rect width="233" height="929" fill="white" transform="translate(559 1734.24)"/>
+</clipPath>
+</defs>
+</svg>

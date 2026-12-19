@@ -1,0 +1,255 @@
+/* Inventory Management case study.
+   Built from a 1400px-wide Figma frame: --u is one design pixel, scaled down on smaller screens. */
+.ics {
+  --u: calc(min(100vw, 1400px) / 1400);
+  --head: "Recoleta Alt", "Recoleta", "Fraunces Variable", Georgia, serif;
+  --body: "Nunito Sans", "Helvetica Neue", Arial, sans-serif;
+  --c-head: #303030;
+  --c-text: #606060;
+  --c-strong: #4a4a4a;
+  --red: #c4171b;
+  font-family: var(--body);
+  color: var(--c-text);
+  background: #fff;
+  overflow-x: clip;
+}
+.ics strong { font-weight: 600; color: var(--c-strong) }
+.ics img { display: block; max-width: none }
+
+/* ---------- Section shell ---------- */
+.ics-section { background: #fff }
+.ics-grey { background: #f5f5f5 }
+.ics-inner {
+  max-width: 1400px;
+  margin-inline: auto;
+  padding: calc(51 * var(--u)) max(20px, calc(70 * var(--u))) calc(48 * var(--u));
+}
+.ics-h2 {
+  font-family: var(--head);
+  font-variation-settings: "SOFT" 100, "WONK" 0, "opsz" 72;
+  font-weight: 700;
+  font-size: max(22px, calc(32 * var(--u)));
+  line-height: 1.25;
+  color: var(--c-head);
+}
+.ics-h2::after {
+  content: "";
+  display: block;
+  width: max(40px, calc(60 * var(--u)));
+  height: max(4px, calc(6 * var(--u)));
+  margin-top: calc(10 * var(--u));
+  border-radius: 99px;
+  background: var(--red);
+}
+.ics p,
+.ics-list {
+  font-size: max(15px, calc(24 * var(--u)));
+  line-height: 1.5;
+}
+.ics-h2 + p { margin-top: calc(31 * var(--u)) }
+.ics-h3 {
+  font-size: max(17px, calc(28 * var(--u)));
+  font-weight: 700;
+  line-height: 1.36;
+  color: var(--c-head);
+}
+.ics-h3 + p { margin-top: calc(16 * var(--u)) }
+.ics-list { padding-left: calc(36 * var(--u)) }
+.ics-list li { padding-left: calc(2 * var(--u)) }
+.ics-list li::marker { color: var(--c-text) }
+
+/* ---------- Hero ---------- */
+.ics-hero {
+  background: #0e0e0e center / cover no-repeat;
+  color: #fff;
+}
+.ics-hero-inner {
+  position: relative;
+  max-width: 1400px;
+  height: calc(680 * var(--u));
+  margin-inline: auto;
+}
+.ics-hero-logo { position: absolute; top: calc(61 * var(--u)); right: calc(81 * var(--u)); width: calc(150 * var(--u)); height: auto }
+.ics-hero-copy { position: absolute; left: calc(86 * var(--u)); top: calc(99 * var(--u)) }
+.ics-hero h1 {
+  font-family: var(--head);
+  font-variation-settings: "SOFT" 100, "WONK" 0, "opsz" 72;
+  font-weight: 700;
+  font-size: calc(52 * var(--u));
+  line-height: calc(64 * var(--u));
+}
+.ics-hero h3 { font-size: calc(24 * var(--u)); font-weight: 700; line-height: calc(34 * var(--u)) }
+.ics-hero p,
+.ics-hero li { font-size: calc(20 * var(--u)); line-height: calc(30 * var(--u)) }
+.ics-hero-meta { display: flex; margin-top: calc(52 * var(--u)); margin-bottom: calc(46 * var(--u)) }
+.ics-hero-meta > div:first-child { width: calc(290 * var(--u)) }
+.ics-hero-meta p { margin-top: calc(10 * var(--u)) }
+.ics-hero ul { margin-top: calc(10 * var(--u)); padding-left: calc(30 * var(--u)) }
+.ics-hero-laptop { position: absolute; left: calc(736 * var(--u)); top: calc(219 * var(--u)); width: calc(615 * var(--u)); height: auto }
+
+/* ---------- Project overview card ---------- */
+.ics-overview {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: calc(43 * var(--u));
+  padding: calc(27 * var(--u)) calc(32 * var(--u)) calc(30 * var(--u));
+  background: #fff;
+  border-radius: calc(28 * var(--u));
+  box-shadow: 0 calc(30 * var(--u)) calc(34 * var(--u)) rgba(0, 0, 0, .05);
+}
+.ics-overview h3 { font-size: max(16px, calc(26 * var(--u))); font-weight: 600; line-height: 1.385; color: var(--c-head) }
+.ics-overview ul { max-width: calc(330 * var(--u)); margin-top: calc(24 * var(--u)); padding-left: calc(33 * var(--u)) }
+.ics-overview li { font-size: max(14px, calc(22 * var(--u))); line-height: 1.5 }
+.ics-overview li + li { margin-top: calc(33 * var(--u)) }
+
+/* ---------- Research ---------- */
+.ics-h2 + .ics-h3 { margin-top: calc(27 * var(--u)) }
+.ics-competitors {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: calc(34 * var(--u));
+  margin-top: calc(30 * var(--u));
+  margin-bottom: calc(63 * var(--u));
+}
+.ics-glow {
+  position: absolute;
+  inset: -40% -10%;
+  background:
+    radial-gradient(closest-side, #8fd6fe33, transparent) 28% 30% / 16% 70% no-repeat,
+    radial-gradient(closest-side, #8fd6fe33, transparent) 62% 30% / 16% 70% no-repeat,
+    radial-gradient(closest-side, #8fd6fe33, transparent) 95% 35% / 16% 70% no-repeat;
+  filter: blur(30px);
+  pointer-events: none;
+}
+.ics-comp {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: calc(28 * var(--u));
+  height: max(80px, calc(142.6 * var(--u)));
+  padding-inline: calc(37 * var(--u));
+  background: rgba(255, 255, 255, .85);
+  border: 1px solid #aebad5;
+  border-radius: calc(7.4 * var(--u));
+}
+.ics-crop { position: relative; display: block; flex: none; overflow: hidden }
+.ics-crop img { position: absolute; max-width: none }
+.ics-comp .logo-zoho { width: max(30px, calc(74.9 * var(--u))) }
+.ics-comp .logo-celonis { width: max(28px, calc(68.5 * var(--u))) }
+.ics-comp .logo-odoo { flex: none; width: max(48px, calc(115.7 * var(--u))); height: auto }
+.ics-comp span { font-size: max(13px, calc(22.2 * var(--u))); line-height: 1.485 }
+.ics-competitors + .ics-h3 { margin-top: 0 }
+p + .ics-h3 { margin-top: calc(32 * var(--u)) }
+.ics-h3 + p:has(+ p) { margin-top: calc(11 * var(--u)) }
+.ics-tight { margin-top: calc(9 * var(--u)) }
+.ics-photos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: calc(30 * var(--u));
+  margin-block: calc(31 * var(--u)) calc(63 * var(--u));
+}
+.ics-photos .ics-crop { border-radius: calc(18.5 * var(--u)) }
+.ics-photos .p1 { width: 50.9%; margin-left: 2.1% }
+.ics-photos .p2 { width: 32.5% }
+.ics-photos .p3 { width: 32.5%; margin-top: calc(5 * var(--u)) }
+.ics-photos .p4 { width: 51.9% }
+.ics-photos + .ics-h3 { margin-top: 0 }
+.ics-photos + .ics-h3 + p { margin-top: calc(14 * var(--u)) }
+.ics-questions { margin-top: calc(12 * var(--u)) }
+.ics-questions li + li { margin-top: calc(14 * var(--u)) }
+
+/* ---------- Pain points ---------- */
+.ics-pain-label {
+  margin-top: calc(23 * var(--u));
+  font-size: max(15px, calc(24 * var(--u)));
+  font-weight: 600;
+  line-height: 1.5;
+  color: #ff1818;
+}
+.ics-pain-label small { font-size: .75em; font-weight: 400 }
+.ics-pain + .ics-pain-label { margin-top: calc(33 * var(--u)) }
+.ics-pain {
+  margin-top: calc(12 * var(--u));
+  padding: calc(22 * var(--u)) calc(30 * var(--u)) calc(24 * var(--u)) calc(57 * var(--u));
+  background: #ffeded;
+  border: 1px solid #eb6262;
+  border-radius: 12px;
+  font-size: max(14px, calc(22 * var(--u)));
+  line-height: 1.455;
+}
+.ics-pain li + li { margin-top: calc(16 * var(--u)) }
+
+/* ---------- Affinity, HMW, Ideation ---------- */
+.ics-affinity { width: 100%; height: auto; margin-top: calc(24 * var(--u)) }
+.ics-hmw { margin-top: calc(20 * var(--u)) }
+.ics-hmw li + li { margin-top: calc(12 * var(--u)) }
+.ics-ideation { width: 108.57%; height: auto; margin: calc(12 * var(--u)) 0 calc(-3 * var(--u)) -4.29% }
+.ics-ideation + p { margin-top: 0 }
+.ics-feedback { margin-top: calc(18 * var(--u)) }
+.ics-feedback li + li { margin-top: calc(11 * var(--u)) }
+.ics-after-list { margin-top: calc(11 * var(--u)) }
+
+/* ---------- Diagrams ---------- */
+.ics-diagrams { display: grid }
+.ics-diagram svg { display: block; width: 100%; height: auto }
+.ics-wire { margin-top: calc(36 * var(--u)); gap: calc(37 * var(--u)) }
+.ics-ia { margin-top: calc(43 * var(--u)); gap: calc(50 * var(--u)) }
+.ics-diagrams { overflow-x: auto }
+.ics-diagram { min-width: 640px }
+
+/* ---------- Benefits ---------- */
+.ics-benefits { margin-top: calc(34 * var(--u)) }
+.ics-benefits h3 { font-size: max(15px, calc(24 * var(--u))); font-weight: 600; line-height: 1.5; color: var(--c-head) }
+.ics-benefits h3 + .ics-list { margin-top: calc(4 * var(--u)) }
+.ics-benefits .ics-list + h3 { margin-top: calc(20 * var(--u)) }
+
+/* ---------- Challenges ---------- */
+.ics-challenges { list-style: none; counter-reset: ch; margin-top: calc(35 * var(--u)) }
+.ics-challenges li { counter-increment: ch }
+.ics-challenges li + li { margin-top: calc(21 * var(--u)) }
+.ics-challenges h3 {
+  position: relative;
+  padding-left: calc(42 * var(--u));
+  font-size: max(17px, calc(28 * var(--u)));
+  font-weight: 600;
+  line-height: 1.36;
+  color: var(--c-head);
+}
+.ics-challenges h3::before { content: counter(ch) "."; position: absolute; left: calc(12 * var(--u)) }
+.ics-challenges p { margin-top: calc(8 * var(--u)) }
+
+/* ---------- Designed screens ---------- */
+.ics-overview-board { width: 100%; height: auto; margin-top: calc(31 * var(--u)) }
+.ics-screen-section .ics-inner { padding-bottom: 0 }
+.ics-screen-section .ics-h2 + p,
+.ics-screen-section .ics-h2 + .ics-list { margin-top: calc(31 * var(--u)) }
+.ics-screen { width: 98%; height: auto; margin-left: 3.25% }
+.ics-last .ics-inner { padding-bottom: calc(60 * var(--u)) }
+
+/* ---------- Small screens ---------- */
+@media (width <= 760px) {
+  .ics-hero-inner { height: auto; padding: 32px 20px 28px }
+  .ics-hero-logo { top: 28px; right: 20px; width: 96px }
+  .ics-hero-copy { position: static; padding-top: 44px }
+  .ics-hero h1 { font-size: 30px; line-height: 38px }
+  .ics-hero h3 { font-size: 17px; line-height: 26px }
+  .ics-hero p, .ics-hero li { font-size: 15px; line-height: 23px }
+  .ics-hero-meta { margin: 24px 0 22px }
+  .ics-hero-meta > div:first-child { width: 55% }
+  .ics-hero ul { padding-left: 20px }
+  .ics-hero-laptop { position: static; width: 100%; margin-top: 24px }
+  .ics-overview { grid-template-columns: 1fr; gap: 20px; padding: 20px; border-radius: 16px }
+  .ics-overview ul { max-width: none; margin-top: 8px; padding-left: 20px }
+  .ics-overview li + li { margin-top: 8px }
+  .ics-competitors { grid-template-columns: 1fr; gap: 12px }
+  .ics-comp { padding-inline: 18px; gap: 16px }
+  .ics-photos { gap: 10px }
+  .ics-photos .ics-crop { width: 100% !important; margin: 0 !important; border-radius: 10px }
+  .ics-list { padding-left: 22px }
+  .ics-pain { padding: 14px 16px 14px 34px }
+  .ics-challenges h3 { padding-left: 24px }
+  .ics-challenges h3::before { left: 0 }
+  .ics-inner { padding-block: 36px 32px }
+}

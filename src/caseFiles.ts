@@ -53,7 +53,7 @@ export const caseFiles = {
       bg: '#fff0c4',
       theme: 'light',
       accent: '#b3261e',
-      href: '',
+      href: '/case-study/inventory',
       back: {
         brief: 'Manual workflows slowed everyone down and created gaps in inventory production & distribution.',
         under: 'Chaotic paper trails and no way to forecast inventory. Friction between centres over availability and returns of goods, and missing or unaccounted inventory.',
