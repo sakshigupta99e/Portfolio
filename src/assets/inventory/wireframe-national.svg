@@ -1,0 +1,299 @@
+<svg width="1260" height="779" viewBox="70 210 1260 779" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 1984077832">
+<rect width="1400" height="2103" fill="white"/>
+<g id="Frame 1707486519">
+<g id="Frame 1707486483">
+<g id="Frame 1707486514">
+<text id="Wireframing" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="FONTSPRING DEMO - Recoleta Alt Bold" font-size="32" letter-spacing="0em"><tspan x="70" y="80.74">Wireframing</tspan></text>
+<g id="Vector">
+<path d="M70 104H130Z" fill-rule="evenodd" clip-rule="evenodd" fill="#40706D"/>
+<mask id="stroke0_3905_47617" maskUnits="userSpaceOnUse" x="67" y="101" width="66" height="6" fill="black">
+<rect fill="white" x="67" y="101" width="66" height="6"/>
+<path d="M70 104H130Z" fill-rule="evenodd" clip-rule="evenodd"/>
+</mask>
+<path d="M70 104H130" stroke-width="6" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#C4171B" mask="url(#stroke0_3905_47617)"/>
+</g>
+</g>
+<text id="After ideating &#38; updating the flow 1st draft of wireframes were made &#38; journey was mapped." fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Nunito Sans" font-size="24" letter-spacing="0em"><tspan x="70" y="163.896">After ideating &#38; updating the flow 1st draft of wireframes were made &#38; journey was mapped.</tspan></text>
+</g>
+<g id="Frame 1707486486" filter="url(#filter0_d_3905_47617)">
+<rect x="70.6944" y="210.694" width="1258.61" height="778.151" rx="19.3056" stroke="#E1E1E6" stroke-width="1.38873" shape-rendering="crispEdges"/>
+<g id="Frame 1707484356">
+<g id="Rectangle 34626287">
+<path id="Rectangle 34626261" d="M405.083 616.887C402.142 615.911 402.045 611.787 404.937 610.674L465.077 587.516C466.862 586.829 468.836 586.811 470.633 587.465L528.613 608.566C531.49 609.614 531.515 613.674 528.65 614.756L470.474 636.729C468.773 637.371 466.904 637.409 465.179 636.836L405.083 616.887Z" fill="#FFE4DE"/>
+<text id="Edit Details" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="434.338" y="616.76">Edit Details</tspan></text>
+</g>
+<g id="Rectangle 34626270">
+<path id="Rectangle 34626261_2" d="M1169.05 634.04C1166.11 633.064 1166.01 628.941 1168.9 627.827L1229.04 604.67C1230.83 603.982 1232.8 603.964 1234.6 604.618L1292.58 625.72C1295.46 626.767 1295.48 630.828 1292.62 631.91L1234.44 653.882C1232.74 654.524 1230.87 654.562 1229.14 653.989L1169.05 634.04Z" fill="#FFE4DE"/>
+<text id="Edit Details_2" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="1204.87" y="626.913">Manage &#10;</tspan><tspan x="1193.96" y="640.913">Stock In/Out</tspan></text>
+</g>
+<g id="Rectangle 34626264">
+<path id="Rectangle 34626261_3" d="M239.503 743.543C236.562 742.567 236.465 738.443 239.356 737.33L299.497 714.172C301.282 713.485 303.255 713.466 305.053 714.121L363.033 735.222C365.91 736.269 365.935 740.33 363.07 741.412L304.894 763.384C303.193 764.026 301.324 764.064 299.599 763.492L239.503 743.543Z" fill="#FFE4DE"/>
+<text id="Edit Details_3" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="267.856" y="736.416">Single/Bulk </tspan><tspan x="280.219" y="750.416">Upload</tspan></text>
+</g>
+<g id="Rectangle 34626271">
+<path id="Rectangle 34626261_4" d="M947.571 814.793C944.631 813.817 944.534 809.694 947.425 808.58L1007.57 785.422C1009.35 784.735 1011.32 784.717 1013.12 785.371L1071.1 806.473C1073.98 807.52 1074 811.581 1071.14 812.663L1012.96 834.635C1011.26 835.277 1009.39 835.315 1007.67 834.742L947.571 814.793Z" fill="#FFE4DE"/>
+<text id="Edit Details_4" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="991.586" y="807.666">Single </tspan><tspan x="988.287" y="821.666">Upload</tspan></text>
+</g>
+<g id="Rectangle 34626272">
+<path id="Rectangle 34626261_5" d="M1086.77 816.77C1083.83 815.794 1083.73 811.67 1086.62 810.557L1146.76 787.399C1148.55 786.712 1150.52 786.693 1152.32 787.348L1210.3 808.449C1213.17 809.496 1213.2 813.557 1210.33 814.639L1152.16 836.611C1150.46 837.254 1148.59 837.292 1146.86 836.719L1086.77 816.77Z" fill="#FFE4DE"/>
+<text id="Edit Details_5" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="1130.07" y="809.643">Check </tspan><tspan x="1113.67" y="823.643">Forecasting</tspan></text>
+</g>
+<g id="Rectangle 34626263">
+<path id="Rectangle 34626262" d="M257.11 607.461C258.32 605.547 260.427 604.387 262.691 604.387H366.48C368.09 604.387 369.028 606.206 368.093 607.517L342.171 643.869C340.932 645.606 338.929 646.638 336.795 646.638H235.943C234.383 646.638 233.436 644.918 234.269 643.599L257.11 607.461Z" fill="#FFE6C8"/>
+<text id="Edit Details_6" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="247.465" y="628.665">Add New Product</tspan></text>
+</g>
+<g id="Rectangle 34626273">
+<path id="Rectangle 34626262_2" d="M982.335 670.794C983.545 668.88 985.651 667.719 987.916 667.719H1091.7C1093.31 667.719 1094.25 669.539 1093.32 670.85L1067.4 707.202C1066.16 708.939 1064.15 709.97 1062.02 709.97H961.168C959.608 709.97 958.66 708.25 959.494 706.932L982.335 670.794Z" fill="#FFE6C8"/>
+<text id="Add in Production" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="1004.65" y="686.504">Add in </tspan><tspan x="991.205" y="700.504">Production</tspan></text>
+</g>
+<g id="Rectangle 34626268">
+<path id="Rectangle 34626262_3" d="M807.762 718.289C808.972 716.375 811.078 715.215 813.342 715.215H917.132C918.742 715.215 919.679 717.034 918.744 718.345L892.822 754.697C891.583 756.435 889.581 757.466 887.447 757.466H786.595C785.035 757.466 784.087 755.746 784.921 754.427L807.762 718.289Z" fill="#FFE6C8"/>
+<text id="Edit Details_7" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="820.869" y="739.493">Accepted</tspan></text>
+</g>
+<g id="Rectangle 34626269">
+<path id="Rectangle 34626262_4" d="M633.784 606.805C634.994 604.89 637.1 603.73 639.365 603.73H743.154C744.764 603.73 745.701 605.549 744.767 606.86L718.844 643.212C717.605 644.95 715.603 645.981 713.469 645.981H612.617C611.057 645.981 610.11 644.261 610.943 642.942L633.784 606.805Z" fill="#FFE6C8"/>
+<text id="Edit Details_8" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="643.68" y="628.008">Fulfil Order</tspan></text>
+</g>
+<g id="Frame 1707483240">
+<rect x="242.243" y="386.697" width="113.55" height="42.2511" rx="6.60174" fill="#EAF1FF"/>
+<text id="Products" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="272.323" y="412.022">Products</tspan></text>
+</g>
+<g id="Frame 1707483241">
+<rect x="97.7744" y="386.697" width="113.55" height="42.2511" rx="6.60174" fill="#EAF1FF"/>
+<text id="Products_2" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="124.603" y="403.022">Inventory &#10;</tspan><tspan x="120.8" y="421.022">Dashboard</tspan></text>
+</g>
+<g id="Frame 1707483226">
+<rect x="244.229" y="495.545" width="113.55" height="42.2511" rx="6.60174" fill="#F4DBFF"/>
+<text id="Products_3" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="275.357" y="520.871">View List</tspan></text>
+</g>
+<g id="Frame 1707483236">
+<rect x="983.96" y="494.88" width="113.55" height="42.2511" rx="6.60174" fill="#F4DBFF"/>
+<text id="Products_4" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="1015.09" y="520.206">View List</tspan></text>
+</g>
+<g id="Frame 1707483239">
+<rect x="1173.77" y="494.88" width="113.55" height="42.2511" rx="6.60174" fill="#F4DBFF"/>
+<text id="Products_5" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="1186.74" y="520.206">View Stock List</tspan></text>
+</g>
+<g id="Frame 1707483229">
+<rect x="795" y="497.521" width="113.55" height="42.2511" rx="6.60174" fill="#F4DBFF"/>
+<text id="Products_6" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="812.635" y="513.846">Return order &#10;</tspan><tspan x="824.172" y="531.846">Received</tspan></text>
+</g>
+<g id="Frame 1707483233">
+<rect x="620.896" y="494.88" width="113.55" height="42.2511" rx="6.60174" fill="#F4DBFF"/>
+<text id="Products_7" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="620.185" y="520.206">Order List Received</tspan></text>
+</g>
+<g id="Frame 1707483227">
+<rect x="400.559" y="502.14" width="113.55" height="42.2511" rx="6.60174" fill="#F4DBFF"/>
+<text id="Products_8" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="420.748" y="527.466">View Details</tspan></text>
+</g>
+<g id="Frame 1707483237">
+<rect x="983.96" y="603.73" width="113.55" height="42.2511" rx="6.60174" fill="#F4DBFF"/>
+<text id="Products_9" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="1004.15" y="629.055">View Details</tspan></text>
+</g>
+<g id="Frame 1707483230">
+<rect x="795" y="606.361" width="113.55" height="42.2511" rx="6.60174" fill="#F4DBFF"/>
+<text id="Products_10" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="815.189" y="631.687">View Details</tspan></text>
+</g>
+<g id="Frame 1707483228">
+<rect x="243.562" y="820.761" width="113.55" height="42.2511" rx="6.60174" fill="#F4DBFF"/>
+<text id="Products_11" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="255.203" y="846.087">Product Added</tspan></text>
+</g>
+<g id="Frame 1707483238">
+<rect x="952.294" y="910.479" width="113.55" height="42.2511" rx="6.60174" fill="#F4DBFF"/>
+<text id="Products_12" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="963.935" y="935.804">Product Added</tspan></text>
+</g>
+<g id="Frame 1707483231">
+<rect x="795" y="824.064" width="113.55" height="42.2511" rx="6.60174" fill="#F4DBFF"/>
+<text id="Products_13" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="801.959" y="849.389">Order Processed</tspan></text>
+</g>
+<g id="Frame 1707483234">
+<rect x="620.896" y="712.576" width="113.55" height="42.2511" rx="6.60174" fill="#F4DBFF"/>
+<text id="Products_14" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="645.866" y="737.901">Ship Order</tspan></text>
+</g>
+<g id="Frame 1707483235">
+<rect x="620.896" y="821.419" width="113.55" height="42.2511" rx="6.60174" fill="#F4DBFF"/>
+<text id="Products_15" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="630.204" y="846.744">Track Shipment</tspan></text>
+</g>
+<g id="Frame 1707483242">
+<rect x="444.107" y="386.697" width="113.55" height="42.2511" rx="6.60174" fill="#EAF1FF"/>
+<text id="Products_16" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="471.287" y="412.022">Packages </tspan></text>
+</g>
+<text id="Same as Product Flow" fill="#606060" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="10.5548" font-weight="600" letter-spacing="0em"><tspan x="444.115" y="482.805">Same as Product Flow</tspan></text>
+<g id="Frame 1707483243">
+<rect x="616.943" y="386.034" width="113.55" height="42.2511" rx="6.60174" fill="#EAF1FF"/>
+<text id="Products_17" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="626.844" y="411.36">Purchase Order</tspan></text>
+</g>
+<g id="Frame 1707483244">
+<rect x="795" y="386.034" width="113.55" height="42.2511" rx="6.60174" fill="#EAF1FF"/>
+<text id="Products_18" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="828.748" y="411.36">Returns</tspan></text>
+</g>
+<g id="Frame 1707483245">
+<rect x="1001.77" y="386.034" width="113.55" height="42.2511" rx="6.60174" fill="#EAF1FF"/>
+<text id="Products_19" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="1025.75" y="411.36">Production</tspan></text>
+</g>
+<g id="Frame 1707483246">
+<rect x="1173.87" y="386.034" width="113.55" height="42.2511" rx="6.60174" fill="#EAF1FF"/>
+<text id="Products_20" fill="#303030" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12" font-weight="500" letter-spacing="0em"><tspan x="1204" y="402.36">Manage &#10;</tspan><tspan x="1193.09" y="420.36">Stock In/Out</tspan></text>
+</g>
+<g id="Frame 1707483221">
+<rect x="532.91" y="254.25" width="301.817" height="57.1935" rx="28.5968" fill="#F7DE9F"/>
+<text id="Left Navigation - Inventory Management (National)" fill="black" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="14.8131" letter-spacing="0em"><tspan x="622.671" y="277.032">Left Navigation -&#10;</tspan><tspan x="555.332" y="299.032"> Inventory Management (National)</tspan></text>
+</g>
+<path id="Line 558" d="M301.453 436.833C301.453 436.557 301.229 436.333 300.953 436.333C300.677 436.333 300.453 436.557 300.453 436.833L300.953 436.833L301.453 436.833ZM300.953 436.833L300.453 436.833L300.453 483.129L300.953 483.129L301.453 483.129L301.453 436.833L300.953 436.833ZM300.953 487.629L303.84 482.629L298.066 482.629L300.953 487.629Z" fill="#606060"/>
+<path id="Line 590" d="M499.354 437.469C499.354 437.193 499.131 436.969 498.854 436.969C498.578 436.969 498.354 437.193 498.354 437.469L498.854 437.469L499.354 437.469ZM498.854 437.469L498.354 437.469L498.354 461.994L498.854 461.994L499.354 461.994L499.354 437.469L498.854 437.469ZM498.854 466.494L501.741 461.494L495.968 461.494L498.854 466.494Z" fill="#606060"/>
+<path id="Line 576" d="M1051.09 436.172C1051.09 435.896 1050.87 435.672 1050.59 435.672C1050.31 435.672 1050.09 435.896 1050.09 436.172L1050.59 436.172L1051.09 436.172ZM1050.59 436.172L1050.09 436.172L1050.09 482.467L1050.59 482.467L1051.09 482.467L1051.09 436.172L1050.59 436.172ZM1050.59 486.967L1053.48 481.967L1047.7 481.967L1050.59 486.967Z" fill="#606060"/>
+<path id="Line 588" d="M1231 436.172C1231 435.896 1230.78 435.672 1230.5 435.672C1230.23 435.672 1230 435.896 1230 436.172L1230.5 436.172L1231 436.172ZM1230.5 436.172L1230 436.172L1230 482.467L1230.5 482.467L1231 482.467L1231 436.172L1230.5 436.172ZM1230.5 486.967L1233.39 481.967L1227.62 481.967L1230.5 486.967Z" fill="#606060"/>
+<path id="Line 584" d="M1051.09 545.014C1051.09 544.738 1050.87 544.514 1050.59 544.514C1050.31 544.514 1050.09 544.738 1050.09 545.014L1050.59 545.014L1051.09 545.014ZM1050.59 545.014L1050.09 545.014L1050.09 591.309L1050.59 591.309L1051.09 591.309L1051.09 545.014L1050.59 545.014ZM1050.59 595.809L1053.48 590.809L1047.7 590.809L1050.59 595.809Z" fill="#606060"/>
+<path id="Line 589" d="M1231 545.014C1231 544.738 1230.78 544.514 1230.5 544.514C1230.23 544.514 1230 544.738 1230 545.014L1230.5 545.014L1231 545.014ZM1230.5 545.014L1230 545.014L1230 591.309L1230.5 591.309L1231 591.309L1231 545.014L1230.5 545.014ZM1230.5 595.809L1233.39 590.809L1227.62 590.809L1230.5 595.809Z" fill="#606060"/>
+<path id="Line 566" d="M851.861 438.811C851.861 438.535 851.637 438.311 851.361 438.311C851.085 438.311 850.861 438.535 850.861 438.811L851.361 438.811L851.861 438.811ZM851.361 438.811L850.861 438.811L850.861 485.106L851.361 485.106L851.861 485.106L851.861 438.811L851.361 438.811ZM851.361 489.606L854.248 484.606L848.475 484.606L851.361 489.606Z" fill="#606060"/>
+<path id="Line 575" d="M851.861 547.656C851.861 547.38 851.637 547.156 851.361 547.156C851.085 547.156 850.861 547.38 850.861 547.656L851.361 547.656L851.861 547.656ZM851.361 547.656L850.861 547.656L850.861 593.951L851.361 593.951L851.861 593.951L851.861 547.656L851.361 547.656ZM851.361 598.451L854.248 593.451L848.475 593.451L851.361 598.451Z" fill="#606060"/>
+<path id="Line 570" d="M678.131 436.172C678.131 435.896 677.907 435.672 677.631 435.672C677.355 435.672 677.131 435.896 677.131 436.172L677.631 436.172L678.131 436.172ZM677.631 436.172L677.131 436.172L677.131 482.467L677.631 482.467L678.131 482.467L678.131 436.172L677.631 436.172ZM677.631 486.967L680.518 481.967L674.744 481.967L677.631 486.967Z" fill="#606060"/>
+<path id="Line 564" d="M362.303 520.938C361.756 520.938 361.313 521.381 361.313 521.928C361.313 522.474 361.756 522.917 362.303 522.917L362.303 521.928L362.303 520.938ZM362.303 521.928L362.303 522.917L389.679 522.917L389.679 521.928L389.679 520.938L362.303 520.938L362.303 521.928ZM398.585 521.928L388.69 516.215L388.69 527.641L398.585 521.928Z" fill="#606060"/>
+<path id="Line 565" d="M467.695 549.633C467.695 549.357 467.471 549.133 467.195 549.133C466.919 549.133 466.695 549.357 466.695 549.633L467.195 549.633L467.695 549.633ZM467.195 549.633L466.695 549.633L466.695 576.138L467.195 576.138L467.695 576.138L467.695 549.633L467.195 549.633ZM467.195 580.638L470.082 575.638L464.309 575.638L467.195 580.638Z" fill="#606060"/>
+<path id="Line 559" d="M301.453 545.677C301.453 545.401 301.229 545.177 300.953 545.177C300.677 545.177 300.453 545.401 300.453 545.677L300.953 545.677L301.453 545.677ZM300.953 545.677L300.453 545.677L300.453 591.972L300.953 591.972L301.453 591.972L301.453 545.677L300.953 545.677ZM300.953 596.472L303.84 591.472L298.066 591.472L300.953 596.472Z" fill="#606060"/>
+<path id="Line 568" d="M851.861 656.507C851.861 656.231 851.637 656.007 851.361 656.007C851.085 656.007 850.861 656.231 850.861 656.507L851.361 656.507L851.861 656.507ZM851.361 656.507L850.861 656.507L850.861 702.802L851.361 702.802L851.861 702.802L851.861 656.507L851.361 656.507ZM851.361 707.302L854.248 702.302L848.475 702.302L851.361 707.302Z" fill="#606060"/>
+<path id="Line 572" d="M678.131 545.014C678.131 544.738 677.907 544.514 677.631 544.514C677.355 544.514 677.131 544.738 677.131 545.014L677.631 545.014L678.131 545.014ZM677.631 545.014L677.131 545.014L677.131 591.309L677.631 591.309L678.131 591.309L678.131 545.014L677.631 545.014ZM677.631 595.809L680.518 590.809L674.744 590.809L677.631 595.809Z" fill="#606060"/>
+<path id="Line 569" d="M851.861 765.345C851.861 765.069 851.637 764.845 851.361 764.845C851.085 764.845 850.861 765.069 850.861 765.345L851.361 765.345L851.861 765.345ZM851.361 765.345L850.861 765.345L850.861 811.64L851.361 811.64L851.861 811.64L851.861 765.345L851.361 765.345ZM851.361 816.14L854.248 811.14L848.475 811.14L851.361 816.14Z" fill="#606060"/>
+<path id="Line 586" d="M1009.53 848.469C1009.53 848.193 1009.3 847.969 1009.03 847.969C1008.75 847.969 1008.53 848.193 1008.53 848.469L1009.03 848.469L1009.53 848.469ZM1009.03 848.469L1008.53 848.469L1008.53 894.764L1009.03 894.764L1009.53 894.764L1009.53 848.469L1009.03 848.469ZM1009.03 899.264L1011.92 894.264L1006.14 894.264L1009.03 899.264Z" fill="#606060"/>
+<path id="Line 573" d="M678.131 653.864C678.131 653.588 677.907 653.364 677.631 653.364C677.355 653.364 677.131 653.588 677.131 653.864L677.631 653.864L678.131 653.864ZM677.631 653.864L677.131 653.864L677.131 700.159L677.631 700.159L678.131 700.159L678.131 653.864L677.631 653.864ZM677.631 704.659L680.518 699.659L674.744 699.659L677.631 704.659Z" fill="#606060"/>
+<path id="Line 574" d="M678.131 762.709C678.131 762.433 677.907 762.209 677.631 762.209C677.355 762.209 677.131 762.433 677.131 762.709L677.631 762.709L678.131 762.709ZM677.631 762.709L677.131 762.709L677.131 809.004L677.631 809.004L678.131 809.004L678.131 762.709L677.631 762.709ZM677.631 813.504L680.518 808.504L674.744 808.504L677.631 813.504Z" fill="#606060"/>
+<path id="Line 560" d="M301.453 654.522C301.453 654.246 301.229 654.022 300.953 654.022C300.677 654.022 300.453 654.246 300.453 654.522L300.953 654.522L301.453 654.522ZM300.953 654.522L300.453 654.522L300.453 700.818L300.953 700.818L301.453 700.818L301.453 654.522L300.953 654.522ZM300.953 705.318L303.84 700.318L298.066 700.318L300.953 705.318Z" fill="#606060"/>
+<path id="Line 759" d="M301.453 769.969C301.453 769.693 301.229 769.469 300.953 769.469C300.677 769.469 300.453 769.693 300.453 769.969L300.953 769.969L301.453 769.969ZM300.953 769.969L300.453 769.969L300.453 806.369L300.953 806.369L301.453 806.369L301.453 769.969L300.953 769.969ZM300.953 810.869L303.84 805.869L298.066 805.869L300.953 810.869Z" fill="#606060"/>
+<path id="Line 585" d="M1107.48 438.811C1107.48 438.535 1107.71 438.311 1107.98 438.311C1108.26 438.311 1108.48 438.535 1108.48 438.811L1107.98 438.811L1107.48 438.811ZM1107.98 694.106L1108.48 694.106L1108.48 694.606L1107.98 694.606L1107.98 694.106ZM1107.98 438.811L1108.48 438.811L1108.48 694.106L1107.98 694.106L1107.48 694.106L1107.48 438.811L1107.98 438.811ZM1107.98 694.106L1107.98 694.606L1092.03 694.606L1092.03 694.106L1092.03 693.606L1107.98 693.606L1107.98 694.106ZM1087.53 694.106L1092.53 691.219L1092.53 696.992L1087.53 694.106Z" fill="#606060"/>
+<path id="Union" d="M1010.19 742.581H1150.52V741.601H1152.5V767.329H1157.22L1151.51 777.223L1145.8 767.329H1150.52V743.581H1010.19V773.544H1012.57L1009.69 778.544L1006.8 773.544H1009.19V743.581H1009.02V742.581H1009.19V717.854H1010.19V742.581Z" fill="#606060"/>
+<line id="Line 756" x1="675.128" y1="318.751" x2="675.128" y2="351.735" stroke-width="0.925819" stroke="#606060"/>
+<line id="Line 758" x1="675.128" y1="351.468" x2="675.128" y2="378.514" stroke-width="0.925819" stroke="#606060"/>
+<line id="Line 763" x1="848.067" y1="351.468" x2="848.067" y2="378.514" stroke-width="0.925819" stroke="#606060"/>
+<line id="Line 764" x1="1061" y1="351.468" x2="1061" y2="378.514" stroke-width="0.925819" stroke="#606060"/>
+<line id="Line 765" x1="1230.81" y1="351.468" x2="1230.81" y2="378.514" stroke-width="0.925819" stroke="#606060"/>
+<line id="Line 760" x1="154.713" y1="351.468" x2="154.713" y2="378.514" stroke-width="0.925819" stroke="#606060"/>
+<line id="Line 761" x1="293.586" y1="351.468" x2="293.586" y2="378.514" stroke-width="0.925819" stroke="#606060"/>
+<line id="Line 762" x1="497.266" y1="351.468" x2="497.266" y2="378.514" stroke-width="0.925819" stroke="#606060"/>
+<line id="Line 757" x1="154" y1="350.784" x2="1231" y2="350.784" stroke-width="0.659676" stroke="#606060"/>
+</g>
+</g>
+<g id="Frame 1707486487" filter="url(#filter1_d_3905_47617)">
+<rect x="70.6944" y="1026.23" width="1258.61" height="1026.61" rx="36.3384" stroke="#E1E1E6" stroke-width="1.38873" shape-rendering="crispEdges"/>
+<g id="Group 1707484357">
+<g id="Rectangle 34626277">
+<path id="Rectangle 34626261_6" d="M965.022 1699.92C961.551 1698.76 961.437 1693.9 964.849 1692.58L1035.84 1665.25C1037.94 1664.44 1040.27 1664.42 1042.39 1665.19L1110.83 1690.09C1114.23 1691.33 1114.25 1696.12 1110.87 1697.4L1042.21 1723.34C1040.2 1724.09 1037.99 1724.14 1035.96 1723.46L965.022 1699.92Z" fill="#FFE4DE"/>
+<text id="Edit Details_9" fill="black" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12.4676" letter-spacing="0em"><tspan x="1003.72" y="1689.67">Single/Bulk </tspan><tspan x="1015.66" y="1708.67">Upload</tspan></text>
+</g>
+<g id="Rectangle 34626280">
+<path id="Rectangle 34626262_5" d="M506.831 1628.05C508.259 1625.79 510.745 1624.42 513.418 1624.42H635.924C637.824 1624.42 638.931 1626.57 637.827 1628.12L607.23 1671.02C605.768 1673.07 603.405 1674.29 600.886 1674.29H481.847C480.005 1674.29 478.887 1672.26 479.87 1670.7L506.831 1628.05Z" fill="#FFE6C8"/>
+<text id="Edit Details_10" fill="black" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12.4676" letter-spacing="0em"><tspan x="498.622" y="1643.93">Set Min/Max Buffer </tspan><tspan x="526.315" y="1662.93">stock unit</tspan></text>
+</g>
+<g id="Rectangle 34626281">
+<path id="Rectangle 34626262_6" d="M985.807 1527.58C987.235 1525.32 989.721 1523.95 992.394 1523.95H1114.9C1116.8 1523.95 1117.91 1526.1 1116.8 1527.65L1086.21 1570.55C1084.74 1572.61 1082.38 1573.82 1079.86 1573.82H960.823C958.982 1573.82 957.863 1571.79 958.847 1570.24L985.807 1527.58Z" fill="#FFE6C8"/>
+<text id="Edit Details_11" fill="black" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12.4676" letter-spacing="0em"><tspan x="986.9" y="1543.47">Create Material </tspan><tspan x="999.934" y="1562.47">Distribution </tspan></text>
+</g>
+<g id="Rectangle 34626283">
+<path id="Rectangle 34626262_7" d="M714 1769.02C715.428 1766.76 717.914 1765.39 720.587 1765.39H843.093C844.993 1765.39 846.1 1767.54 844.996 1769.08L814.399 1811.99C812.937 1814.04 810.573 1815.26 808.055 1815.26H689.015C687.174 1815.26 686.056 1813.23 687.039 1811.67L714 1769.02Z" fill="#FFE6C8"/>
+<text id="Edit Details_12" fill="black" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12.4676" letter-spacing="0em"><tspan x="708.676" y="1794.9">Create New order </tspan></text>
+</g>
+<g id="Rectangle 34626285">
+<path id="Rectangle 34626262_8" d="M698.424 1894.41C699.852 1892.15 702.338 1890.78 705.01 1890.78H827.517C829.417 1890.78 830.523 1892.93 829.42 1894.47L798.823 1937.38C797.361 1939.43 794.997 1940.65 792.479 1940.65H673.439C671.598 1940.65 670.479 1938.62 671.463 1937.06L698.424 1894.41Z" fill="#FFE6C8"/>
+<text id="Edit Details_13" fill="black" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12.4676" letter-spacing="0em"><tspan x="689.953" y="1920.29">Check Forecasting</tspan></text>
+</g>
+<g id="Frame 1707483247">
+<rect x="490.064" y="1192.95" width="134.027" height="49.8705" rx="7.79227" fill="#EAF1FF"/>
+<text id="Products_21" fill="black" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12.4676" letter-spacing="0em"><tspan x="496.311" y="1222.25">Products/Packages</tspan></text>
+</g>
+<g id="Frame 1707483248">
+<rect x="280.562" y="1192.95" width="134.027" height="49.8705" rx="7.79227" fill="#EAF1FF"/>
+<text id="Products_22" fill="black" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12.4676" letter-spacing="0em"><tspan x="316.948" y="1212.75">Inventory &#10;</tspan><tspan x="312.76" y="1231.75">Dashboard</tspan></text>
+</g>
+<g id="Frame 1707483249">
+<rect x="480.72" y="1337.81" width="134.027" height="49.8705" rx="7.79227" fill="#F4DBFF"/>
+<text id="Products_23" fill="black" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12.4676" letter-spacing="0em"><tspan x="521.593" y="1367.11">View List</tspan></text>
+</g>
+<g id="Frame 1707483250">
+<rect x="947.234" y="1320.68" width="134.027" height="49.8705" rx="7.79227" fill="#F4DBFF"/>
+<text id="Products_24" fill="black" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12.4676" letter-spacing="0em"><tspan x="988.107" y="1349.98">View List</tspan></text>
+</g>
+<g id="Frame 1707483253">
+<rect x="729.942" y="1316.01" width="134.027" height="49.8705" rx="7.79227" fill="#F4DBFF"/>
+<text id="Products_25" fill="black" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12.4676" letter-spacing="0em"><tspan x="743.445" y="1345.31">View Ordered List</tspan></text>
+</g>
+<g id="Frame 1707483254">
+<rect x="480.72" y="1478" width="134.027" height="49.8705" rx="7.79227" fill="#F4DBFF"/>
+<text id="Products_26" fill="black" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12.4676" letter-spacing="0em"><tspan x="510.264" y="1507.3">View Details</tspan></text>
+</g>
+<g id="Frame 1707483269">
+<rect x="729.942" y="1444.51" width="134.027" height="49.8705" rx="7.79227" fill="#F4DBFF"/>
+<text id="Products_27" fill="black" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12.4676" letter-spacing="0em"><tspan x="759.486" y="1473.81">View Details</tspan></text>
+</g>
+<g id="Frame 1707483255">
+<rect x="947.234" y="1449.18" width="134.027" height="49.8705" rx="7.79227" fill="#F4DBFF"/>
+<text id="Products_28" fill="black" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12.4676" letter-spacing="0em"><tspan x="976.778" y="1478.48">View Details</tspan></text>
+</g>
+<g id="Frame 1707483260">
+<rect x="675.424" y="1967.1" width="134.027" height="49.8705" rx="7.79227" fill="#F4DBFF"/>
+<text id="Products_29" fill="black" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12.4676" letter-spacing="0em"><tspan x="687.173" y="1996.4">Single /Bulk Order</tspan></text>
+</g>
+<g id="Frame 1707483261">
+<rect x="722.934" y="1706.2" width="134.027" height="49.8705" rx="7.79227" fill="#F4DBFF"/>
+<text id="Products_30" fill="black" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12.4676" letter-spacing="0em"><tspan x="741.44" y="1735.5">Track Shipment</tspan></text>
+</g>
+<g id="Frame 1707483263">
+<rect x="740.846" y="1192.17" width="134.027" height="49.8705" rx="7.79227" fill="#EAF1FF"/>
+<text id="Products_31" fill="black" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12.4676" letter-spacing="0em"><tspan x="786.972" y="1221.47">Orders</tspan></text>
+</g>
+<g id="Frame 1707483265">
+<rect x="970.598" y="1192.17" width="134.027" height="49.8705" rx="7.79227" fill="#EAF1FF"/>
+<text id="Products_32" fill="black" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12.4676" letter-spacing="0em"><tspan x="975.316" y="1221.47">Material Distribution</tspan></text>
+</g>
+<g id="Frame 1707483268">
+<rect x="557" y="1062.11" width="269.473" height="52.9599" rx="26.48" fill="#F7DE9F"/>
+<text id="Left Navigation - Inventory Management (Centre)" fill="black" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12.4612" letter-spacing="0em"><tspan x="640.297" y="1083.45">Left Navigation -&#10;</tspan><tspan x="588.64" y="1102.45"> Inventory Management (Centre)</tspan></text>
+</g>
+<path id="Line 590_2" d="M559.883 1263.83C559.883 1263.55 559.659 1263.33 559.383 1263.33C559.107 1263.33 558.883 1263.55 558.883 1263.83L559.383 1263.83L559.883 1263.83ZM559.383 1263.83L558.883 1263.83L558.883 1319.29L559.383 1319.29L559.883 1319.29L559.883 1263.83L559.383 1263.83ZM559.383 1323.79L562.27 1318.79L556.496 1318.79L559.383 1323.79Z" fill="#606060"/>
+<path id="Line 591" d="M1014.71 1251.36C1014.71 1251.09 1014.49 1250.86 1014.21 1250.86C1013.94 1250.86 1013.71 1251.09 1013.71 1251.36L1014.21 1251.36L1014.71 1251.36ZM1014.21 1251.36L1013.71 1251.36L1013.71 1306.83L1014.21 1306.83L1014.71 1306.83L1014.71 1251.36L1014.21 1251.36ZM1014.21 1311.33L1017.1 1306.33L1011.33 1306.33L1014.21 1311.33Z" fill="#606060"/>
+<path id="Line 593" d="M1014.71 1379.87C1014.71 1379.59 1014.49 1379.37 1014.21 1379.37C1013.94 1379.37 1013.71 1379.59 1013.71 1379.87L1014.21 1379.87L1014.71 1379.87ZM1014.21 1379.87L1013.71 1379.87L1013.71 1435.34L1014.21 1435.34L1014.71 1435.34L1014.71 1379.87L1014.21 1379.87ZM1014.21 1439.84L1017.1 1434.84L1011.33 1434.84L1014.21 1439.84Z" fill="#606060"/>
+<path id="Line 597" d="M797.423 1246.69C797.423 1246.42 797.199 1246.19 796.923 1246.19C796.647 1246.19 796.423 1246.42 796.423 1246.69L796.923 1246.69L797.423 1246.69ZM796.923 1246.69L796.423 1246.69L796.423 1302.16L796.923 1302.16L797.423 1302.16L797.423 1246.69L796.923 1246.69ZM796.923 1306.66L799.81 1301.66L794.036 1301.66L796.923 1306.66Z" fill="#606060"/>
+<path id="Line 600" d="M559.883 1410.24C559.883 1409.97 559.659 1409.74 559.383 1409.74C559.107 1409.74 558.883 1409.97 558.883 1410.24L559.383 1410.24L559.883 1410.24ZM559.383 1410.24L558.883 1410.24L558.883 1465.71L559.383 1465.71L559.883 1465.71L559.883 1410.24L559.383 1410.24ZM559.383 1470.21L562.27 1465.21L556.496 1465.21L559.383 1470.21Z" fill="#606060"/>
+<path id="Line 613" d="M559.883 1552.77C559.883 1552.49 559.659 1552.27 559.383 1552.27C559.107 1552.27 558.883 1552.49 558.883 1552.77L559.383 1552.77L559.883 1552.77ZM559.383 1552.77L558.883 1552.77L558.883 1608.24L559.383 1608.24L559.883 1608.24L559.883 1552.77L559.383 1552.77ZM559.383 1612.74L562.27 1607.74L556.496 1607.74L559.383 1612.74Z" fill="#606060"/>
+<path id="Line 602" d="M797.423 1375.19C797.423 1374.92 797.199 1374.69 796.923 1374.69C796.647 1374.69 796.423 1374.92 796.423 1375.19L796.923 1375.19L797.423 1375.19ZM796.923 1375.19L796.423 1375.19L796.423 1430.66L796.923 1430.66L797.423 1430.66L797.423 1375.19L796.923 1375.19ZM796.923 1435.16L799.81 1430.16L794.036 1430.16L796.923 1435.16Z" fill="#606060"/>
+<path id="Line 615" d="M797.423 1503.7C797.423 1503.43 797.199 1503.2 796.923 1503.2C796.647 1503.2 796.423 1503.43 796.423 1503.7L796.923 1503.7L797.423 1503.7ZM796.923 1503.7L796.423 1503.7L796.423 1559.17L796.923 1559.17L797.423 1559.17L797.423 1503.7L796.923 1503.7ZM796.923 1563.67L799.81 1558.67L794.036 1558.67L796.923 1563.67Z" fill="#606060"/>
+<path id="Line 607" d="M790.411 1640.77C790.411 1640.5 790.187 1640.27 789.911 1640.27C789.635 1640.27 789.411 1640.5 789.411 1640.77L789.911 1640.77L790.411 1640.77ZM789.911 1640.77L789.411 1640.77L789.411 1696.24L789.911 1696.24L790.411 1696.24L790.411 1640.77L789.911 1640.77ZM789.911 1700.74L792.798 1695.74L787.024 1695.74L789.911 1700.74Z" fill="#606060"/>
+<path id="Line 617" d="M751.473 1824.58C751.473 1824.3 751.249 1824.08 750.973 1824.08C750.697 1824.08 750.473 1824.3 750.473 1824.58L750.973 1824.58L751.473 1824.58ZM750.973 1824.58L750.473 1824.58L750.473 1880.05L750.973 1880.05L751.473 1880.05L751.473 1824.58L750.973 1824.58ZM750.973 1884.55L753.859 1879.55L748.086 1879.55L750.973 1884.55Z" fill="#606060"/>
+<path id="Line 612" d="M1091.6 1248.25C1091.6 1247.97 1091.82 1247.75 1092.1 1247.75C1092.37 1247.75 1092.6 1247.97 1092.6 1248.25L1092.1 1248.25L1091.6 1248.25ZM1092.1 1488.52L1091.6 1488.52V1488.52L1092.1 1488.52ZM1092.1 1248.25L1092.6 1248.25L1092.6 1488.52L1092.1 1488.52L1091.6 1488.52L1091.6 1248.25L1092.1 1248.25ZM1092.1 1488.52L1092.6 1488.52L1092.6 1507.38L1092.1 1507.38L1091.6 1507.38L1091.6 1488.52L1092.1 1488.52ZM1092.1 1511.88L1089.21 1506.88L1094.98 1506.88L1092.1 1511.88Z" fill="#606060"/>
+<path id="Line 614" d="M868.854 1242.02C868.854 1241.74 869.077 1241.52 869.354 1241.52C869.63 1241.52 869.854 1241.74 869.854 1242.02L869.354 1242.02L868.854 1242.02ZM869.353 1793.42L869.853 1793.42L869.853 1793.92L869.353 1793.92L869.353 1793.42ZM869.354 1242.02L869.854 1242.02L869.853 1793.42L869.353 1793.42L868.853 1793.42L868.854 1242.02L869.354 1242.02ZM869.353 1793.42L869.353 1793.92L848.152 1793.92L848.152 1793.42L848.152 1792.92L869.353 1792.92L869.353 1793.42ZM843.652 1793.42L848.652 1790.54L848.652 1796.31L843.652 1793.42Z" fill="#606060"/>
+<path id="Line 616" d="M852.218 1809L852.218 1808.5L852.718 1808.5L852.718 1809L852.218 1809ZM852.218 1994.36L852.718 1994.36L852.718 1994.86L852.218 1994.86L852.218 1994.36ZM852.218 1809L852.718 1809L852.718 1994.36L852.218 1994.36L851.718 1994.36L851.718 1809L852.218 1809ZM852.218 1994.36L852.218 1994.86L831.017 1994.86L831.017 1994.36L831.017 1993.86L852.218 1993.86L852.218 1994.36ZM852.218 1809L852.218 1809.5L827.685 1809.5L827.685 1809L827.685 1808.5L852.218 1808.5L852.218 1809ZM826.517 1994.36L831.517 1991.47L831.517 1997.25L826.517 1994.36Z" fill="#606060"/>
+<path id="Union_2" d="M1038.59 1649.79H1040.98L1038.09 1654.79L1035.21 1649.79H1037.59V1583.14H1038.59V1649.79Z" fill="#606060"/>
+<g id="Rectangle 34626284">
+<path id="Rectangle 34626261_7" d="M724.367 1608.79C720.896 1607.64 720.781 1602.77 724.194 1601.46L795.18 1574.13C797.287 1573.31 799.616 1573.29 801.738 1574.06L870.174 1598.97C873.57 1600.21 873.599 1605 870.218 1606.28L801.55 1632.21C799.543 1632.97 797.336 1633.02 795.3 1632.34L724.367 1608.79Z" fill="#FFE4DE"/>
+<text id="Edit Details_14" fill="black" style="white-space: pre" xml:space="preserve" font-family="Poppins" font-size="12.4676" letter-spacing="0em"><tspan x="763.419" y="1608.05">Edit Details</tspan></text>
+</g>
+<line id="Line 767" x1="352" y1="1148.17" x2="1031.13" y2="1148.17" stroke-width="0.778823" stroke="#606060"/>
+<line id="Line 768" x1="692.389" y1="1117.41" x2="692.389" y2="1147.78" stroke-width="0.778823" stroke="#606060"/>
+<line id="Line 769" x1="810.552" y1="1148.56" x2="810.552" y2="1187.5" stroke-width="0.778823" stroke="#606060"/>
+<line id="Line 770" x1="1030.96" y1="1148.56" x2="1030.96" y2="1187.5" stroke-width="0.778823" stroke="#606060"/>
+<line id="Line 771" x1="560.549" y1="1148.56" x2="560.549" y2="1187.5" stroke-width="0.778823" stroke="#606060"/>
+<line id="Line 772" x1="352.604" y1="1148.56" x2="352.604" y2="1187.5" stroke-width="0.778823" stroke="#606060"/>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_3905_47617" x="70" y="207.223" width="1260" height="782.317" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="-2.77746"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.19 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_3905_47617"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_3905_47617" result="shape"/>
+</filter>
+<filter id="filter1_d_3905_47617" x="70" y="1022.76" width="1260" height="1030.78" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="-2.77746"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.19 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_3905_47617"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_3905_47617" result="shape"/>
+</filter>
+</defs>
+</svg>
