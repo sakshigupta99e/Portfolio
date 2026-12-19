@@ -31,7 +31,7 @@ export const caseFiles = {
       bg: '#232323',
       theme: 'dark',
       accent: '#8fb8f5',
-      href: '',
+      href: '/case-study/liquidity/',
       back: {
         brief: 'Wealth partners were not reallocating idle funds, recurring payments were delayed, and customer support had the most queries.',
         under: 'Wealth partners had no way to see the complete picture of a single family or client. Fragmented information delayed roadmap planning, so funds were left idle.',
