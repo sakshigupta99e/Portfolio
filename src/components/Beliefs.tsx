@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { beliefs, type Belief } from '../beliefs'
 import './beliefs.css'
 
@@ -20,8 +20,17 @@ function useReducedMotion() {
 
 function Media({ m }: { m: Belief['media'] }) {
   const still = useReducedMotion()
+  const ref = useRef<HTMLVideoElement>(null)
+  // Only play while on screen: saves battery and keeps the page calm.
+  useEffect(() => {
+    const v = ref.current
+    if (!v) return
+    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) v.play().catch(() => {}); else v.pause() }, { threshold: 0.25 })
+    io.observe(v)
+    return () => io.disconnect()
+  }, [still])
   if (isVideo(m.src) && !still) {
-    return <video src={m.src} poster={m.poster} autoPlay muted loop playsInline aria-label={m.alt} />
+    return <video ref={ref} src={m.src} poster={m.poster} muted loop playsInline preload="metadata" aria-label={m.alt} />
   }
   return <img src={isVideo(m.src) ? m.poster ?? m.src : m.src} alt={m.alt} />
 }
@@ -32,7 +41,7 @@ export default function Beliefs() {
     initial: { opacity: 0, y: 24 },
     whileInView: { opacity: 1, y: 0 },
     viewport: { once: true, amount: 0.2 },
-    transition: { duration: 0.7, ease },
+    transition: { duration: 0.5, ease },
   }
   return (
     <section className="bf" id="beliefs">
