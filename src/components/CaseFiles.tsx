@@ -1,12 +1,10 @@
 import { motion } from 'framer-motion'
-import { useRef, useState, type PointerEvent, type MouseEvent } from 'react'
+import { useRef, useState, type PointerEvent } from 'react'
 import { caseFiles, type CaseFile } from '../caseFiles'
 import './caseFiles.css'
 
 const ease = [0.22, 1, 0.36, 1] as const
 
-// Links without a target yet shouldn't jump to the top of the page.
-const noJump = (href?: string) => (e: MouseEvent) => { if (!href) e.preventDefault() }
 
 function FlipIcon() {
   return <span className="cf-flip-icon material-symbols-outlined" aria-hidden="true">screen_rotation_alt</span>
@@ -45,7 +43,7 @@ function Card({ c, index }: { c: CaseFile; index: number }) {
       initial={{ opacity: 0, y: 48 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.2 }}
-      transition={{ duration: 0.8, ease, delay: (index % 2) * 0.12 }}
+      transition={{ duration: 0.55, ease, delay: (index % 2) * 0.08 }}
     >
       <div ref={ref} className="cf-tilt" onPointerMove={onMove} onPointerLeave={() => setTilt('0deg', '0deg')}>
         <div className={`cf-inner ${flipped ? 'is-flipped' : ''}`}>
@@ -69,7 +67,8 @@ function Card({ c, index }: { c: CaseFile; index: number }) {
                   <span className="cf-btn is-static">Coming Soon</span>
                 ) : (
                   <>
-                    <a className="cf-btn" href={c.href || '#'} onClick={noJump(c.href)} tabIndex={flipped ? -1 : 0}>See the real numbers</a>
+                    {/* Shown only once the case study exists, so there's never a button that goes nowhere. */}
+                    {c.href && <a className="cf-btn" href={c.href} tabIndex={flipped ? -1 : 0}>See the real numbers</a>}
                     <button className="cf-btn" onClick={() => flip(true)} tabIndex={flipped ? -1 : 0}>
                       <FlipIcon /> Flip
                     </button>
@@ -93,7 +92,7 @@ function Card({ c, index }: { c: CaseFile; index: number }) {
               <div className="cf-bottom cf-back-bottom">
                 <p className="cf-role">My Role: {c.back.role}</p>
                 <div className="cf-actions">
-                  <a className="cf-btn" href={c.href || '#'} onClick={noJump(c.href)} tabIndex={flipped ? 0 : -1}>See the real numbers</a>
+                  {c.href && <a className="cf-btn" href={c.href} tabIndex={flipped ? 0 : -1}>See the real numbers</a>}
                   <button className="cf-btn" onClick={() => flip(false)} tabIndex={flipped ? 0 : -1}>
                     <FlipIcon /> Flip
                   </button>
@@ -117,7 +116,7 @@ export default function CaseFiles() {
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
-          transition={{ duration: 0.7, ease }}
+          transition={{ duration: 0.5, ease }}
         >
           <p className="cf-eyebrow">{caseFiles.eyebrow}</p>
           <h2 className="cf-heading">{h.plain} <em>{h.italic}</em></h2>

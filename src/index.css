@@ -12,3 +12,22 @@ button{font:inherit;cursor:pointer;background:0 0;border:0}
 }
 @media (width<=640px){.container{padding-inline:24px}
 }
+
+/* ---------- Polish: shared details ---------- */
+html{scroll-behavior:smooth;-webkit-tap-highlight-color:transparent}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+section[id]{scroll-margin-top:24px}
+h1,h2,h3{text-wrap:balance}
+p,li,blockquote{text-wrap:pretty}
+::selection{background:#8f4e6033;color:inherit}
+/* one keyboard focus ring everywhere, only for keyboard users */
+a:focus-visible,button:focus-visible,[role="button"]:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--select-line);outline-offset:3px;border-radius:6px}
+/* section rhythm on phones: less dead space between sections */
+@media (width<=760px){
+  .cf,.pth,.bf{padding-bottom:72px}
+  .cf-head,.pth-head,.bf-head{min-height:0;padding-top:56px}
+  .bf-head{padding-bottom:32px}
+  .cf-head,.pth-head{padding-bottom:32px}
+  .cf-grid{margin-top:8px}
+}
+@media (width<=640px){.ctas .btn{flex:1 1 100%;justify-content:center}}

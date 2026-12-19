@@ -14,7 +14,7 @@ export default function Path() {
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
-          transition={{ duration: 0.7, ease }}
+          transition={{ duration: 0.5, ease }}
         >
           <div className="pth-title">
             <p className="pth-eyebrow">{path.eyebrow}</p>
@@ -38,7 +38,7 @@ export default function Path() {
                 className="pth-rule"
                 aria-hidden="true"
                 variants={{ hidden: { scaleX: 0 }, shown: { scaleX: 1 } }}
-                transition={{ duration: 0.9, ease }}
+                transition={{ duration: 0.6, ease }}
               />
               {[
                 <span className="pth-company">{r.company}</span>,
@@ -52,7 +52,7 @@ export default function Path() {
                   key={k}
                   className="pth-cell"
                   variants={{ hidden: { opacity: 0, y: 14 }, shown: { opacity: 1, y: 0 } }}
-                  transition={{ duration: 0.6, ease }}
+                  transition={{ duration: 0.45, ease }}
                 >
                   {cell}
                 </motion.div>

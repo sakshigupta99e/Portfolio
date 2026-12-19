@@ -9,7 +9,7 @@ const ease = [0.22, 1, 0.36, 1] as const
 
 const line: Variants = {
   hidden: { opacity: 0, y: 18 },
-  show: (i: number) => ({ opacity: 1, y: 0, transition: { duration: 0.7, ease, delay: 0.15 + i * 0.09 } }),
+  show: (i: number) => ({ opacity: 1, y: 0, transition: { duration: 0.5, ease, delay: 0.1 + i * 0.06 } }),
 }
 
 /** The "INTERFACE · surface" tag: click or press Enter to cycle design tokens. */
@@ -41,7 +41,7 @@ function Media() {
       className={`media ${playing ? 'vf-playing' : ''}`}
       initial={{ opacity: 0, scale: 0.96 }}
       animate={{ opacity: 1, scale: 1 }}
-      transition={{ duration: 0.9, ease, delay: 0.5 }}
+      transition={{ duration: 0.6, ease, delay: 0.35 }}
     >
       <div className="media-frame">
         {(['tl', 'tr', 'bl', 'br'] as const).map((c) => <span key={c} className={`corner ${c}`} />)}
@@ -79,7 +79,7 @@ export default function Hero() {
         className="nav container"
         initial={{ opacity: 0, y: -10 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6, ease }}
+        transition={{ duration: 0.4, ease }}
       >
         <a href="/" className="nav-name">{Q.name}</a>
         <span className="status-pill"><span className="status-dot" />{Q.status}</span>
@@ -127,7 +127,7 @@ export default function Hero() {
                   className="select-frame"
                   initial={{ clipPath: 'inset(0 100% 0 0)' }}
                   animate={{ clipPath: 'inset(0 0% 0 0)' }}
-                  transition={{ duration: 0.7, ease, delay: 1 }}
+                  transition={{ duration: 0.5, ease, delay: 0.6 }}
                 />
                 {(['tl', 'tr', 'bl', 'br'] as const).map((c, i) => (
                   <motion.i
@@ -135,7 +135,7 @@ export default function Hero() {
                     className={`handle ${c}`}
                     initial={{ scale: 0 }}
                     animate={{ scale: 1 }}
-                    transition={{ delay: 1.5 + i * 0.06, type: 'spring', stiffness: 500, damping: 18 }}
+                    transition={{ delay: 0.95 + i * 0.05, type: 'spring', stiffness: 500, damping: 18 }}
                   />
                 ))}
                 <em className="boxed-word">{h.boxed}</em>
@@ -148,7 +148,7 @@ export default function Hero() {
                   className="marker-ink"
                   initial={{ scaleX: 0 }}
                   animate={{ scaleX: 1 }}
-                  transition={{ duration: 0.6, ease, delay: 1.7 }}
+                  transition={{ duration: 0.45, ease, delay: 1.05 }}
                 />
                 <em className="marker-word">{h.highlight}</em>
               </span>
@@ -157,16 +157,6 @@ export default function Hero() {
 
           <motion.p className="sub" variants={line} initial="hidden" animate="show" custom={5}>{Q.sub}</motion.p>
 
-          <motion.div
-            className="redline"
-            aria-hidden="true"
-            initial={{ opacity: 0, scaleY: 0 }}
-            animate={{ opacity: 1, scaleY: 1 }}
-            transition={{ delay: 2.1, duration: 0.5, ease }}
-          >
-            <span className="redline-bar" />
-            <span className="redline-num">36</span>
-          </motion.div>
 
           <motion.div className="ctas" variants={line} initial="hidden" animate="show" custom={6}>
             <a href={Q.ctaPrimary.href} className="btn btn-primary">

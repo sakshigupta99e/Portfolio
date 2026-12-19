@@ -11,23 +11,23 @@
 .cf-inner.is-flipped{transform:rotateY(180deg)}
 .cf-face{position:absolute;inset:0;padding:29px;display:flex;flex-direction:column;border-radius:27px;border:1px solid #ddd;background:var(--card-bg);overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:box-shadow .4s}
 .cf-back{transform:rotateY(180deg)}
-.cf-card:hover .cf-face{box-shadow:0 30px 60px -30px rgba(0,0,0,.35)}
+
 .dark .cf-face{color:#fff;--chip:#fff;--btn-line:rgba(243,243,243,.47);--btn-hover:rgba(255,255,255,.12)}
 .light .cf-face{color:#202020;--chip:#202020;--btn-line:rgba(136,136,136,.47);--btn-hover:rgba(0,0,0,.06)}
 .cf-glare{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .4s;background:radial-gradient(420px circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.14),transparent 60%)}
-.cf-card:hover .cf-glare{opacity:1}
+
 .cf-top{display:flex;flex-direction:column;gap:24px;align-items:flex-start}
 .cf-tags{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
 .cf-tags li{border:1px solid var(--chip);border-radius:4px;padding:.5px 4px;font:400 11px/16.5px var(--mono);letter-spacing:.72px;text-transform:uppercase}
 .cf-logo{display:flex;align-items:center;height:60px;font-weight:600;font-size:40px;letter-spacing:-1px}
 .cf-logo.red{color:#d71920}
 .cf-title{position:absolute;left:29px;right:29px;top:285px;transform:translateY(-50%);font-weight:400;font-size:64px;line-height:72px;letter-spacing:-4.2px;transition:transform .6s cubic-bezier(.22,1,.36,1)}
-.cf-card:hover .cf-title{transform:translateY(calc(-50% - 6px))}
+
 .cf-bottom{margin-top:auto;display:flex;flex-direction:column;gap:20px}
 .cf-summary{font-weight:600;font-size:18px;line-height:22.5px;max-width:452px}
 .cf-actions{display:flex;gap:12px;justify-content:flex-end}
 .cf-btn{display:inline-flex;align-items:center;gap:6px;padding:8px 15px;border:1px solid var(--btn-line);border-radius:40px;font-size:13px;line-height:20px;color:inherit;transition:background .25s,transform .25s}
-.cf-btn:hover{background:var(--btn-hover);transform:translateY(-1px)}
+.cf-btn:active{transform:scale(.97)}
 .cf-btn.is-static:hover{background:none;transform:none}
 .cf-btn:has(.cf-flip-icon){gap:3px;padding:8px 15px 8px 15px}
 .cf-flip-icon{font-size:18px;width:18px;height:18px;line-height:18px;overflow:hidden;display:inline-block;transition:transform .5s cubic-bezier(.22,1,.36,1)}
@@ -45,3 +45,13 @@
 @media (max-width:420px){.cf-face{padding:22px}.cf-title{left:22px;right:22px;font-size:40px;line-height:46px}.cf-actions{flex-wrap:wrap}}
 .cf-logo-img{display:block;height:auto;max-width:100%}
 .cf-story ul{list-style:disc}
+
+/* Hover lift only where there is a real pointer; keyboard focus gets the same lift */
+@media (hover:hover){
+  .cf-card:hover .cf-face{box-shadow:0 30px 60px -30px rgba(0,0,0,.35)}
+  .cf-card:hover .cf-glare{opacity:1}
+  .cf-card:hover .cf-title{transform:translateY(calc(-50% - 6px))}
+  .cf-btn:hover{background:var(--btn-hover);transform:translateY(-1px)}
+}
+.cf-card:focus-within .cf-face{box-shadow:0 30px 60px -30px rgba(0,0,0,.35)}
+.dark .cf-btn:focus-visible{outline-color:#fff}
