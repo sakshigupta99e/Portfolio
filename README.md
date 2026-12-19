@@ -14,6 +14,13 @@ My product design portfolio: a one-page site built with React, Vite, TypeScript 
 
 To change words, links or media, edit the content file. The components don't need to change.
 
+## Case study pages
+
+| Page | Where |
+|---|---|
+| Inventory Mgmt | `/case-study/inventory`, React component `src/components/InventoryCaseStudy.tsx` |
+| Liquidity Dashboard | `/case-study/liquidity/`, a self-contained static page in `public/case-study/liquidity/` (copy of the Framer case study, full width, no header or footer) |
+
 ## Run it
 
 ```bash
@@ -32,5 +39,5 @@ npm run preview  # serve the production build
 - Add `public/resume.pdf` (the "Resume" and "Download resume" links point to it).
 - Add your photo and the 60-second video in `src/hero.ts` (`photo`, `video`).
 - Swap the text stand-ins for the Case files logos with sharp SVG exports from Figma.
-- Add real numbers and links for "See the real numbers" in `src/caseFiles.ts`, and proofread the card copy.
+- Add links for "See the real numbers" on the AI Projects and fourth card in `src/caseFiles.ts`, and proofread the card copy.
 - About, Contact and Footer sections.
