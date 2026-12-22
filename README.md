@@ -19,6 +19,7 @@ To change words, links or media, edit the content file. The components don't nee
 | Page | Where |
 |---|---|
 | Inventory Mgmt | `/case-study/inventory`, React component `src/components/InventoryCaseStudy.tsx` |
+| Glorifire Quotient | `/case-study/quotient`, React component `src/components/QuotientCaseStudy.tsx` |
 | Liquidity Dashboard | `/case-study/liquidity/`, a self-contained static page in `public/case-study/liquidity/` (copy of the Framer case study, full width, no header or footer) |
 
 ## Run it
@@ -39,5 +40,5 @@ npm run preview  # serve the production build
 - Add `public/resume.pdf` (the "Resume" and "Download resume" links point to it).
 - Add your photo and the 60-second video in `src/hero.ts` (`photo`, `video`).
 - Swap the text stand-ins for the Case files logos with sharp SVG exports from Figma.
-- Add links for "See the real numbers" on the AI Projects and fourth card in `src/caseFiles.ts`, and proofread the card copy.
+- Add links for "See the real numbers" on the AI Projects card in `src/caseFiles.ts`, and proofread the card copy.
 - About, Contact and Footer sections.
