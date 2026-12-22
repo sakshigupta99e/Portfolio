@@ -84,7 +84,7 @@ export const caseFiles = {
       bg: '#0956ca',
       theme: 'dark',
       accent: '#e4ecff',
-      href: '',
+      href: '/case-study/quotient',
       back: {
         brief: 'We wanted to track the overall teacher performance based on timely completions of chapters, assignments, tests given, etc. All the metrics were present but scattered.',
         under: 'A teacher’s performance is measured on many parameters like goal achievement, revisions, chapter completion, etc. Informing teachers of the criteria they are judged on, and how to improve, was key to this module.',

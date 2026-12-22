@@ -1,0 +1,184 @@
+/* Glorifire Quotient case study.
+   Built from a 1400px-wide Figma frame: --u is one design pixel, scaled down on smaller screens.
+   Below 1000px the page becomes one column and --u is fixed so text stays readable. */
+.gq {
+  --u: calc(min(100vw, 1400px) / 1400);
+  --c-head: #303030;
+  --c-sub: #3f3e3e;
+  --c-text: #606060;
+  --blue: #f3f8ff;
+  padding-bottom: calc(40 * var(--u));
+  font-family: "Poppins", "Helvetica Neue", Arial, sans-serif;
+  font-size: calc(20 * var(--u));
+  line-height: 1.5;
+  color: var(--c-text);
+  background: #fdfdfd;
+  overflow-x: clip;
+}
+.gq img { display: block; height: auto }
+.gq strong { font-weight: 600 }
+.gq b { font-weight: 700 }
+
+/* ---------- Section shell ---------- */
+.gq-section { position: relative }
+.gq-white { background: #fff }
+.gq-blue { background: var(--blue) }
+.gq-inner {
+  position: relative;
+  width: calc(1400 * var(--u)); /* fixed, so a scrollbar can't change the line breaks */
+  margin-inline: auto;
+  padding: calc(48 * var(--u)) calc(70 * var(--u));
+}
+.gq h2 { font-size: calc(30 * var(--u)); font-weight: 600; line-height: 1.5; color: var(--c-head) }
+.gq h3 { font-size: calc(26 * var(--u)); font-weight: 500; line-height: 1.5; color: var(--c-sub) }
+
+/* ---------- Lists: markers sit in the 30px indent, right-aligned as Figma draws them ---------- */
+.gq ol, .gq ul { list-style: none }
+.gq ol, .gq-bullets { counter-reset: gq; padding-left: calc(30 * var(--u)) }
+.gq ol > li, .gq-bullets > li { position: relative; counter-increment: gq }
+.gq ol > li::before, .gq-bullets > li::before { content: counter(gq) "."; position: absolute; top: 0; right: 100%; margin-right: calc(7 * var(--u)) }
+.gq-bullets > li::before { content: "•"; margin-right: calc(12 * var(--u)) }
+.gq .gq-bold-nums > li::before { font-weight: 600 }
+
+/* ---------- Hero ---------- */
+.gq-hero { background: #3353c0; color: #fff }
+.gq-hero-inner { position: relative; width: calc(1400 * var(--u)); height: calc(680 * var(--u)); margin-inline: auto }
+/* The glow spills onto the section below, as in the design. */
+.gq-glow { position: absolute; z-index: 1; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none }
+.gq-logo { position: absolute; z-index: 2; left: calc(1169 * var(--u)); top: calc(61 * var(--u)); width: calc(150 * var(--u)) }
+.gq-hero-copy { position: absolute; z-index: 2; left: calc(72 * var(--u)); top: calc(90 * var(--u)) }
+.gq h1 { font-size: calc(52 * var(--u)); font-weight: 700; line-height: 1.5; white-space: nowrap }
+.gq-hero h3 { font-size: calc(24 * var(--u)); font-weight: 700; color: inherit }
+.gq-meta { display: flex; margin-block: calc(45 * var(--u)) }
+.gq-meta > div:first-child { width: calc(304 * var(--u)) }
+.gq-meta p { margin-top: calc(9 * var(--u)) }
+.gq-hero .gq-bullets { margin-top: calc(14 * var(--u)) }
+.gq-hero li { line-height: 1.2 }
+.gq-hero li + li { margin-top: calc(14 * var(--u)) }
+.gq-tablets { position: absolute; z-index: 2; left: calc(760 * var(--u)); top: calc(144 * var(--u)); width: calc(567 * var(--u)) }
+
+/* ---------- Text sections ---------- */
+.gq-what p, .gq-challenges p { margin-top: calc(16 * var(--u)) }
+.gq-pattern { position: absolute; left: calc(1160 * var(--u)); top: 0; width: calc(330 * var(--u)); max-width: none }
+.gq-what p { position: relative }
+
+.gq-problem ul { margin-top: calc(20 * var(--u)) }
+.gq-problem li + li { margin-top: calc(30 * var(--u)) }
+
+.gq-goals h2 + p, .gq-goals h2 ~ p:first-of-type { margin-top: calc(20 * var(--u)); line-height: 1.6 }
+.gq-goals h3 { margin-top: calc(43.5 * var(--u)) }
+.gq-goals .gq-role { margin-top: calc(13.5 * var(--u)) }
+.gq-platforms { margin-top: calc(10 * var(--u)); line-height: 1.8 }
+.gq-nudge { margin-left: calc(2 * var(--u)) }
+.gq-nudge p { margin-top: calc(13.5 * var(--u)); line-height: 1.6 }
+.gq-flower { position: absolute; left: calc(1324 * var(--u)); top: calc(629 * var(--u)); width: calc(66.4 * var(--u)); opacity: .3 }
+
+.gq-research { color: var(--c-sub) }
+.gq-research h2 { margin-left: calc(1 * var(--u)) }
+.gq-research h2 + h3 { margin-top: calc(17.5 * var(--u)) }
+.gq-research p, .gq-pov { margin-top: calc(13.5 * var(--u)) }
+.gq-questions { margin-top: calc(20 * var(--u)) }
+.gq-photos { display: flex; gap: calc(30 * var(--u)); margin: calc(20 * var(--u)) 0 calc(43.5 * var(--u)) }
+.gq-photos img { width: calc(615 * var(--u)); aspect-ratio: 615 / 313 }
+.gq-photos img:first-child { border-radius: calc(20 * var(--u)) }
+.gq-pov li + li { margin-top: calc(20 * var(--u)) }
+
+.gq-method .gq-inner { padding-top: calc(47 * var(--u)) }
+.gq-method p { margin-top: calc(30 * var(--u)); line-height: 1.4 }
+.gq-method h3 { margin-top: calc(23.5 * var(--u)) }
+.gq-method ol { margin-top: calc(13.5 * var(--u)) }
+.gq-method li + li { margin-top: calc(6 * var(--u)) }
+
+.gq-challenges :is(ol, li + li), .gq-trials :is(ol, li + li) { margin-top: calc(8 * var(--u)) }
+.gq-trials p { margin-top: calc(20 * var(--u)) }
+.gq-trials .gq-inner { padding-bottom: calc(48.5 * var(--u)) }
+.gq-trial-screens { width: 100%; aspect-ratio: 1260 / 763.5; margin-top: calc(40 * var(--u)); border-radius: calc(10 * var(--u)) }
+
+.gq-benefit ol { margin-top: calc(20 * var(--u)) }
+.gq-benefit li + li { margin-top: calc(20 * var(--u)) }
+.gq-future p { margin-top: calc(14 * var(--u)); color: var(--c-sub) }
+
+/* ---------- Information architecture ---------- */
+.gq-ia { position: relative; height: calc(541 * var(--u)); margin-top: calc(30 * var(--u)); color: #000; text-align: center }
+.gq-ia h3 { font-weight: 600; color: #333; background: #ffecca; border-radius: calc(8 * var(--u)) }
+.gq-ia .gq-ia-home { position: absolute; left: calc(351.5 * var(--u)); top: 0; width: calc(81 * var(--u)); font-size: calc(20 * var(--u)); line-height: calc(50 * var(--u)); background: #bee3ff }
+.gq-ia-col { position: absolute; left: calc(var(--x) * var(--u)); top: calc(110 * var(--u)); width: calc(var(--w) * var(--u)) }
+.gq-ia-col h3 { width: calc(var(--hw) * var(--u)); margin-left: calc(var(--hx) * var(--u)); font-size: calc(22 * var(--u)); line-height: calc(53 * var(--u)) }
+.gq-ia-col ul { margin-top: calc(42 * var(--u)) }
+.gq-ia-col li { padding-block: calc(10 * var(--u)); line-height: 1.3; background: #fff; border-radius: calc(8 * var(--u)) }
+.gq-ia-col li + li { margin-top: calc(16 * var(--u)) }
+.gq-ia-lines { position: absolute; inset: 0; width: 100%; height: 100% }
+.gq-ia-lines path { fill: none; stroke: #5a5353 }
+.gq-ia-lines .gq-head { fill: #5a5353; stroke: none }
+
+/* ---------- Final screens ---------- */
+.gq .gq-band { padding: calc(35 * var(--u)) calc(20 * var(--u)); font-size: calc(36 * var(--u)); color: var(--c-sub); text-align: center; background: #dcebff }
+.gq .gq-band-deep { background: #c6deff }
+.gq-screens .gq-inner { padding-bottom: calc(48 * var(--u)) }
+.gq-screens h2 + .gq-annotated { margin-top: calc(47 * var(--u)) }
+.gq-screens .gq-annotated + h2 { margin-top: calc(48 * var(--u)) }
+.gq-screens h2 + .gq-annotated ~ h2 + .gq-annotated { margin-top: calc(30 * var(--u)) }
+.gq-annotated { position: relative }
+.gq-screen { width: calc(871 * var(--u)) }
+.gq-shadow-low { filter: drop-shadow(0 calc(4 * var(--u)) calc(2 * var(--u)) rgba(0, 0, 0, .2)) }
+.gq-shadow-soft, .gq-grid-edit { box-shadow: 0 0 calc(14 * var(--u)) rgba(124, 118, 118, .3) }
+.gq-notes li {
+  position: absolute;
+  left: calc(891 * var(--u));
+  top: calc(var(--y) * var(--u));
+  width: calc(370 * var(--u));
+  padding: calc(16 * var(--u)) calc(20 * var(--u));
+  font-family: "Assistant", "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.3;
+  color: var(--c-sub);
+  background: #fffbf4;
+  border-radius: calc(20 * var(--u));
+  box-shadow: 0 0 calc(64 * var(--u)) rgba(0, 0, 0, .05);
+}
+.gq-lines { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none }
+.gq-lines path { fill: none; stroke: #1485fa }
+.gq-lines circle { fill: #1485fa }
+.gq-lines .gq-halo { fill: #bddeff; fill-opacity: .95 }
+
+.gq-explain { margin-top: calc(30 * var(--u)); padding: calc(19 * var(--u)); font-size: calc(18 * var(--u)); background: #fff; border: 1px solid #a8c9f9; border-radius: calc(10 * var(--u)) }
+.gq-explain h3 { font-size: calc(18 * var(--u)); color: #242424 }
+.gq-explain p { margin-top: calc(20 * var(--u)) }
+.gq-explain strong { font-weight: 500 }
+
+.gq-management p { margin-top: calc(16 * var(--u)) }
+.gq-management p + .gq-annotated { margin-top: calc(24 * var(--u)) }
+.gq-management .gq-inner > * + h2 { margin-top: calc(70 * var(--u)) }
+.gq-management .gq-notes li { color: var(--c-sub) }
+.gq-management .gq-annotated:nth-of-type(n + 2) .gq-notes li { color: #000 }
+.gq-grid-edit { width: calc(1259 * var(--u)); aspect-ratio: 1259 / 433.1; margin-top: calc(78.5 * var(--u)) }
+.gq-faculty-table { width: calc(1261 * var(--u)); aspect-ratio: 1261 / 300; max-width: none; margin-top: calc(24 * var(--u)) }
+.gq-management .gq-inner { padding-bottom: calc(28.5 * var(--u)) }
+
+/* ---------- Tablets and phones: one column ---------- */
+@media (width < 1000px) {
+  .gq { --u: .8px }
+  .gq-inner { width: auto; padding-inline: 20px }
+  .gq-br { display: none }
+  .gq-hero-inner { width: auto; height: auto; padding: 28px 20px 32px }
+  .gq-hero-copy { position: relative; left: auto; top: auto; padding-top: 28px }
+  .gq-logo { left: auto; right: 20px; top: 28px; width: 96px }
+  .gq h1 { margin-top: 20px; font-size: 32px; line-height: 1.25; white-space: normal }
+  .gq-meta { margin-block: 28px }
+  .gq-meta > div:first-child { width: 55% }
+  .gq-tablets { position: relative; left: auto; top: auto; width: 100%; max-width: 480px; margin: 28px auto 0 }
+  .gq-glow { inset: auto 0 0; height: 420px }
+  .gq-pattern { left: auto; right: 0 }
+  .gq-flower, .gq-lines, .gq-ia-lines { display: none }
+  .gq-photos { flex-direction: column; gap: 12px }
+  .gq-photos img { width: 100% }
+  .gq-screen, .gq-grid-edit, .gq-faculty-table { width: 100% }
+  .gq-notes { display: grid; gap: 12px; margin-top: 20px }
+  .gq-notes li { position: static; width: auto }
+  .gq-grid-edit { margin-top: 24px }
+
+  .gq-ia { height: auto; max-width: 420px; margin-inline: auto }
+  .gq-ia .gq-ia-home, .gq-ia-col, .gq-ia-col h3 { position: static; width: auto; margin-inline: 0 }
+  .gq-ia-col, .gq-ia-col ul { margin-top: 0 }
+  .gq-ia-col + .gq-ia-col { margin-top: 32px }
+  .gq-ia-home + .gq-ia-col::before, .gq-ia-col ul::before { content: "↓"; display: block; line-height: 32px; color: #5a5353 }
+}
