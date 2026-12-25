@@ -399,7 +399,7 @@ export default function QuotientCaseStudy() {
             { y: 8040, body: '3 (ii). Transformational Index as the name suggests is how much a student has transformed since the beginning.' },
             {
               y: 8176,
-              body: '3 (iii). Goal setting, Authoring Index, and assignments & study packages are clubbed under “Other Activities” as these are the most scoring criteria for a teacher, so have less weightage.',
+              body: '3 (iii). Goal setting, Authoring Index, and assignments & study packages are clubbed under “Other Activities” as these are the most scoring criteria for a teacher, hence they have less weightage.',
             },
           ]}
           lines={[
