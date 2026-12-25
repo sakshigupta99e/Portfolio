@@ -451,7 +451,7 @@ export default function QuotientCaseStudy() {
           <h3>What are Weighted &amp; Absolute Performance?</h3>
           <p>
             <B>Weighted Performance:</B> The Weighted Performance indicates the performance of each factor relative to the total Target weight assigned
-            to them in the overall GQ calculation. Target weights for factors are outlined below:
+            to them in the overall GQ calculation.
           </p>
           <p>
             <B>Absolute Performance:</B> Absolute Performance indicates the achievement within each GQ factor, evaluated against a benchmark total of
