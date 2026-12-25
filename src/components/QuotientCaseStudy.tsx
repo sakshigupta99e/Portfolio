@@ -143,13 +143,12 @@ export default function QuotientCaseStudy() {
       <Section title="From where did the problem arise?" tone="blue" className="gq-problem">
         <ul className="gq-bullets">
           <li>
-            Teachers were <B>not updating the current status of syllabus</B> on the application{'\u00a0 '}and rolling out the tests or giving offline{' '}
+            Teachers were <B>not updating the current status of syllabus</B> on the application and rolling out the tests or giving offline{' '}
             <br className="gq-br" />
-            tests which was in turn effecting the student outcome (Giving offline tests were effecting the outcome as a student will not able to see
-            his question-wise performance, the past mistakes or if he just want to reattempt the question).
+            tests which was in turn affecting the student outcome (Giving offline tests was affecting the outcome, as a student will not be able to see his question-wise performance and past mistakes, or reattempt the question).
           </li>
           <li>
-            There were many <b>complaints from students</b> regarding some teachers but were <b>unable to exactly track the problem</b>.
+            There were many <b>complaints from students</b> regarding some teachers but we were <b>unable to exactly track the problem</b>.
           </li>
           <li>
             Hence the system was <b>not able to correctly predict</b> the potential &amp; progress of a student.
@@ -167,7 +166,7 @@ export default function QuotientCaseStudy() {
         <h3>My Role</h3>
         <p className="gq-role">
           My role was to <B>collaborate with the stakeholders and product manager to understand the requirements</B>. Further in the process I
-          designed wireframes, prototype, High Fidelity design. I also took up the designs for the <B>impact areas of GQ.</B>
+          designed wireframes, prototypes and high-fidelity designs. I also took up the designs for the <B>impact areas of GQ.</B>
         </p>
         <div className="gq-platforms">
           <p>This module is designed for two platforms:</p>
@@ -196,7 +195,7 @@ export default function QuotientCaseStudy() {
         <ol className="gq-questions">
           <li>In your own words, what is the system going to be?</li>
           <li>What should this system accomplish for the organization?</li>
-          <li>Personally, for your role, how do define success for the module?</li>
+          <li>Personally, for your role, how do you define success for the module?</li>
           <li>What information should the user get?</li>
           <li>Within the organisation, who all are going to be users?</li>
         </ol>
@@ -207,18 +206,18 @@ export default function QuotientCaseStudy() {
         <h3>User POV</h3>
         <ol className="gq-pov">
           <li>
-            The upper management wanted holistic performance view of every teacher and how much active and involved a teacher is in day-to-day process
+            The upper management wanted a holistic performance view of every teacher and how active and involved a teacher is in the day-to-day process.
           </li>
           <li>They wanted transparency so that a teacher may have access to his own growth chart and may also improve accordingly.</li>
           <li>
-            The Management want to see clear <B>trajectory of teacher, alignment with organisational goals.</B>
+            The management wants to see a clear <B>trajectory of teachers and alignment with organisational goals.</B>
           </li>
         </ol>
       </Section>
 
       <Section title="The Method Used" tone="page" className="gq-method">
         <p>
-          There are many metrics already running in the teachers platform which shows many different type of growth trends like Progress index of
+          There are many metrics already running in the teachers’ platform which show many different types of growth trends like Progress index of
           students, Success index, Authoring contribution, Allotted assignments etc.
           <br />
           <B>All these metrics are further used to calculate the GQ of any teacher.</B>
@@ -226,22 +225,21 @@ export default function QuotientCaseStudy() {
         <h3>Metrics used -</h3>
         <ol className="gq-bold-nums">
           <li>
-            <B>Progress Index</B> - This tells you about the progress of the batches. For a teacher is calculated as average of progress index for all
-            the students assigned to that batch.
+            <B>Progress Index</B> - This tells you about the progress of the batches. For a teacher, it is calculated as the average progress index of all the students assigned to that batch.
           </li>
           <li>
             <B>Success Index</B> - This value determines the chances of success of the students in their goals. The higher percentage indicates
             students are more likely to achieve their goals.
           </li>
           <li>
-            <B>Authoring Contributions</B> - Here the teachers create new questions &amp; Content, they also verify new content added by students.
-            This tracks the how much a teacher is active in the overall process.
+            <B>Authoring Contributions</B> - Here the teachers create new questions &amp; content; they also verify new content added by students.
+            This tracks how active a teacher is in the overall process.
           </li>
           <li>
-            <B>Goal setting</B> - Whether the students successfully setting their goals.
+            <B>Goal setting</B> - Whether the students are successfully setting their goals.
           </li>
           <li>
-            <B>Test History</B> - Here the teacher may access the students performance in all attempted tests.
+            <B>Test History</B> - Here the teacher may access the students’ performance in all attempted tests.
           </li>
         </ol>
       </Section>
@@ -249,24 +247,24 @@ export default function QuotientCaseStudy() {
       <Section title="Challenges" tone="blue" className="gq-challenges">
         <p>
           The major challenge was to club the already running indexes in a manner that a user will be able to understand easily. The user should also
-          have knowledge from what part is it derived from.
+          have knowledge of what part it is derived from.
         </p>
         <ol>
           <li>
             Initial idea was to <B>put all metrics upfront</B> but that would make it difficult for the end user to understand.
           </li>
           <li>
-            This was also rejected as the <B>user is already seeing those metrics in its individual form</B>.
+            This was also rejected as the <B>user is already seeing those metrics in their individual form</B>.
           </li>
           <li>
-            Next we started <B>clubbing different index together</B>. We tried different combinations.
+            Next we started <B>clubbing different indexes together</B>. We tried different combinations.
           </li>
           <li>
-            We also tried giving <B>new rating scale and percentage grid for easy understanding</B> of the upper management &amp; teachers (Rating
-            Scale translates complex data{'\u00a0 '}into more understandable categories).
+            We also tried giving <B>a new rating scale and percentage grid for easy understanding</B> of the upper management &amp; teachers (Rating
+            Scale translates complex data into more understandable categories).
           </li>
           <li>
-            The other challenge was to put the type of graph that would not indicate that as the course progress the user’s GQ will increase.{' '}
+            The other challenge was to put the type of graph that would not indicate that as the course progresses, the user’s GQ will increase.{' '}
             <B>This GQ is calculated based on the potential achieved to align with the target.</B>
           </li>
         </ol>
@@ -283,7 +281,7 @@ export default function QuotientCaseStudy() {
             The screen was <B>overwhelming with information</B>, it was <B>difficult to find the key information</B> that we want to convey.
           </li>
           <li>
-            So many calculation on the frontend UI would result in <B>slow loading time</B> and lagging.
+            So many calculations on the frontend UI would result in <B>slow loading time</B> and lagging.
           </li>
           <li>
             In all the rejected screens there is no information about how the <B>full GQ percentage is calculated</B> which was the key ingredient of
@@ -291,8 +289,8 @@ export default function QuotientCaseStudy() {
           </li>
           <li>
             The progress bars may also{' '}
-            <B>miscommunicate that upon completion of certain topics or as when the course will progress their GQ score will also grow</B>. We didn’t
-            want any leading miscommunications hence this was not taken forward.
+            <B>miscommunicate that upon completion of certain topics or as the course progresses, their GQ score will also grow</B>. We didn’t
+            want any misleading communication, hence this was not taken forward.
           </li>
         </ol>
         <img className="gq-trial-screens" src={trialScreens} width={1260} height={764} alt="Six rejected versions of the Glorifire Quotient mobile screen" loading="lazy" />
@@ -347,11 +345,11 @@ export default function QuotientCaseStudy() {
             reducing conflicts and building accountability, trust.
           </li>
           <li>
-            <B>35% Enhanced Efficiency:</B> This modules streamlines the evaluation process, saving efforts of HR teams by automated performance
+            <B>35% Enhanced Efficiency:</B> This module streamlines the evaluation process, saving efforts of HR teams through automated performance
             tracking and reporting.
           </li>
           <li>
-            <B>23% improved student results.:</B> Standard educators helps in driving student success and satisfaction, which further transforms into
+            <B>23% improved student results:</B> Standard educators help in driving student success and satisfaction, which further transforms into
             better institutional performance.
           </li>
           <li>
@@ -375,8 +373,8 @@ export default function QuotientCaseStudy() {
               y: 6973,
               body: 'The GQ Score is mentioned at the top, with rating scale grid below it. A message is also given to show them whether they have been demoted or promoted from the previous score.',
             },
-            { y: 7219, body: 'All the factors and their target and achieved percentage is shown.' },
-            { y: 7323, body: 'Some tips on how to improve the overall GQ score is shown.' },
+            { y: 7219, body: 'All the factors and their target and achieved percentages are shown.' },
+            { y: 7323, body: 'Some tips on how to improve the overall GQ score are shown.' },
             {
               y: 7427,
               body: (
@@ -386,22 +384,22 @@ export default function QuotientCaseStudy() {
                 </>
               ),
             },
-            { y: 7640, body: 'In here the all the detailed reports of the factors are given and how they impact the GQ score.' },
+            { y: 7640, body: 'Here, all the detailed reports of the factors are given, with how they impact the GQ score.' },
             {
               y: 7775,
               body: (
                 <>
                   3 (i). <B>Progress &amp; Success Index</B> are clubbed under the heading “<B>Unraveling 100% Potential of Every Student</B>” because
-                  both the index deals with the progress of batch and students. This has the <B>most weightage</B> as we wanted the teacher to focus on
+                  both indexes deal with the progress of batches and students. This has the <B>most weightage</B> as we wanted the teacher to focus on
                   the <br className="gq-br" />
-                  development and growth of students
+                  development and growth of students.
                 </>
               ),
             },
-            { y: 8040, body: '3 (ii). Transformational Index as the name suggests is about much a student has transformed since the beginning.' },
+            { y: 8040, body: '3 (ii). Transformational Index as the name suggests is how much a student has transformed since the beginning.' },
             {
               y: 8176,
-              body: '3 (iii). Goal setting, Authoring Index, & assignments & study packages are clubbed under “Other Activities” as these are most scoring criteria for a teacher has been less weightage.',
+              body: '3 (iii). Goal setting, Authoring Index, and assignments & study packages are clubbed under “Other Activities” as these are the most scoring criteria for a teacher, hence they have less weightage.',
             },
           ]}
           lines={[
@@ -434,12 +432,12 @@ export default function QuotientCaseStudy() {
           height={934.021}
           shadow="low"
           notes={[
-            { y: 8692, body: 'Here is a global timeline filter to switch between years, months & Week data' },
+            { y: 8692, body: 'Here is a global timeline filter to switch between years, months & week data' },
             {
               y: 8796,
-              body: "Summary of Factor wise journey to illustrate the trajectory of a teacher's performance over time, allowing for easy identification of trends and patterns",
+              body: "Summary of factor-wise journey to illustrate the trajectory of a teacher's performance over time, allowing for easy identification of trends and patterns.",
             },
-            { y: 9106, body: 'Factorwise tabular data to easily compare performance over time.' },
+            { y: 9106, body: 'Factor-wise tabular data to easily compare performance over time.' },
           ]}
           lines={['M895 8707H977', 'M895 8810H972', 'M891 9119H972']}
           dots={[
@@ -450,13 +448,13 @@ export default function QuotientCaseStudy() {
         />
 
         <div className="gq-explain">
-          <h3>What are Weighted &amp; Absolute Performance ?</h3>
+          <h3>What are Weighted &amp; Absolute Performance?</h3>
           <p>
             <B>Weighted Performance:</B> The Weighted Performance indicates the performance of each factor relative to the total Target weight assigned
-            to them in the overall GQ calculation. Target weights for factors are outlined below:
+            to them in the overall GQ calculation.
           </p>
           <p>
-            <B>Absolute performance:</B> Absolute performance indicates the achievement within each GQ factor, evaluated against a benchmark total of
+            <B>Absolute Performance:</B> Absolute Performance indicates the achievement within each GQ factor, evaluated against a benchmark total of
             100.
           </p>
         </div>
@@ -466,7 +464,7 @@ export default function QuotientCaseStudy() {
 
       <Section title="GQ Parameters’ Weightage" tone="blue" className="gq-screens gq-management">
         <p>
-          All the management of the parameters or factors is done here. The user may add or subtract any parameters or change its composition.
+          All the management of the parameters or factors is done here. The user may add or subtract any parameters or change their composition.
         </p>
         <Annotated
           src={screenWeightage}
@@ -475,9 +473,9 @@ export default function QuotientCaseStudy() {
           height={535.741}
           shadow="soft"
           notes={[
-            { y: 10260, body: 'Edit CTA leads to detail edit screen.' },
-            { y: 10394, body: 'All the parameter wise segregation with its weightage.' },
-            { y: 10532, body: 'Daily, weekly or monthly targets mentioned for content creation & Validation' },
+            { y: 10260, body: 'Edit CTA leads to the edit screen.' },
+            { y: 10394, body: 'Parameter-wise segregation with its weightage.' },
+            { y: 10532, body: 'Daily, weekly or monthly targets mentioned for content creation & validation.' },
           ]}
           lines={['M903 10273H968', 'M897 10406H975', 'M712 10630H978']}
           dots={[
@@ -488,7 +486,7 @@ export default function QuotientCaseStudy() {
         />
 
         <h2>GQ Score vs Percentage Grid</h2>
-        <p>This module manages the rating scale and the message shown. The user may add or subtract number of GQ Levels.</p>
+        <p>This module manages the rating scale and the message shown. The user may add or subtract GQ Levels.</p>
         <Annotated
           src={screenGrid}
           alt="Operations screen listing the GQ levels with their percentage range, badge and messages"
@@ -500,13 +498,13 @@ export default function QuotientCaseStudy() {
               y: 10995.7,
               body: (
                 <>
-                  3 Categories of messages are displayed- Natural, Promoted, Demoted Messages.
+                  3 Categories of messages are displayed: Natural, Promoted, Demoted Messages.
                   <br />
-                  All having its own significance.
+                  Each has its own significance.
                 </>
               ),
             },
-            { y: 11183.7, body: 'While editing upper bound is disabled as it will automatically take the lower bound of next row. Its done so reduce error.' },
+            { y: 11183.7, body: 'While editing upper bound is disabled as it will automatically take the lower bound of next row. It’s done to reduce errors.' },
           ]}
           lines={['M855 11095.7H976', 'M532.5 11650.7V11391.7H976.5V11307.7']}
           dots={[
@@ -518,8 +516,7 @@ export default function QuotientCaseStudy() {
 
         <h2>Faculty GQ Performance</h2>
         <p>
-          All the performance related data is stored here and visible through this module.{'\u00a0 '}The user may also go-through year-wise performance of
-          a teacher
+          All the performance related data is stored here and visible through this module. The user may also go through the year-wise performance of a teacher.
         </p>
         <Annotated
           src={screenFaculty}
@@ -528,8 +525,8 @@ export default function QuotientCaseStudy() {
           height={464.533}
           shadow="soft"
           notes={[
-            { y: 12156.9, body: <>Data can be displayed for{'\u00a0 '}past academic years as well.</> },
-            { y: 12283.9, body: 'All parameters-wise data is displayed, with all details of respective teachers.' },
+            { y: 12156.9, body: 'Data can be displayed for past academic years as well.' },
+            { y: 12283.9, body: 'All parameter-wise data is displayed, with all details of respective teachers.' },
           ]}
           lines={['M977 12229H773.5V12303', 'M909 12296.9H977']}
           dots={[
