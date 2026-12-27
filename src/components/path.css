@@ -1,22 +1,21 @@
-.pth { background: #fff; padding-bottom: 120px; --mono: 'JetBrains Mono', ui-monospace, monospace; }
+.pth { background: #fff; padding-bottom: 60px; --mono: 'JetBrains Mono', ui-monospace, monospace; }
 
-/* header (Figma 11:1068: 185px tall, 38px top / 54px bottom padding) */
-.pth-head { min-height: 185px; padding: 38px 0 54px; display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; }
+/* header (Figma "MacBook Air - 4": 99px above the eyebrow, 41px below the heading) */
+.pth-head { padding: 99px 0 41px; display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; }
 .pth-title { display: flex; flex-direction: column; gap: 15px; }
 .pth-eyebrow { font: 400 12px/18px var(--mono); letter-spacing: 0.72px; text-transform: uppercase; color: #777; }
 .pth-heading { font-weight: 600; font-size: 49px; line-height: 52.92px; letter-spacing: -2.695px; color: #202020; }
 .pth-heading em { font-family: var(--serif); font-weight: 400; font-style: italic; letter-spacing: -2px; }
 .pth-intro { max-width: 495px; font-size: 18px; line-height: 23.33px; color: #555; }
 
-/* rows: 4 equal columns, 20px gap, 12px padding, 1px #ddd top rule */
+/* rows: 4 equal columns, 20px gap, 12px padding, dashed rule between rows */
 .pth-list { list-style: none; }
 .pth-row {
   position: relative; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px;
   align-items: center; min-height: 122px; padding: 12px; color: #202020;
   transition: background 0.35s;
 }
-.pth-row:first-child { min-height: 142px; }
-.pth-rule { position: absolute; top: 0; left: 0; right: 0; height: 1px; background: #ddd; transform-origin: left; }
+.pth-rule { position: absolute; top: 0; left: 0; right: 0; height: 1px; background: repeating-linear-gradient(90deg, #ededed 0 11px, transparent 11px 22px) -5.5px 0; }
 
 .pth-company { display: inline-block; font-weight: 700; font-size: 15px; line-height: 23.25px; transition: transform 0.45s cubic-bezier(.22,1,.36,1); }
 .pth-role { font-size: 15px; line-height: 23.25px; }
@@ -37,12 +36,13 @@
 /* responsive */
 @media (max-width: 900px) {
   .pth-head { flex-direction: column; align-items: flex-start; }
-  .pth-row, .pth-row:first-child { grid-template-columns: 1fr 1fr; row-gap: 12px; padding: 24px 12px; min-height: 0; }
+  .pth-row { grid-template-columns: 1fr 1fr; row-gap: 12px; padding: 24px 12px; min-height: 0; }
   .pth-row > .pth-cell:nth-of-type(2) { justify-self: end; }
   .pth-row > .pth-cell:nth-of-type(4) { justify-self: end; }
   .pth-logo img { max-height: 40px; width: auto; }
 }
 @media (max-width: 760px) {
+  .pth-head { padding: 64px 0 28px; }
   .pth-heading { font-size: 38px; line-height: 44px; letter-spacing: -1.8px; }
 }
 @media (prefers-reduced-motion: reduce) {

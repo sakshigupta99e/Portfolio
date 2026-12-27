@@ -33,13 +33,13 @@ export default function Path() {
               viewport={{ once: true, amount: 0.4 }}
               transition={{ staggerChildren: 0.06, delayChildren: i * 0.08 }}
             >
-              {/* top rule draws in from the left */}
-              <motion.span
+              {/* dashed rule between rows, draws in from the left */}
+              {i > 0 && <motion.span
                 className="pth-rule"
                 aria-hidden="true"
-                variants={{ hidden: { scaleX: 0 }, shown: { scaleX: 1 } }}
+                variants={{ hidden: { clipPath: 'inset(0 100% 0 0)' }, shown: { clipPath: 'inset(0 0% 0 0)' } }}
                 transition={{ duration: 0.9, ease }}
-              />
+              />}
               {[
                 <span className="pth-company">{r.company}</span>,
                 <span className="pth-logo">

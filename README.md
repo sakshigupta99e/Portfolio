@@ -6,11 +6,12 @@ My product design portfolio: a one-page site built with React, Vite, TypeScript 
 
 | Section | Component | Content file |
 |---|---|---|
-| Hero: animated sky, pixel crab on the "Humans" selection box, viewfinder video frame, clickable design-token tag | `src/components/Hero.tsx` | `src/hero.ts` |
+| Hero: animated sky, pixel crab on the "Humans" selection box, viewfinder photo frame, clickable design-token tag | `src/components/Hero.tsx` | `src/hero.ts` |
 | Case files: four flip cards with the story on the back | `src/components/CaseFiles.tsx` | `src/caseFiles.ts` |
 | The path: work history | `src/components/Path.tsx` | `src/path.ts` |
 | Three beliefs: looping illustrations | `src/components/Beliefs.tsx` | `src/beliefs.ts` |
 | Social proof: testimonials carousel | `src/components/Proof.tsx` | `src/proof.ts` |
+| Contact: email, LinkedIn, X and phone | `src/components/Contact.tsx` | `src/contact.ts` |
 
 To change words, links or media, edit the content file. The components don't need to change.
 
@@ -38,7 +39,6 @@ npm run preview  # serve the production build
 ## Still to do
 
 - Add `public/resume.pdf` (the "Resume" and "Download resume" links point to it).
-- Add your photo and the 60-second video in `src/hero.ts` (`photo`, `video`).
-- Swap the text stand-ins for the Case files logos with sharp SVG exports from Figma.
-- Add links for "See the real numbers" on the AI Projects card in `src/caseFiles.ts`, and proofread the card copy.
-- About, Contact and Footer sections.
+- Add the 60-second video in `src/hero.ts` (`video`). The play button appears once it is set.
+- Add a link for the AI Exploration card in `src/caseFiles.ts`.
+- About section.

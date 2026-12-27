@@ -1,6 +1,7 @@
 import { motion, type Variants } from 'framer-motion'
-import { useRef, useState } from 'react'
+import { useState } from 'react'
 import { hero as Q } from '../hero'
+import symbol from '../assets/symbol.png'
 import HeroSpace from './HeroSpace'
 import BuilderCrab from './BuilderCrab'
 import './hero.css'
@@ -20,21 +21,9 @@ function useTokens() {
   return { t, next }
 }
 
-/** Viewfinder frame: REC dot, pulsing play button, and the video once it exists. */
+/** Viewfinder frame around the photo. The REC dot and play button appear once `video` is set. */
 function Media() {
   const [playing, setPlaying] = useState(false)
-  const [note, setNote] = useState('')
-  const timer = useRef<number | undefined>(undefined)
-
-  const play = () => {
-    if (!Q.video) {
-      setNote('Video coming soon')
-      window.clearTimeout(timer.current)
-      timer.current = window.setTimeout(() => setNote(''), 1600)
-      return
-    }
-    setPlaying(true)
-  }
 
   return (
     <motion.figure
@@ -46,20 +35,23 @@ function Media() {
       <div className="media-frame">
         {(['tl', 'tr', 'bl', 'br'] as const).map((c) => <span key={c} className={`corner ${c}`} />)}
         <div className="media-inner">
-          {playing && Q.video ? (
+          {!Q.video ? (
+            <div className="media-poster">{Q.photo && <img src={Q.photo} alt={Q.name} />}</div>
+          ) : playing ? (
             <video src={Q.video} autoPlay controls playsInline onEnded={() => setPlaying(false)} />
           ) : (
-            <button className="media-poster" onClick={play} aria-label={`Play: ${Q.videoCaption}`}>
+            <button className="media-poster" onClick={() => setPlaying(true)} aria-label={`Play: ${Q.videoCaption}`}>
               {Q.photo && <img src={Q.photo} alt={Q.name} />}
             </button>
           )}
-          <div className={`vf-overlay ${note ? 'noting' : ''}`}>
-            <span className="vf-rec"><i className="vf-dot" />REC 0:60</span>
-            <span className="vf-play" aria-hidden="true">
-              <svg viewBox="0 0 12 14" width="16" height="18"><path d="M1 1l10 6-10 6z" fill="currentColor" /></svg>
-            </span>
-            <span className="vf-note" role="status">{note}</span>
-          </div>
+          {Q.video && (
+            <div className="vf-overlay" aria-hidden="true">
+              <span className="vf-rec"><i className="vf-dot" />REC 0:60</span>
+              <span className="vf-play">
+                <svg viewBox="0 0 12 14" width="16" height="18"><path d="M1 1l10 6-10 6z" fill="currentColor" /></svg>
+              </span>
+            </div>
+          )}
         </div>
       </div>
       <figcaption className="media-caption">{Q.videoCaption}</figcaption>
@@ -81,7 +73,9 @@ export default function Hero() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, ease }}
       >
-        <a href="/" className="nav-name">{Q.name}</a>
+        <a href="/" className="nav-name" aria-label={`${Q.name}, home`}>
+          <img src={symbol} alt="" width="32" height="32" />
+        </a>
         <span className="status-pill"><span className="status-dot" />{Q.status}</span>
         <div className="nav-links">
           {Q.nav.map((n) => <a key={n.label} href={n.href} className="nav-link">{n.label}</a>)}
@@ -111,8 +105,8 @@ export default function Hero() {
           </motion.span>
 
           <motion.p className="greeting" variants={line} initial="hidden" animate="show" custom={1}>
-            <span className="greeting-small">{Q.greeting}</span>{' '}
             <span className={`greeting-name ${t.cls}`}>{Q.name}</span>
+            <span className="guides" aria-hidden="true" />
           </motion.p>
 
           <h1 className="headline">
@@ -157,21 +151,10 @@ export default function Hero() {
 
           <motion.p className="sub" variants={line} initial="hidden" animate="show" custom={5}>{Q.sub}</motion.p>
 
-          <motion.div
-            className="redline"
-            aria-hidden="true"
-            initial={{ opacity: 0, scaleY: 0 }}
-            animate={{ opacity: 1, scaleY: 1 }}
-            transition={{ delay: 2.1, duration: 0.5, ease }}
-          >
-            <span className="redline-bar" />
-            <span className="redline-num">36</span>
-          </motion.div>
-
           <motion.div className="ctas" variants={line} initial="hidden" animate="show" custom={6}>
             <a href={Q.ctaPrimary.href} className="btn btn-primary">
               {Q.ctaPrimary.label}
-              <svg className="btn-arrow" width="34" height="12" viewBox="0 0 34 12" fill="none" aria-hidden="true">
+              <svg className="btn-arrow" width="36" height="12" viewBox="0 0 34 12" fill="none" aria-hidden="true">
                 <path d="M0 6h32M27 1l5 5-5 5" stroke="currentColor" strokeWidth="1.4" />
               </svg>
             </a>

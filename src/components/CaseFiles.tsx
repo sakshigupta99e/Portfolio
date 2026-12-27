@@ -9,7 +9,11 @@ const ease = [0.22, 1, 0.36, 1] as const
 const noJump = (href?: string) => (e: MouseEvent) => { if (!href) e.preventDefault() }
 
 function FlipIcon() {
-  return <span className="cf-flip-icon material-symbols-outlined" aria-hidden="true">screen_rotation_alt</span>
+  return (
+    <svg className="cf-flip-icon" viewBox="523 771 18 18" width="18" height="18" fill="currentColor" aria-hidden="true">
+      <path d="M532.131 787.05L525.812 780.75H527.949L533.199 786L536.949 782.25H534.999V780.75H539.499V785.25H537.999V783.3L534.249 787.05C533.962 787.338 533.609 787.481 533.19 787.481C532.771 787.481 532.418 787.338 532.131 787.05ZM524.499 779.25V774.75H525.999V776.7L529.749 772.95C530.037 772.663 530.39 772.519 530.809 772.519C531.227 772.519 531.581 772.663 531.868 772.95L538.187 779.25H536.049L530.799 774L527.049 777.75H528.999V779.25H524.499Z" />
+    </svg>
+  )
 }
 
 function Card({ c, index }: { c: CaseFile; index: number }) {
@@ -54,12 +58,11 @@ function Card({ c, index }: { c: CaseFile; index: number }) {
             <span className="cf-glare" />
             <div className="cf-top">
               <ul className="cf-tags">{c.tags.map((t) => <li key={t}>{t}</li>)}</ul>
-              {c.logo &&
-                (c.logo.src ? (
-                  <img className="cf-logo-img" src={c.logo.src} alt={c.logo.text} width={c.logo.width} height={c.logo.height} />
-                ) : (
-                  <div className={`cf-logo ${c.logo.cls ?? ''}`}>{c.logo.text}</div>
-                ))}
+              {c.logo && (
+                <div className="cf-logo">
+                  <img src={c.logo.src} alt={c.logo.alt} width={c.logo.width} height={c.logo.height} />
+                </div>
+              )}
             </div>
             <h3 className="cf-title">{c.title}</h3>
             <div className="cf-bottom">
