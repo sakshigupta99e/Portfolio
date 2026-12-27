@@ -22,7 +22,11 @@ to{opacity:0;transform:scale(2.6)}
 .tag-b{letter-spacing:.5px;line-height:1.2}
 .greeting{margin-top:29px;padding-right:3px;position:relative}
 .greeting-name{font-size:40px;font-weight:600;line-height:48px;display:block}
-/* Type guides behind the name: x-height, baseline, and a dashed descender line */
+/* Animated name: the canvas is wider than the name so the letters have room to spread */
+.kern-name{height:48px;display:block;position:relative}
+.kern-text{clip-path:inset(50%);white-space:nowrap;width:1px;height:1px;position:absolute;overflow:hidden}
+.kern-name canvas{pointer-events:none;max-width:none;display:block;position:absolute}
+/* Type guides behind the still name: x-height, baseline, and a dashed descender line */
 .guides{pointer-events:none;border-top:1px solid #a64073ad;border-bottom:1px solid var(--plum);height:24px;position:absolute;top:16px;left:1px;right:0}
 .guides:after{content:"";background:repeating-linear-gradient(90deg,#86004430 0 5px,#0000 5px 10px);height:2px;position:absolute;top:36px;left:0;right:0}
 .headline{color:#505050;margin-top:18px;margin-left:-2px;font-size:44px;font-weight:600;line-height:56px}
@@ -124,10 +128,7 @@ to{opacity:0;transform:scale(2.6)}
 .hero .tag:hover { border-color: #d6d6d6; transform: translateY(-1px) !important; box-shadow: 0 3px 8px -4px rgba(0,0,0,.18); }
 .hero .tag:focus-visible { outline: 2px solid #3c79d1; outline-offset: 2px; }
 .hero .tag-swatch { transition: background-color .4s; }
-.hero .greeting-name { transition: color .4s; }
-.hero .greeting-name.tok-plum { color: var(--plum); }
 .hero .greeting-name.tok-italic { font-family: var(--serif); font-style: italic; font-weight: 400; }
-.hero .greeting-name.tok-blue { color: #3c79d1; }
 
 @media (prefers-reduced-motion: reduce) {
   .vf-dot, .vf-play::before { animation: none; }

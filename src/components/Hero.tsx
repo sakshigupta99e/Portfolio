@@ -1,9 +1,10 @@
 import { motion, type Variants } from 'framer-motion'
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { hero as Q } from '../hero'
 import symbol from '../assets/symbol.png'
 import HeroSpace from './HeroSpace'
 import BuilderCrab from './BuilderCrab'
+import { startNameKerning } from './nameKerning'
 import './hero.css'
 
 const ease = [0.22, 1, 0.36, 1] as const
@@ -19,6 +20,27 @@ function useTokens() {
   const t = Q.tokens[i]
   const next = () => setI((n) => (n + 1) % Q.tokens.length)
   return { t, next }
+}
+
+/** The name with its kerning animation. The canvas is decoration; the text stays readable to screen readers. */
+function KernedName({ ink }: { ink: string }) {
+  const host = useRef<HTMLSpanElement>(null)
+  const canvas = useRef<HTMLCanvasElement>(null)
+  const kerning = useRef<ReturnType<typeof startNameKerning> | null>(null)
+
+  useEffect(() => {
+    kerning.current = startNameKerning(host.current!, canvas.current!, ink)
+    return () => kerning.current?.stop()
+    // `ink` is left out on purpose: a colour change must not restart the loop
+  }, [])
+  useEffect(() => kerning.current?.setInk(ink), [ink])
+
+  return (
+    <span className="kern-name" ref={host}>
+      <span className="kern-text">{Q.name}</span>
+      <canvas ref={canvas} aria-hidden="true" />
+    </span>
+  )
 }
 
 /** Viewfinder frame around the photo. The REC dot and play button appear once `video` is set. */
@@ -105,8 +127,14 @@ export default function Hero() {
           </motion.span>
 
           <motion.p className="greeting" variants={line} initial="hidden" animate="show" custom={1}>
-            <span className={`greeting-name ${t.cls}`}>{Q.name}</span>
-            <span className="guides" aria-hidden="true" />
+            {t.ink ? (
+              <KernedName ink={t.ink} />
+            ) : (
+              <>
+                <span className={`greeting-name ${t.cls}`}>{Q.name}</span>
+                <span className="guides" aria-hidden="true" />
+              </>
+            )}
           </motion.p>
 
           <h1 className="headline">

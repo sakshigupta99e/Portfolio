@@ -17,10 +17,11 @@ export const hero = {
   video: '', // set to the 60-second video file once it exists, e.g. '/hello.mp4'
   videoCaption: 'A 60 second hello',
   // Clicking the tag cycles through these design tokens and restyles your name.
+  // `ink` colours the animated name; a token without it shows a still name styled by `cls` instead.
   tokens: [
-    { a: 'Interface', b: 'surface', swatch: '#ffffff', cls: '' },
-    { a: 'Colour', b: 'plum-600', swatch: '#860044', cls: 'tok-plum' },
+    { a: 'Interface', b: 'surface', swatch: '#ffffff', ink: '#000' },
+    { a: 'Colour', b: 'plum-600', swatch: '#860044', ink: '#860044' },
     { a: 'Type', b: 'serif / italic', swatch: '#ffc381', cls: 'tok-italic' },
-    { a: 'Colour', b: 'select-blue', swatch: '#3c79d1', cls: 'tok-blue' },
+    { a: 'Colour', b: 'select-blue', swatch: '#3c79d1', ink: '#3c79d1' },
   ],
 }
