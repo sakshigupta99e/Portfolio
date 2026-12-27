@@ -16,7 +16,7 @@ export default function Contact() {
             {contact.rows.map((r) => (
               <li key={r.label}>
                 <a
-                  className={`ct-row ${r.primary ? 'primary' : ''}`}
+                  className="ct-row"
                   href={r.href}
                   {...(r.href.startsWith('http') ? { target: '_blank', rel: 'noopener' } : {})}
                 >

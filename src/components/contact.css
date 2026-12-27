@@ -13,9 +13,8 @@
 .ct-label{font:400 11px/15px var(--mono);letter-spacing:.6px;text-transform:uppercase;color:#52637c}
 .ct-value{font-weight:500;font-size:17px;line-height:21px;overflow-wrap:anywhere}
 .ct-go{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#fcf6fa;color:var(--plum);transition:background .25s,color .25s}
-.ct-row.primary .ct-value{font-weight:600;color:var(--plum)}
-.ct-row.primary,.ct-row:hover{background:#fcf6fa}
-.ct-row.primary .ct-go,.ct-row:hover .ct-go{background:var(--plum);color:#fff}
+.ct-row:hover{background:#fcf6fa}
+.ct-row:hover .ct-go{background:var(--plum);color:#fff}
 .ct-row:focus-visible{outline:2px solid var(--plum);outline-offset:-3px;border-radius:14px}
 .ct-foot{display:flex;justify-content:space-between;gap:16px;margin-top:28px;font-size:12px;line-height:18px;color:#455469}
 .ct-sign{font:400 11px/18px var(--mono);letter-spacing:.7px;text-transform:uppercase;color:#52637c}
