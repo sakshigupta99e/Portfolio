@@ -3,6 +3,7 @@
 export type Testimonial = { text: string; name: string; role: string }
 
 export const proof = {
+  eyebrow: '— From my teammates',
   heading: { plain: 'Social', italic: 'Proof' },
   items: [
     {

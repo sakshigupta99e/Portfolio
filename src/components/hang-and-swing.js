@@ -9,10 +9,10 @@
 
 // ===== The feel. Change these four numbers. =====
 export const FEEL = {
-  duration: 950,  // ms from one card to the next. Higher = calmer
-  softStart: 110, // ms the movement takes to build up. Higher = gentler take-off
-  jump: 15,       // px the clip rises between cards. Lower = flatter hop
-  swing: 3.2,     // how strongly the card tilts as it is caught (3.2 is about 2 degrees). 0 = no tilt
+  duration: 1550, // ms from one card to the next. Higher = calmer
+  softStart: 230, // ms the movement takes to build up. Higher = gentler take-off
+  jump: 3,        // px the clip rises between cards. Lower = flatter hop
+  swing: 0,       // extra tilt as a card is caught. 0 = none, it just straightens up (3.2 is about 2 degrees)
 };
 
 const CLIP = 'M10-14V18A10 10 0 0 1-10 18V-20A7.5 7.5 0 0 1 5-20V14A5 5 0 0 1-5 14V-12';
