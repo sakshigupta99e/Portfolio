@@ -1,4 +1,4 @@
-// "Social proof" content. Add, remove or reorder testimonials here. The dots follow the list.
+// "Social proof" content. Add, remove or reorder testimonials here.
 
 export type Testimonial = { text: string; name: string; role: string }
 

@@ -6,7 +6,7 @@ import './proof.css'
 export default function Proof() {
   const stage = useRef<HTMLDivElement>(null)
 
-  // The paper clip carousel adds its own clip, dots and arrows around the cards.
+  // The paper clip carousel adds its own clip and arrows around the cards.
   useEffect(() => {
     const carousel = hangAndSwing(stage.current)
     return () => carousel.destroy()
