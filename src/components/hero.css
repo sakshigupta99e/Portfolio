@@ -1,5 +1,10 @@
 /* Hero (from the production hero build) */
-.hero{background:var(--hero-gradient), #f4f4f4;isolation:isolate;min-height:max(700px,100svh);padding-top:env(safe-area-inset-top);position:relative;overflow:hidden}
+.hero{background:var(--hero-gradient), #f4f4f4;isolation:isolate;min-height:max(700px,100svh);padding-top:calc(79px + env(safe-area-inset-top));position:relative;overflow:hidden}
+/* Header: fixed to the top; a frosted bar fades in behind it once the page scrolls */
+.site-head{position:fixed;inset:0 0 auto;z-index:50;padding-top:env(safe-area-inset-top)}
+.site-head:before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(255,255,255,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid rgba(32,32,32,.08);opacity:0;transition:opacity .2s ease}
+.site-head.is-stuck:before{opacity:1}
+#work{scroll-margin-top:36px}
 .nav{grid-template-columns:1fr auto 1fr;align-items:center;height:79px;display:grid}
 .nav-name{justify-self:start;display:block}
 .nav-name img{width:32px;height:32px;display:block}

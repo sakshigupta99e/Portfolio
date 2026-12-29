@@ -89,14 +89,17 @@ function toTop(e: React.MouseEvent) {
   window.scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' })
 }
 
-export default function Hero() {
-  const h = Q.headline
-  const { t, next } = useTokens()
-
+// The header stays at the top while the page scrolls; it gets its own background once it leaves the hero's top
+function Header() {
+  const [stuck, setStuck] = useState(false)
+  useEffect(() => {
+    const read = () => setStuck(window.scrollY > 8)
+    read()
+    window.addEventListener('scroll', read, { passive: true })
+    return () => window.removeEventListener('scroll', read)
+  }, [])
   return (
-    <section className="hero">
-      <HeroSpace />
-
+    <header className={`site-head${stuck ? ' is-stuck' : ''}`}>
       <motion.nav
         className="nav container"
         initial={{ opacity: 0, y: -10 }}
@@ -113,6 +116,19 @@ export default function Hero() {
           ))}
         </div>
       </motion.nav>
+    </header>
+  )
+}
+
+export default function Hero() {
+  const h = Q.headline
+  const { t, next } = useTokens()
+
+  return (
+    <>
+    <Header />
+    <section className="hero">
+      <HeroSpace />
 
       <div className="container hero-grid">
         <div className="hero-copy">
@@ -209,5 +225,6 @@ export default function Hero() {
         <Media />
       </div>
     </section>
+    </>
   )
 }
