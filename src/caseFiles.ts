@@ -15,6 +15,7 @@ export type CaseFile = {
   theme: Theme // dark = white text, light = dark text
   accent?: string // colour of the headings on the back of the card
   href?: string // link for "See the real numbers"; leave empty while the case study isn't ready
+  cta?: string // button text; defaults to "See the real numbers"
   comingSoon?: boolean
   // Shown on the back of the card when someone presses "Flip".
   back?: { brief: string; under: string; did: string[]; role: string }
@@ -75,7 +76,8 @@ export const caseFiles = {
       summary: 'I design with AI tools every day. These are products I designed and built end to end with Claude.',
       bg: '#ff9add',
       theme: 'light',
-      comingSoon: true,
+      href: '/ai-exploration/',
+      cta: 'Explore Lab',
     },
     {
       id: 'quotient',

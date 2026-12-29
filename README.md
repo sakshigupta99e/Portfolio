@@ -27,6 +27,10 @@ To change words, links or media, edit the content file. The components don't nee
 
 `/about/` is a self-contained static page in `public/about/`. The "About" link in the hero menu (`src/hero.ts`) opens it.
 
+## AI Exploration page
+
+`/ai-exploration/` is a static page in `public/ai-exploration/`, opened by "Explore Lab" on the AI Exploration card. Its projects are the `PROJECTS` list at the top of its `index.html`; the two games are separate files beside it.
+
 ## Resume
 
 `public/Sakshi-Gupta-Product-Designer-Resume.pdf`. To update it, replace the file and keep the name. The About page links to it too.
@@ -47,4 +51,3 @@ npm run preview  # serve the production build
 ## Still to do
 
 - Add the 60-second video in `src/hero.ts` (`video`). The play button appears once it is set.
-- Add a link for the AI Exploration card in `src/caseFiles.ts`.

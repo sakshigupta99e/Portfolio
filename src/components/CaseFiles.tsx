@@ -72,10 +72,12 @@ function Card({ c, index }: { c: CaseFile; index: number }) {
                   <span className="cf-btn is-static">Coming Soon</span>
                 ) : (
                   <>
-                    <a className="cf-btn" href={c.href || '#'} onClick={noJump(c.href)} tabIndex={flipped ? -1 : 0}>See the real numbers</a>
-                    <button className="cf-btn" onClick={() => flip(true)} tabIndex={flipped ? -1 : 0}>
-                      <FlipIcon /> Flip
-                    </button>
+                    <a className="cf-btn" href={c.href || '#'} onClick={noJump(c.href)} tabIndex={flipped ? -1 : 0}>{c.cta ?? 'See the real numbers'}</a>
+                    {c.back && (
+                      <button className="cf-btn" onClick={() => flip(true)} tabIndex={flipped ? -1 : 0}>
+                        <FlipIcon /> Flip
+                      </button>
+                    )}
                   </>
                 )}
               </div>
@@ -96,7 +98,7 @@ function Card({ c, index }: { c: CaseFile; index: number }) {
               <div className="cf-bottom cf-back-bottom">
                 <p className="cf-role">My Role: {c.back.role}</p>
                 <div className="cf-actions">
-                  <a className="cf-btn" href={c.href || '#'} onClick={noJump(c.href)} tabIndex={flipped ? 0 : -1}>See the real numbers</a>
+                  <a className="cf-btn" href={c.href || '#'} onClick={noJump(c.href)} tabIndex={flipped ? 0 : -1}>{c.cta ?? 'See the real numbers'}</a>
                   <button className="cf-btn" onClick={() => flip(false)} tabIndex={flipped ? 0 : -1}>
                     <FlipIcon /> Flip
                   </button>
