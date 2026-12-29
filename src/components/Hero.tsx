@@ -188,7 +188,13 @@ export default function Hero() {
                 <path d="M0 6h32M27 1l5 5-5 5" stroke="currentColor" strokeWidth="1.4" />
               </svg>
             </a>
-            <a href={Q.ctaSecondary.href} className="btn btn-ghost" download>{Q.ctaSecondary.label}</a>
+            <a href={Q.ctaSecondary.href} className="btn btn-ghost" download>
+              <svg className="btn-dl" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path className="btn-dl-arrow" d="M9 2v9M5.25 7.5 9 11.25 12.75 7.5" />
+                <path d="M2.5 12v2.25A1.75 1.75 0 0 0 4.25 16h9.5a1.75 1.75 0 0 0 1.75-1.75V12" />
+              </svg>
+              {Q.ctaSecondary.label}
+            </a>
           </motion.div>
         </div>
 

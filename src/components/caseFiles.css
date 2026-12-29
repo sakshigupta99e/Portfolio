@@ -1,5 +1,5 @@
 /* Case files (Figma 11:969) */
-.cf{background:#fff;padding-bottom:53px;--mono:'JetBrains Mono',ui-monospace,monospace}
+.cf{--press:cubic-bezier(.23,1,.32,1);background:#fff;padding-bottom:53px;--mono:'JetBrains Mono',ui-monospace,monospace}
 .cf-head{padding:38px 0 42px;min-height:185px;display:flex;flex-direction:column;justify-content:flex-end;gap:15px}
 .cf-eyebrow{font:400 12px/18px var(--mono);letter-spacing:.72px;text-transform:uppercase;color:#777}
 .cf-heading{font-weight:600;font-size:49px;line-height:52.92px;letter-spacing:-2.695px;color:#202020}
@@ -12,8 +12,8 @@
 .cf-face{position:absolute;inset:0;padding:29px;display:flex;flex-direction:column;border-radius:27px;border:1px solid #ddd;background:var(--card-bg);overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:box-shadow .4s}
 .cf-back{transform:rotateY(180deg)}
 @media (hover:hover) and (pointer:fine){.cf-card:hover .cf-face{box-shadow:0 30px 60px -30px rgba(0,0,0,.35)}}
-.dark .cf-face{color:#fff;--chip:#fff;--btn-hover:rgba(255,255,255,.12)}
-.light .cf-face{color:#202020;--chip:#202020;--btn-hover:rgba(0,0,0,.06)}
+.dark .cf-face{--fill:#fff;--fill-press:#e2e2e2;--on-fill:#202020;color:#fff;--chip:#fff;--btn-hover:rgba(255,255,255,.12)}
+.light .cf-face{--fill:#202020;--fill-press:#000;--on-fill:#fff;color:#202020;--chip:#202020;--btn-hover:rgba(0,0,0,.06)}
 .cf-glare{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .4s;background:radial-gradient(420px circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.14),transparent 60%)}
 @media (hover:hover) and (pointer:fine){.cf-card:hover .cf-glare{opacity:1}}
 .cf-top{display:flex;flex-direction:column;gap:24px;align-items:flex-start}
@@ -26,10 +26,13 @@
 .cf-bottom{margin-top:auto;display:flex;flex-direction:column;gap:20px}
 .cf-summary{font-weight:600;font-size:18px;line-height:22.5px}
 .cf-actions{display:flex;gap:12px;justify-content:flex-end}
-.cf-btn{display:inline-flex;align-items:center;gap:6px;padding:8px 15px;border:1px solid var(--btn-line);border-radius:40px;font-size:13px;line-height:20px;color:inherit;transition:background .25s,transform .25s}
-@media (hover:hover) and (pointer:fine){.cf-btn:hover{background:var(--btn-hover);transform:translateY(-1px)}}
-@media (hover:hover) and (pointer:fine){.cf-btn.is-static:hover{background:none;transform:none}}
-.cf-btn:has(.cf-flip-icon){gap:3px;padding:8px 15px 8px 15px}
+.cf-btn{display:inline-flex;align-items:center;gap:6px;padding:11px 18px;border:1px solid var(--btn-line);border-radius:40px;font-size:14px;line-height:20px;white-space:nowrap;color:inherit;transition:background-color .18s ease,border-color .18s ease,color .18s ease,transform .16s var(--press)}
+/* the button that opens the case study: outlined at rest, solid under the cursor or a finger */
+.cf-main{gap:9px;font-weight:600}
+.cf-arrow{transition:transform .2s var(--press)}
+@media (hover:hover) and (pointer:fine){.cf-btn:hover{background-color:var(--btn-hover)}.cf-main:hover{background-color:var(--fill);border-color:var(--fill);color:var(--on-fill)}.cf-main:hover .cf-arrow{transform:translateX(3px)}}
+@media (hover:hover) and (pointer:fine){.cf-btn.is-static:hover{background:none}}
+.cf-btn:has(.cf-flip-icon){gap:3px;padding:11px 16px}
 .cf-flip-icon{display:block;transition:transform .5s cubic-bezier(.22,1,.36,1)}
 @media (hover:hover) and (pointer:fine){.cf-btn:hover .cf-flip-icon{transform:rotate(180deg)}}
 .cf-back{padding:30px}
@@ -42,9 +45,15 @@
 .cf-role{border-top:1px solid color-mix(in srgb,currentColor 35%,transparent);padding-top:12px;font:400 11.5px/18px var(--mono);letter-spacing:.3px;color:var(--accent)}
 @media (max-width:1040px){.cf-grid{column-gap:28px;row-gap:32px}.cf-title{font-size:48px;line-height:54px;letter-spacing:-2.5px}}
 @media (max-width:760px){.cf-grid{grid-template-columns:1fr}.cf-inner{height:520px}.cf-title{top:250px}.cf-heading{font-size:38px;line-height:44px;letter-spacing:-1.8px}}
-@media (max-width:420px){.cf-face{padding:22px}.cf-title{left:22px;right:22px;font-size:40px;line-height:46px}.cf-actions{flex-wrap:wrap}}
+@media (max-width:420px){.cf-face{padding:22px}.cf-title{left:22px;right:22px;font-size:40px;line-height:46px}.cf-actions{flex-wrap:nowrap;gap:8px}}
+/* narrow cards: tighter buttons, so both stay on one line */
+@media (max-width:420px),(min-width:761px) and (max-width:980px){.cf-actions{gap:8px}.cf-btn{padding:11px 13px;font-size:13px}.cf-btn:has(.cf-flip-icon){padding:11px 11px}.cf-main{gap:6px}}
+@media (max-width:350px){.cf-actions{gap:6px}.cf-main,.cf-btn:has(.cf-flip-icon){padding:11px 8px}.cf-arrow{display:none}}
 .cf-story ul{list-style:disc}
 /* Touch: a taller tap area, and press feedback */
 .cf-btn{position:relative}
-.cf-btn:before{content:"";position:absolute;inset:-5px}
-.cf-btn:active{background:var(--btn-hover);transform:scale(.97);transition-duration:.12s}
+.cf-btn:before{content:"";position:absolute;inset:-2px}
+.cf-btn:active{background-color:var(--btn-hover);transform:scale(.97);transition-duration:.1s}
+.cf-main:active{background-color:var(--fill-press);border-color:var(--fill-press);color:var(--on-fill)}
+.cf-btn.is-static:active{background:none;transform:none}
+@media (prefers-reduced-motion:reduce){.cf-btn:active,.cf-main:hover .cf-arrow,.cf-btn:hover .cf-flip-icon{transform:none}}

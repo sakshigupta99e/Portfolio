@@ -2,7 +2,7 @@
 
 import photo from './assets/photo.jpg'
 
-// The PDF in public/. "Resume" opens it in the browser's own viewer; "Download resume" saves it.
+// The PDF in public/. "Resume" opens it in the browser's own viewer; "Download Resume" saves it.
 const resume = '/Sakshi-Gupta-Product-Designer-Resume.pdf'
 
 export const hero = {
@@ -15,10 +15,10 @@ export const hero = {
   headline: { line1: 'Designing', line2: 'experiences for', boxed: 'Humans', line3: 'that feel', highlight: 'obvious' },
   sub: 'Over 3.5 yrs of designing, I combine craft, systems thinking & AI to make the experience smooth',
   ctaPrimary: { label: 'Go straight to work', href: '#work' },
-  ctaSecondary: { label: 'Download resume', href: resume },
+  ctaSecondary: { label: 'Download Resume', href: resume },
   photo,
   video: '', // set to the 60-second video file once it exists, e.g. '/hello.mp4'
-  videoCaption: 'The human behind the pixels', // line under the photo; empty = no line
+  videoCaption: 'The Human Behind the Pixels', // line under the photo; empty = no line
   // Clicking the tag cycles through these design tokens and restyles your name.
   // `ink` colours the animated name; a token without it shows a still name styled by `cls` instead.
   tokens: [
