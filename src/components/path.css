@@ -28,10 +28,10 @@
 }
 
 /* hover: soft tint, name nudges right, logo lifts, date pill inverts */
-.pth-row:hover { background: #fafafa; }
-.pth-row:hover .pth-company { transform: translateX(6px); }
-.pth-row:hover .pth-logo img { transform: translateY(-2px) scale(1.04); }
-.pth-row:hover .pth-dates { background: #202020; color: #fff; }
+@media (hover:hover) and (pointer:fine){.pth-row:hover { background: #fafafa; }}
+@media (hover:hover) and (pointer:fine){.pth-row:hover .pth-company { transform: translateX(6px); }}
+@media (hover:hover) and (pointer:fine){.pth-row:hover .pth-logo img { transform: translateY(-2px) scale(1.04); }}
+@media (hover:hover) and (pointer:fine){.pth-row:hover .pth-dates { background: #202020; color: #fff; }}
 
 /* responsive */
 @media (max-width: 900px) {
@@ -46,5 +46,5 @@
   .pth-heading { font-size: 38px; line-height: 44px; letter-spacing: -1.8px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .pth-row:hover .pth-company, .pth-row:hover .pth-logo img { transform: none; }
+  @media (hover:hover) and (pointer:fine){.pth-row:hover .pth-company, .pth-row:hover .pth-logo img { transform: none; }}
 }

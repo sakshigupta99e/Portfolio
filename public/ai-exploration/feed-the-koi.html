@@ -15,7 +15,7 @@ main{height:100dvh;display:flex;align-items:center;justify-content:center;gap:8p
 #world>*{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 #feed{flex:none;width:150px;border:0;background:none;color:inherit;font:inherit;padding:8px;cursor:pointer;text-align:center;border-radius:20px;-webkit-tap-highlight-color:transparent}
 #feed canvas{display:block;width:76px;height:76px;margin:0 auto 6px;transition:transform .25s cubic-bezier(.3,1.6,.5,1)}
-#feed:hover canvas{transform:rotate(-6deg) scale(1.04)}
+@media (hover:hover) and (pointer:fine){#feed:hover canvas{transform:rotate(-6deg) scale(1.04)}}
 #feed:active canvas{transform:rotate(14deg) scale(.94)}
 #feed:focus-visible{outline:3px solid #3f6f78;outline-offset:2px}
 #feed b{display:block;font-weight:700;font-size:19px}

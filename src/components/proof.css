@@ -14,5 +14,5 @@
 .sp .hs-dots button{display:none}
 .sp .hs-status{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .sp .hs-controls{max-width:1640px;padding:0 80px;color:#5b555d}
-@media (max-width:900px){.sp .hs-controls{padding-inline:40px}}
-@media (max-width:640px){.sp{padding-top:56px}.sp .hs-controls{padding-inline:24px}.sp-heading{margin-bottom:0;font-size:38px;line-height:44px;letter-spacing:-1.8px}.sp-card{padding:32px 18px 22px}.sp-text{font-size:14.5px;line-height:1.5}}
+@media (max-width:900px){.sp .hs-controls{padding-inline:max(40px,env(safe-area-inset-left)) max(40px,env(safe-area-inset-right))}}
+@media (max-width:640px){.sp{padding-top:56px}.sp .hs-controls{padding-inline:max(24px,env(safe-area-inset-left)) max(24px,env(safe-area-inset-right))}.sp-heading{margin-bottom:0;font-size:38px;line-height:44px;letter-spacing:-1.8px}.sp-card{padding:32px 18px 22px}.sp-text{font-size:14.5px;line-height:1.5}}

@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
 <title>AI Exploration · Sakshi</title>
 <meta name="claude:search" content="A portfolio section of personal AI side projects. The picture on the left stays in place and changes as you scroll down the projects on the right; the two pond games can be played right in the picture, each with its name, tags, description, what it does and a link or a coming-soon note. Clean white styling with Inter, an italic serif accent and a plum highlight.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -94,16 +95,18 @@ window.PROJECTS = [
   --bar:0px;
 }
 *{box-sizing:border-box;min-width:0}
-html{-webkit-font-smoothing:antialiased;background:#fff}
-body{margin:0;font-family:var(--sans);color:var(--text);background:#fff;overflow-x:clip}
+html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-font-smoothing:antialiased;background:#fff}
+body{margin:0;padding-top:env(safe-area-inset-top);font-family:var(--sans);color:var(--text);background:#fff;overflow-x:clip}
 h1,h2,h3,h4,p,ul,ol,figure{margin:0;padding:0}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0}
+a,button{touch-action:manipulation}
+button{-webkit-user-select:none;user-select:none}
 img{display:block;max-width:100%}
 :focus-visible{outline:2px solid var(--blue);outline-offset:3px}
-.wrap{width:100%;max-width:1640px;margin-inline:auto;padding-inline:100px}
-@media (width<=900px){.wrap{padding-inline:40px}}
-@media (width<=640px){.wrap{padding-inline:24px}}
+.wrap{width:100%;max-width:1640px;margin-inline:auto;padding-inline:max(100px,env(safe-area-inset-left)) max(100px,env(safe-area-inset-right))}
+@media (width<=900px){.wrap{padding-inline:max(40px,env(safe-area-inset-left)) max(40px,env(safe-area-inset-right))}}
+@media (width<=640px){.wrap{padding-inline:max(24px,env(safe-area-inset-left)) max(24px,env(safe-area-inset-right))}}
 
 /* switcher bar */
 .sw{position:sticky;top:0;z-index:60;height:var(--bar);background:rgba(255,255,255,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
@@ -112,7 +115,7 @@ img{display:block;max-width:100%}
 .sw-title b{font-weight:600}
 .sw-nav{display:flex;align-items:center;gap:8px}
 .sw-btn{width:40px;height:40px;border:1px solid var(--rule);border-radius:8px;display:grid;place-items:center;transition:background .2s,border-color .2s}
-.sw-btn:hover{background:var(--ground);border-color:#cbcbcb}
+@media (hover:hover) and (pointer:fine){.sw-btn:hover{background:var(--ground);border-color:#cbcbcb}}
 .sw select{height:40px;border:1px solid var(--rule);border-radius:8px;padding:0 34px 0 12px;font:500 14px var(--sans);color:var(--text);background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='none' stroke='%23202020' stroke-width='1.5'%3E%3Cpath d='M2 4.5 6 8.5l4-4'/%3E%3C/svg%3E") no-repeat right 12px center;appearance:none;-webkit-appearance:none;max-width:280px}
 .sw-data{display:flex;border:1px solid var(--rule);border-radius:50px;padding:3px;white-space:nowrap}
 .sw-data button{padding:7px 12px;border-radius:50px;font-size:13px;color:var(--soft);transition:background .2s,color .2s}
@@ -143,9 +146,10 @@ img{display:block;max-width:100%}
 .dt li::marker{color:var(--soft)}
 .btn{display:inline-flex;align-items:center;gap:12px;border-radius:8px;padding:16px 19px;font-size:16px;font-weight:600;line-height:1;transition:transform .25s var(--ease),box-shadow .25s,background .25s;white-space:nowrap}
 .btn-primary{background:var(--accent);color:#fff}
-.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px #860044b3}
+@media (hover:hover) and (pointer:fine){.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px #860044b3}}
 .btn .arr{transition:transform .3s var(--ease)}
-.btn:hover .arr{transform:translateX(5px)}
+@media (hover:hover) and (pointer:fine){.btn:hover .arr{transform:translateX(5px)}}
+.btn:active,.v7-fv:active{transform:scale(.97);transition-duration:.12s}
 .btn-sm{padding:11px 14px;font-size:14px;gap:8px}
 .nolink{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 12px;border:1px dashed #c4c4c4;border-radius:50px;font:400 11px/1 var(--mono);letter-spacing:.72px;text-transform:uppercase;color:var(--muted);white-space:nowrap}
 .nolink i{display:none}
@@ -162,7 +166,7 @@ img{display:block;max-width:100%}
 </style>
 <style id="vcss"></style>
 </head>
-<body>
+<body ontouchstart="">
 <main id="stage"></main>
 
 <script>
@@ -222,7 +226,7 @@ V.push({
   note: 'The picture stays put on the left and changes as you read down the projects on the right.',
   css: `
 .v7{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:64px;align-items:start}
-.v7-st{position:sticky;top:calc(var(--bar) + 32px);height:calc(100vh - var(--bar) - 64px);max-height:720px;border-radius:27px;overflow:hidden;border:1px solid var(--rule);background:var(--media);transition:background-color 1.2s cubic-bezier(.45,0,.2,1)}
+.v7-st{position:sticky;top:calc(var(--bar) + 32px);height:calc(100svh - var(--bar) - 64px);max-height:720px;border-radius:27px;overflow:hidden;border:1px solid var(--rule);background:var(--media);transition:background-color 1.2s cubic-bezier(.45,0,.2,1)}
 /* crossfade: the new picture fades in on top while the old one stays fully visible underneath, so there is no dip in between */
 .v7-st>div{position:absolute;inset:0;z-index:1;opacity:0;transform:scale(1.025);transition:opacity 0s linear 1.2s,transform 1.8s cubic-bezier(.22,1,.36,1)}
 .v7-st>div.prev{opacity:1;z-index:2;transform:scale(1.015)}
@@ -231,9 +235,9 @@ V.push({
 .v7-live{position:absolute;inset:0;width:100%;height:100%;border:0;background:var(--media);animation:v7f .6s ease}
 @keyframes v7f{from{opacity:0}to{opacity:1}}
 .btn-sec{border:1px solid var(--accent);color:var(--accent);background:transparent;padding:15px 18px}
-.btn-sec:hover{background:#f3e4ec;color:var(--accent);transform:translateY(-2px)}
+@media (hover:hover) and (pointer:fine){.btn-sec:hover{background:#f3e4ec;color:var(--accent);transform:translateY(-2px)}}
 .v7-fv{position:absolute;right:14px;top:14px;z-index:6;display:inline-grid;place-items:center;width:44px;height:44px;padding:0;border-radius:50%;background:#fff;color:var(--text);font:600 14px/1 var(--sans);box-shadow:0 8px 20px -10px rgba(0,0,0,.45);transition:transform .25s var(--ease)}
-.v7-fv:hover{transform:translateY(-2px)}
+@media (hover:hover) and (pointer:fine){.v7-fv:hover{transform:translateY(-2px)}}
 .v7-fv[hidden]{display:none}
 .v7-full .v7-fv{background:var(--text);color:#fff}
 .v7-st.v7-full,.v7-im.v7-full{position:fixed!important;inset:16px;z-index:300;height:auto;max-height:none;aspect-ratio:auto;width:auto;border-radius:20px;box-shadow:0 0 0 100vmax rgba(32,32,32,.6)}
@@ -241,7 +245,7 @@ body.v7-lock{overflow:hidden}
 .v7-ct{position:absolute;left:18px;bottom:16px;z-index:2;background:#fff;border-radius:8px;padding:6px 10px;font:400 11px/1 var(--mono);letter-spacing:.72px}
 .v7-b{min-height:78vh;display:flex;flex-direction:column;justify-content:center;gap:16px;align-items:flex-start;opacity:.28;transition:opacity .5s ease-out}
 .v7-b.on{opacity:1}
-.v7-b:last-child{min-height:100vh}
+.v7-b:last-child{min-height:100svh}
 .v7-b .n{font:400 italic 20px/1 var(--serif);color:var(--accent)}
 .v7-top{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;width:100%}
 .v7-top h3{flex:1 1 auto;min-width:0}
