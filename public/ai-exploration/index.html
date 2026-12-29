@@ -268,7 +268,9 @@ body.v7-lock #home{display:none}
   init(root, P) {
     const pics = [...root.querySelectorAll('.v7-st>div')], blocks = [...root.querySelectorAll('.v7-b')], ims = [...root.querySelectorAll('.v7-im')];
     const mob = matchMedia('(max-width:900px)');
-    const live = (box, p) => { if (box.querySelector('.v7-live')) return; const f = document.createElement('iframe'); f.className = 'v7-live sp-live'; f.src = p.embed + '#in-page'; f.title = p.name + ', play it here'; box.appendChild(f); };
+    const live = (box, p) => { if (box.querySelector('.v7-live')) return; const f = document.createElement('iframe'); f.className = 'v7-live sp-live'; f.src = p.embed + '#in-page'; f.title = p.name + ', play it here'; f.addEventListener('load', () => tell(box)); box.appendChild(f); };
+    /* tells a game whether it has the whole screen, so it can grow to fill it */
+    const tell = box => box.querySelectorAll('.v7-live').forEach(f => { const w = f.contentWindow; if (w) w.postMessage(f.closest('.v7-full') ? 'full-view' : 'in-page', '*'); });
     /* the frame's own colour drifts to each picture's average colour, so the edges blend during the change */
     const tone = pics.map((p, j) => { const v = P[j].image ? '' : H.tint(P[j], j); return v; });
     pics.forEach((p, j) => { const im = p.querySelector('img'); if (!im) return; const read = () => { try { const c = document.createElement('canvas'); c.width = c.height = 8; const x = c.getContext('2d'); x.drawImage(im, 0, 0, 8, 8); const d = x.getImageData(0, 0, 8, 8).data; let r = 0, g = 0, b = 0; for (let k = 0; k < d.length; k += 4) { r += d[k]; g += d[k + 1]; b += d[k + 2]; } const n = d.length / 4; tone[j] = `rgb(${r / n | 0},${g / n | 0},${b / n | 0})`; if (p.classList.contains('on')) root.querySelector('.v7-st').style.backgroundColor = tone[j]; } catch (e) {} }; im.complete && im.naturalWidth ? read() : im.addEventListener('load', read); });
@@ -299,8 +301,8 @@ body.v7-lock #home{display:none}
     const EXP = '<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7V2.5H7M11 2.5h4.5V7M15.5 11v4.5H11M7 15.5H2.5V11"/></svg>', COL = '<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 2.5V7H2.5M15.5 7H11V2.5M11 15.5V11h4.5M2.5 11H7v4.5"/></svg>';
     const st = root.querySelector('.v7-st'), stBtn = st.querySelector('.v7-fv');
     let open = null;
-    const close = () => { if (!open) return; open.classList.remove('v7-full'); { const b0 = open.querySelector('.v7-fv'); b0.innerHTML = EXP; b0.setAttribute('aria-label', 'Full view'); b0.title = 'Full view'; } document.body.classList.remove('v7-lock'); const b = open.querySelector('.v7-fv'); open = null; b.focus({ preventScroll: true }); if (history.state && history.state.fullView) history.back(); };
-    const full = box => { close(); open = box; box.classList.add('v7-full'); { const b1 = box.querySelector('.v7-fv'); b1.innerHTML = COL; b1.setAttribute('aria-label', 'Close full view'); b1.title = 'Close full view'; } document.body.classList.add('v7-lock'); try { history.pushState({ fullView: 1 }, ''); } catch (e) {} };
+    const close = () => { if (!open) return; open.classList.remove('v7-full'); tell(open); { const b0 = open.querySelector('.v7-fv'); b0.innerHTML = EXP; b0.setAttribute('aria-label', 'Full view'); b0.title = 'Full view'; } document.body.classList.remove('v7-lock'); const b = open.querySelector('.v7-fv'); open = null; b.focus({ preventScroll: true }); if (history.state && history.state.fullView) history.back(); };
+    const full = box => { close(); open = box; box.classList.add('v7-full'); tell(box); { const b1 = box.querySelector('.v7-fv'); b1.innerHTML = COL; b1.setAttribute('aria-label', 'Close full view'); b1.title = 'Close full view'; } document.body.classList.add('v7-lock'); try { history.pushState({ fullView: 1 }, ''); } catch (e) {} };
     /* in full view the way back is to this page: the button at the top left and the browser's own Back both collapse the picture */
     const backBtn = document.getElementById('fv-back');
     backBtn.addEventListener('click', () => close());
