@@ -13,6 +13,7 @@ export type CaseFile = {
   summary: string
   bg: string
   theme: Theme // dark = white text, light = dark text
+  btnLine: string // border colour of the card's buttons
   accent?: string // colour of the headings on the back of the card
   href?: string // link for "See the real numbers"; leave empty while the case study isn't ready
   cta?: string // button text; defaults to "See the real numbers"
@@ -32,6 +33,7 @@ export const caseFiles = {
       logo: { src: centricity, alt: 'Centricity', width: 227, height: 47 },
       summary: 'A confusing UX journey prevented the optimum utilisation of funds.',
       bg: '#232323',
+      btnLine: '#858585',
       theme: 'dark',
       accent: '#8fb8f5',
       href: '/case-study/liquidity/',
@@ -54,6 +56,7 @@ export const caseFiles = {
       logo: { src: fiitjeeRed, alt: 'FIITJEE', width: 228, height: 53 },
       summary: 'Manual work slowed everyone down. We set out to let the system handle the heavy lifting.',
       bg: '#efda3a',
+      btnLine: '#ab960d',
       theme: 'light',
       accent: '#8a1410',
       href: '/case-study/inventory',
@@ -75,6 +78,7 @@ export const caseFiles = {
       tags: ['AI Experiments', 'Vibe coded', 'Built with AI'],
       summary: 'I design with AI tools every day. These are products I designed and built end to end with Claude.',
       bg: '#ff9add',
+      btnLine: '#c95ea8',
       theme: 'light',
       href: '/ai-exploration/',
       cta: 'Explore Lab',
@@ -86,6 +90,7 @@ export const caseFiles = {
       logo: { src: fiitjeeLight, alt: 'FIITJEE', width: 228, height: 53 },
       summary: 'All the metrics were present. It was just too scattered to see the full picture.',
       bg: '#0956ca',
+      btnLine: '#77a0dd',
       theme: 'dark',
       accent: '#e4ecff',
       href: '/case-study/quotient',

@@ -45,7 +45,7 @@ function Card({ c, index }: { c: CaseFile; index: number }) {
   return (
     <motion.article
       className={`cf-card ${c.theme}`}
-      style={{ ['--card-bg' as string]: c.bg }}
+      style={{ ['--card-bg' as string]: c.bg, ['--btn-line' as string]: c.btnLine }}
       initial={{ opacity: 0, y: 48 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.2 }}
