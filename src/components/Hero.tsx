@@ -76,7 +76,7 @@ function Media() {
           )}
         </div>
       </div>
-      <figcaption className="media-caption">{Q.videoCaption}</figcaption>
+      {Q.videoCaption && <figcaption className="media-caption">{Q.videoCaption}</figcaption>}
     </motion.figure>
   )
 }
