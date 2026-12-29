@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>AI Exploration · Sakshi</title>
+<meta name="claude:search" content="A portfolio section of personal AI side projects. The picture on the left stays in place and changes as you scroll down the projects on the right; the two pond games can be played right in the picture, each with its name, tags, description, what it does and a link or a coming-soon note. Clean white styling with Inter, an italic serif accent and a plum highlight.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,600&family=Libre+Baskerville:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+
+<script>
+/* =====================================================================
+   PROJECTS: the only place to edit. Every version is built from this list.
+   Optional fields: tags, year, status, detailsTitle, details, image,
+   linkUrl. With no linkUrl a project shows its status (or "Link coming
+   soon") in place of a button.
+   ===================================================================== */
+window.PROJECTS = [
+  {
+    id: "botany-quest-garden",
+    name: "Botany Quest Garden",
+    tags: ["Three.js", "AI", "WebGL"],
+    year: "",
+    status: "",
+    description: "Explore a garden full of surprises, from carnivorous plants to rare blooms, and tap any plant for a fun fact about what nature has to offer.",
+    detailsTitle: "Interactions",
+    details: ["walk with a drag or the W A S D keys", "tap any plant for its fact card", "switch to a bird's-eye view", "shake for petals"],
+    image: "garden.webp",
+    imageAlt: "A 3D garden: a paved path between hedged flower beds, leading to a duck pond, with mountains behind",
+    linkUrl: "garden/index.html",
+    linkLabel: "Walk the garden"
+  },
+  {
+    id: "feed-the-koi",
+    name: "Feed the Koi",
+    tags: ["AI", "Game", "JS"],
+    year: "",
+    status: "",
+    description: "A small koi pond to feed, painted in watercolour with rocks, lily pads and ferns.",
+    detailsTitle: "Interactions",
+    details: ["tap the water to drop food", "the fish swim over and eat it pellet by pellet", "press the food button to scatter a big handful"],
+    image: "koi.webp",
+    embed: "feed-the-koi.html",
+    imageAlt: "A watercolour koi pond with fish, lily pads and rocks",
+    linkUrl: "",
+    linkLabel: "Feed the fish"
+  },
+  {
+    id: "frog-pond",
+    name: "Frog Pond",
+    tags: ["AI", "Game", "JS"],
+    year: "",
+    status: "",
+    description: "A watercolour pond ringed with trees, with frogs sitting on the lily pads.",
+    detailsTitle: "Interactions",
+    details: ["tap a frog"],
+    image: "frog.webp",
+    embed: "frog-pond.html",
+    imageAlt: "A watercolour pond with frogs on lily pads, ringed by trees",
+    linkUrl: "",
+    linkLabel: "Visit the pond"
+  },
+  {
+    id: "trip-spender",
+    name: "Trip Spender by Voice",
+    tags: [],
+    year: "",
+    status: "Coming soon",
+    description: "",
+    detailsTitle: "",
+    details: [],
+    image: "",
+    imageAlt: "Trip Spender by Voice, coming soon",
+    tint: "#f4f4f4",
+    linkUrl: "",
+    linkLabel: ""
+  }
+];
+
+</script>
+
+<style>
+:root{
+  color-scheme:light;
+  --text:#202020;--ink:#424141;--soft:#666;--muted:#6f6f6f;
+  --accent:#860044;--plum:#8f4e60;--plum-soft:#f3e4ec;--pink-bg:#fef5fb;
+  --rule:#ddd;--rule2:#8c8c8c;--ground:#f4f4f4;--media:#f9f9f8;--cream:#f7f3ec;
+  --blue:#3c79d1;--blue-fill:#b8c6e580;--marker:#ffc381;
+  --sans:"Inter","Helvetica Neue",Arial,sans-serif;
+  --serif:"Libre Baskerville",Baskerville,Georgia,serif;
+  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --bar:0px;
+}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-font-smoothing:antialiased;background:#fff}
+body{margin:0;padding-top:env(safe-area-inset-top);font-family:var(--sans);color:var(--text);background:#fff;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,figure{margin:0;padding:0}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0}
+a,button{touch-action:manipulation}
+button{-webkit-user-select:none;user-select:none}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.wrap{width:100%;max-width:1640px;margin-inline:auto;padding-inline:max(100px,env(safe-area-inset-left)) max(100px,env(safe-area-inset-right))}
+@media (width<=900px){.wrap{padding-inline:max(40px,env(safe-area-inset-left)) max(40px,env(safe-area-inset-right))}}
+@media (width<=640px){.wrap{padding-inline:max(24px,env(safe-area-inset-left)) max(24px,env(safe-area-inset-right))}}
+
+/* switcher bar */
+.sw{position:sticky;top:0;z-index:60;height:var(--bar);background:rgba(255,255,255,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+.sw .wrap{height:100%;display:flex;align-items:center;gap:16px;justify-content:space-between}
+.sw-title{font-size:12px;white-space:nowrap}
+.sw-title b{font-weight:600}
+.sw-nav{display:flex;align-items:center;gap:8px}
+.sw-btn{width:40px;height:40px;border:1px solid var(--rule);border-radius:8px;display:grid;place-items:center;transition:background .2s,border-color .2s}
+@media (hover:hover) and (pointer:fine){.sw-btn:hover{background:var(--ground);border-color:#cbcbcb}}
+.sw select{height:40px;border:1px solid var(--rule);border-radius:8px;padding:0 34px 0 12px;font:500 14px var(--sans);color:var(--text);background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='none' stroke='%23202020' stroke-width='1.5'%3E%3Cpath d='M2 4.5 6 8.5l4-4'/%3E%3C/svg%3E") no-repeat right 12px center;appearance:none;-webkit-appearance:none;max-width:280px}
+.sw-data{display:flex;border:1px solid var(--rule);border-radius:50px;padding:3px;white-space:nowrap}
+.sw-data button{padding:7px 12px;border-radius:50px;font-size:13px;color:var(--soft);transition:background .2s,color .2s}
+.sw-data button[aria-pressed=true]{background:var(--text);color:#fff}
+.sw-data .sm{display:none}
+@media (width<=560px){.sw-data .lg{display:none}.sw-data .sm{display:inline}}
+.vlabel{padding-top:28px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;color:var(--muted)}
+.vlabel b{font:400 12px/18px var(--mono);letter-spacing:.72px;text-transform:uppercase;color:var(--accent)}
+.vlabel span{font-size:14px}
+@media (width<=760px){.sw-title{display:none}.sw select{max-width:170px}.sw-data button{padding:7px 9px;font-size:12px}}
+@media (width<=420px){.sw .wrap{gap:8px}.sw-btn{width:36px}.sw select{max-width:130px}}
+
+/* shared section bits, from the portfolio */
+.sec{padding-bottom:120px}
+.sec-head{padding:38px 0 42px;min-height:185px;display:flex;flex-direction:column;justify-content:flex-end;gap:15px}
+.eyebrow{font:400 12px/18px var(--mono);letter-spacing:.72px;text-transform:uppercase;color:var(--muted)}
+.h2{font-weight:600;font-size:49px;line-height:52.92px;letter-spacing:-2.695px;color:var(--text)}
+.h2 em{font-family:var(--serif);font-weight:400;font-style:italic;letter-spacing:-2px}
+@media (width<=760px){.h2{font-size:38px;line-height:44px;letter-spacing:-1.8px}}
+.tg{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.tg li{border:1px solid currentColor;border-radius:4px;padding:.5px 4px;font:400 11px/16.5px var(--mono);letter-spacing:.72px;text-transform:uppercase}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.yr{font:400 12px/18px var(--mono);letter-spacing:.72px;color:var(--muted)}
+.desc{color:var(--soft);font-size:16px;line-height:1.5}
+.dt h4{font-size:16px;line-height:1.5;font-weight:600;color:var(--ink);margin-bottom:6px}
+.dt ul{padding-left:22px;display:grid;gap:6px}
+.dt li{color:var(--soft);font-size:16px;line-height:1.5}
+.dt li::marker{color:var(--soft)}
+.btn{display:inline-flex;align-items:center;gap:12px;border-radius:8px;padding:16px 19px;font-size:16px;font-weight:600;line-height:1;transition:transform .25s var(--ease),box-shadow .25s,background .25s;white-space:nowrap}
+.btn-primary{background:var(--accent);color:#fff}
+@media (hover:hover) and (pointer:fine){.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px #860044b3}}
+.btn .arr{transition:transform .3s var(--ease)}
+@media (hover:hover) and (pointer:fine){.btn:hover .arr{transform:translateX(5px)}}
+.btn:active,.v7-fv:active{transform:scale(.97);transition-duration:.12s}
+.btn-sm{padding:11px 14px;font-size:14px;gap:8px}
+.nolink{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 12px;border:1px dashed #c4c4c4;border-radius:50px;font:400 11px/1 var(--mono);letter-spacing:.72px;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.nolink i{display:none}
+.nolink.live i{background:#0e770c}
+.ph{position:relative;width:100%;height:100%;background:var(--tint,#f3e4ec);display:grid;place-items:center;overflow:hidden}
+.ph b{font:400 italic clamp(40px,8vw,96px)/1 var(--serif);color:rgba(32,32,32,.42);letter-spacing:-2px}
+.ph small{position:absolute;left:14px;bottom:12px;font:400 10px/1 var(--mono);letter-spacing:.72px;text-transform:uppercase;color:rgba(32,32,32,.5)}
+.fill{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.rv{opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.empty{padding:48px 0;color:var(--muted);font-size:15px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,:before,:after{transition-duration:.001ms!important;animation-duration:.001ms!important;scroll-behavior:auto!important}}
+</style>
+<style id="vcss"></style>
+</head>
+<body ontouchstart="">
+<a id="home" href="/" style="position:fixed;left:20px;bottom:20px;z-index:99;padding:12px 18px;border-radius:40px;background:#202020;color:#fff;font:500 14px/20px Inter,sans-serif">&larr; Back to portfolio</a>
+<button id="fv-back" type="button">&larr;&nbsp; Back to projects</button>
+<main id="stage"></main>
+
+<script>
+window.V = [];
+window.H = (function(){
+  const TINTS = ['#f3e4ec','#fff0c4','#e4ecff','#f0fff0','#ffecf9','#f7f3ec'];
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const initial = p => esc((String(p.name || '?').trim()[0] || '?').toUpperCase());
+  const H = {
+    esc,
+    num: i => String(i + 1).padStart(2, '0'),
+    tint: (p, i) => p.tint || TINTS[i % TINTS.length],
+    tags: p => (p.tags && p.tags.length) ? `<ul class="tg">${p.tags.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : '',
+    meta: p => (p.tags && p.tags.length) || p.year ? `<div class="meta">${H.tags(p)}${p.year ? `<span class="yr">${esc(p.year)}</span>` : ''}</div>` : '',
+    media: (p, i, cls) => p.image
+      ? `<img class="${cls || 'fill'}" src="${esc(p.image)}" alt="${esc(p.imageAlt || p.name)}" loading="lazy">`
+      : `<div class="ph ${cls || 'fill'}" role="img" aria-label="${esc(p.imageAlt || p.name)}" style="--tint:${H.tint(p, i)}"><b>${initial(p)}</b><small>${esc(p.status || 'Image to come')}</small></div>`,
+    cta: (p, small) => p.linkUrl
+      ? `<a class="btn btn-primary${small ? ' btn-sm' : ''}" href="${esc(p.linkUrl)}"${/^https?:/.test(p.linkUrl) ? ' target="_blank" rel="noopener noreferrer"' : ''}><span>${esc(p.linkLabel || 'Open project')}</span><span class="arr" aria-hidden="true">&rarr;</span></a>`
+      : `<span class="nolink${/live/i.test(p.status || '') ? ' live' : ''}"><i></i>${esc(p.status || 'Link coming soon')}</span>`,
+    details: p => (p.details && p.details.length) ? `<div class="dt">${p.detailsTitle ? `<h4>${esc(p.detailsTitle)}</h4>` : ''}<ul>${p.details.map(d => `<li>${esc(d)}</li>`).join('')}</ul></div>` : '',
+    head: (eyebrow) => `<header class="sec-head"><p class="eyebrow">${eyebrow || 'Side projects'}</p><h2 class="h2">Things I'm building <em>with AI</em></h2></header>`,
+    reduce: () => window.matchMedia('(prefers-reduced-motion: reduce)').matches,
+    ease: t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2,
+    scrollTo(y, dur) {
+      dur = dur == null ? 700 : dur;
+      if (H.reduce()) { window.scrollTo(0, y); return Promise.resolve(); }
+      const from = window.scrollY; let start = null;
+      return new Promise(res => {
+        function step(ts){ if (start === null) start = ts; const t = Math.min(1, (ts - start) / dur); window.scrollTo(0, from + (y - from) * H.ease(t)); t < 1 ? requestAnimationFrame(step) : res(); }
+        requestAnimationFrame(step);
+      });
+    },
+    top: el => el.getBoundingClientRect().top + window.scrollY,
+    /* reveal .rv elements inside root as they enter */
+    reveal(root) {
+      const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -10% 0px', threshold: .08 });
+      root.querySelectorAll('.rv').forEach(el => io.observe(el));
+      return () => io.disconnect();
+    },
+    /* watch which of els crosses the middle of the screen */
+    spy(els, cb) {
+      const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) cb(e.target); }), { rootMargin: '-50% 0px -50% 0px' });
+      els.forEach(el => io.observe(el));
+      return () => io.disconnect();
+    },
+    on(el, ev, fn, opt) { el.addEventListener(ev, fn, opt); return () => el.removeEventListener(ev, fn, opt); }
+  };
+  return H;
+})();
+
+</script>
+<script>
+/* 07 Sticky picture */
+V.push({
+  name: 'Sticky picture',
+  note: 'The picture stays put on the left and changes as you read down the projects on the right.',
+  css: `
+.v7{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:64px;align-items:start}
+.v7-st{position:sticky;top:calc(var(--bar) + 32px);height:calc(100svh - var(--bar) - 64px);max-height:720px;border-radius:27px;overflow:hidden;border:1px solid var(--rule);background:var(--media);transition:background-color 1.2s cubic-bezier(.45,0,.2,1)}
+/* crossfade: the new picture fades in on top while the old one stays fully visible underneath, so there is no dip in between */
+.v7-st>div{position:absolute;inset:0;z-index:1;opacity:0;transform:scale(1.025);transition:opacity 0s linear 1.2s,transform 1.8s cubic-bezier(.22,1,.36,1)}
+.v7-st>div.prev{opacity:1;z-index:2;transform:scale(1.015)}
+.v7-st>div.on{z-index:3;transition:opacity 1.2s cubic-bezier(.45,0,.2,1),transform 1.8s cubic-bezier(.22,1,.36,1)}
+.v7-st>div{pointer-events:none}.v7-st>div.on{opacity:1;transform:none;pointer-events:auto}
+.v7-live{position:absolute;inset:0;width:100%;height:100%;border:0;background:var(--media);animation:v7f .6s ease}
+@keyframes v7f{from{opacity:0}to{opacity:1}}
+.btn-sec{border:1px solid var(--accent);color:var(--accent);background:transparent;padding:15px 18px}
+@media (hover:hover) and (pointer:fine){.btn-sec:hover{background:#f3e4ec;color:var(--accent);transform:translateY(-2px)}}
+.v7-fv{position:absolute;right:14px;top:14px;z-index:6;display:inline-grid;place-items:center;width:44px;height:44px;padding:0;border-radius:50%;background:#fff;color:var(--text);font:600 14px/1 var(--sans);box-shadow:0 8px 20px -10px rgba(0,0,0,.45);transition:transform .25s var(--ease)}
+@media (hover:hover) and (pointer:fine){.v7-fv:hover{transform:translateY(-2px)}}
+.v7-fv[hidden]{display:none}
+.v7-full .v7-fv{background:var(--text);color:#fff}
+.v7-st.v7-full,.v7-im.v7-full{position:fixed!important;inset:16px;z-index:300;height:auto;max-height:none;aspect-ratio:auto;width:auto;border-radius:20px;box-shadow:0 0 0 100vmax rgba(32,32,32,.6)}
+body.v7-lock{overflow:hidden}
+#fv-back{display:none;position:fixed;left:30px;top:30px;z-index:301;align-items:center;height:44px;padding:0 16px;border-radius:50px;background:#202020;color:#fff;font:600 14px/1 var(--sans);box-shadow:0 8px 20px -10px rgba(0,0,0,.5)}
+#fv-back:active{transform:scale(.97)}
+body.v7-lock #fv-back{display:inline-flex}
+body.v7-lock #home{display:none}
+.v7-ct{position:absolute;left:18px;bottom:16px;z-index:2;background:#fff;border-radius:8px;padding:6px 10px;font:400 11px/1 var(--mono);letter-spacing:.72px}
+.v7-b{min-height:78vh;display:flex;flex-direction:column;justify-content:center;gap:16px;align-items:flex-start;opacity:.28;transition:opacity .5s ease-out}
+.v7-b.on{opacity:1}
+/* the last project stops level with the picture: its box is as tall as the space from the picture's top (32px) to the
+   end of the page, and the 3px of padding puts the title's capitals 10px below the picture's top edge */
+.v7-b:last-child{min-height:calc(100svh - var(--bar) - 64px);justify-content:flex-start;padding-top:3px}
+@media (width>900px){.sec{padding-bottom:32px}.v7-st .ph small{left:auto;right:18px}} /* the label moves right, clear of the Back button */
+.v7-b .n{font:400 italic 20px/1 var(--serif);color:var(--accent)}
+.v7-top{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;width:100%}
+.v7-top h3{flex:1 1 auto;min-width:0}
+.v7-top-soon{justify-content:flex-start;align-items:center;gap:12px}
+.v7-top-soon h3{flex:0 1 auto}
+.v7-soon{flex:none;padding:3px 8px;border:1px solid #999;border-radius:4px;background:transparent;color:#444;font:500 11px/16px var(--mono);letter-spacing:.72px;text-transform:uppercase;white-space:nowrap}
+.v7-top .tg{flex:none;justify-content:flex-end;margin-top:11px;max-width:45%}
+.v7-b h3{font-weight:600;font-size:40px;line-height:1.05;letter-spacing:-2px}
+.v7-b .desc{font-size:17px}
+.v7-im{display:none;position:relative;width:100%;aspect-ratio:16/10;border-radius:18px;overflow:hidden}
+@media (width<=900px){.v7{grid-template-columns:1fr}.v7-st{display:none}.v7-b{min-height:0;opacity:1;padding-bottom:64px}.v7-b:last-child{min-height:0;padding-top:0}.v7-im{display:block}.v7-b h3{font-size:30px;letter-spacing:-1.4px}}`,
+  html: P => `${H.head()}<div class="v7"><div class="v7-st">${P.map((p, i) => `<div aria-hidden="true">${H.media(p, i)}</div>`).join('')}<button class="v7-fv" type="button" aria-label="Full view" title="Full view" hidden><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7V2.5H7M11 2.5h4.5V7M15.5 11v4.5H11M7 15.5H2.5V11"/></svg></button></div>
+<div>${P.map((p, i) => `<article class="v7-b"><div class="v7-im">${H.media(p, i)}${p.embed ? '<button class="v7-fv" type="button" aria-label="Full view" title="Full view"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7V2.5H7M11 2.5h4.5V7M15.5 11v4.5H11M7 15.5H2.5V11"/></svg></button>' : ''}</div><div class="v7-top${(p.tags && p.tags.length) ? '' : ' v7-top-soon'}"><h3>${H.esc(p.name)}</h3>${(p.tags && p.tags.length) ? H.tags(p) : (p.status && !p.linkUrl && !p.embed ? `<span class="v7-soon">${H.esc(p.status)}</span>` : '')}</div>${p.year ? `<span class="yr">${H.esc(p.year)}</span>` : ''}${p.description ? `<p class="desc">${H.esc(p.description)}</p>` : ''}${H.details(p)}${p.embed && !p.linkUrl ? `<button class="btn btn-sec v7-play" type="button" data-j="${i}">Play in picture</button>` : (!(p.tags && p.tags.length) && p.status && !p.linkUrl ? '' : H.cta(p))}</article>`).join('')}</div></div>`,
+  init(root, P) {
+    const pics = [...root.querySelectorAll('.v7-st>div')], blocks = [...root.querySelectorAll('.v7-b')], ims = [...root.querySelectorAll('.v7-im')];
+    const mob = matchMedia('(max-width:900px)');
+    const live = (box, p) => { if (box.querySelector('.v7-live')) return; const f = document.createElement('iframe'); f.className = 'v7-live sp-live'; f.src = p.embed + '#in-page'; f.title = p.name + ', play it here'; f.addEventListener('load', () => tell(box)); box.appendChild(f); };
+    /* tells a game whether it has the whole screen, so it can grow to fill it */
+    const tell = box => box.querySelectorAll('.v7-live').forEach(f => { const w = f.contentWindow; if (w) w.postMessage(f.closest('.v7-full') ? 'full-view' : 'in-page', '*'); });
+    /* the frame's own colour drifts to each picture's average colour, so the edges blend during the change */
+    const tone = pics.map((p, j) => { const v = P[j].image ? '' : H.tint(P[j], j); return v; });
+    pics.forEach((p, j) => { const im = p.querySelector('img'); if (!im) return; const read = () => { try { const c = document.createElement('canvas'); c.width = c.height = 8; const x = c.getContext('2d'); x.drawImage(im, 0, 0, 8, 8); const d = x.getImageData(0, 0, 8, 8).data; let r = 0, g = 0, b = 0; for (let k = 0; k < d.length; k += 4) { r += d[k]; g += d[k + 1]; b += d[k + 2]; } const n = d.length / 4; tone[j] = `rgb(${r / n | 0},${g / n | 0},${b / n | 0})`; if (p.classList.contains('on')) root.querySelector('.v7-st').style.backgroundColor = tone[j]; } catch (e) {} }; im.complete && im.naturalWidth ? read() : im.addEventListener('load', read); });
+    /* a project that opens its own page: its picture opens it too */
+    [pics, ims].forEach(list => list.forEach((el, j) => { if (P[j].embed || !P[j].linkUrl) return; el.style.cursor = 'pointer'; el.addEventListener('click', () => blocks[j].querySelector('a.btn-primary').click()); }));
+    let shown = -1, prevT = 0;
+    const set = i => {
+      const stEl = root.querySelector('.v7-st');
+      if (i !== shown) {
+        clearTimeout(prevT);
+        pics.forEach((p, j) => p.classList.toggle('prev', j === shown));
+        prevT = setTimeout(() => pics.forEach(p => p.classList.remove('prev')), 1300);
+        shown = i;
+        if (tone[i]) stEl.style.backgroundColor = tone[i];
+      }
+      pics.forEach((p, j) => {
+        const on = i === j; p.classList.toggle('on', on); p.setAttribute('aria-hidden', !on);
+        if (!P[j].embed || mob.matches) return;
+        if (on) live(p, P[j]);
+        else { const f = p.querySelector('.v7-live'); if (f) setTimeout(() => { if (!p.classList.contains('on')) f.remove(); }, 1300); }
+      });
+      blocks.forEach((b, j) => b.classList.toggle('on', i === j));
+    };
+    /* phones: each game loads inside its own picture when it comes near the screen */
+    const near = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && mob.matches) { const j = ims.indexOf(e.target); live(e.target, P[j]); near.unobserve(e.target); } }), { rootMargin: '200px 0px' });
+    ims.forEach((im, j) => { if (P[j].embed) near.observe(im); });
+    /* full view: the game fills the page, with a close button and Escape */
+    const EXP = '<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7V2.5H7M11 2.5h4.5V7M15.5 11v4.5H11M7 15.5H2.5V11"/></svg>', COL = '<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 2.5V7H2.5M15.5 7H11V2.5M11 15.5V11h4.5M2.5 11H7v4.5"/></svg>';
+    const st = root.querySelector('.v7-st'), stBtn = st.querySelector('.v7-fv');
+    let open = null;
+    const close = () => { if (!open) return; open.classList.remove('v7-full'); tell(open); { const b0 = open.querySelector('.v7-fv'); b0.innerHTML = EXP; b0.setAttribute('aria-label', 'Full view'); b0.title = 'Full view'; } document.body.classList.remove('v7-lock'); const b = open.querySelector('.v7-fv'); open = null; b.focus({ preventScroll: true }); if (history.state && history.state.fullView) history.back(); };
+    const full = box => { close(); open = box; box.classList.add('v7-full'); tell(box); { const b1 = box.querySelector('.v7-fv'); b1.innerHTML = COL; b1.setAttribute('aria-label', 'Close full view'); b1.title = 'Close full view'; } document.body.classList.add('v7-lock'); try { history.pushState({ fullView: 1 }, ''); } catch (e) {} };
+    /* in full view the way back is to this page: the button at the top left and the browser's own Back both collapse the picture */
+    const backBtn = document.getElementById('fv-back');
+    backBtn.addEventListener('click', () => close());
+    addEventListener('popstate', () => close());
+    root.querySelectorAll('.v7-fv').forEach(b => b.addEventListener('click', () => { const box = b.parentElement; open === box ? close() : full(box); }));
+    const offKey = H.on(document, 'keydown', e => { if (e.key === 'Escape') close(); });
+    /* the secondary button opens that game in full view */
+    root.querySelectorAll('.v7-play').forEach(b => b.addEventListener('click', () => {
+      const j = +b.dataset.j;
+      if (mob.matches) { const box = ims[j]; live(box, P[j]); full(box); }
+      else { setAll(j); full(st); }
+    }));
+    const set0 = set;
+    const setAll = i => { if (open === st) close(); set0(i); stBtn.hidden = !P[i].embed; };
+    /* which project is in view: a project takes over only once its title has risen to a quarter of the way
+       down the screen (three quarters of the screen height), so the picture never changes early. */
+    let cur = 0, raf = 0;
+    const heads = blocks.map(b => b.querySelector('h3'));
+    const pick = () => {
+      raf = 0;
+      const line = innerHeight * 0.25;
+      let next = 0;
+      heads.forEach((h, j) => { if (h.getBoundingClientRect().top <= line + (j > cur ? -8 : 8)) next = j; });
+      if (scrollY + innerHeight >= document.documentElement.scrollHeight - 2) next = blocks.length - 1;
+      if (next !== cur) { cur = next; setAll(cur); }
+    };
+    const onScroll = () => { if (!raf) raf = requestAnimationFrame(pick); };
+    setAll(0);
+    addEventListener('scroll', onScroll, { passive: true });
+    addEventListener('resize', onScroll);
+    const un = () => { removeEventListener('scroll', onScroll); removeEventListener('resize', onScroll); cancelAnimationFrame(raf); };
+    return () => { close(); un(); near.disconnect(); offKey(); };
+  }
+});
+
+</script>
+<script>
+{
+  const v = V[0], P = PROJECTS.slice();
+  document.getElementById('vcss').textContent = v.css;
+  const stage = document.getElementById('stage');
+  stage.innerHTML = `<section class="sec"><div class="wrap">${v.html(P)}</div></section>`;
+  v.init(stage.firstElementChild, P);
+}
+</script>
+</body>
+</html>

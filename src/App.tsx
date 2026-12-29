@@ -3,6 +3,7 @@ import CaseFiles from './components/CaseFiles'
 import Path from './components/Path'
 import Beliefs from './components/Beliefs'
 import Proof from './components/Proof'
+import Contact from './components/Contact'
 import InventoryCaseStudy from './components/InventoryCaseStudy'
 import QuotientCaseStudy from './components/QuotientCaseStudy'
 
@@ -18,6 +19,7 @@ export default function App() {
       <Path />
       <Beliefs />
       <Proof />
+      <Contact />
     </main>
   )
 }

@@ -1,14 +1,17 @@
 /* Global tokens, reset and layout container */
-:root{--ink:#424141;--ink-soft:#666;--black:#000;--plum:#8f4e60;--plum-deep:#69375d;--mint-bg:#f0fff0;--mint-ink:#0e770c;--select-fill:#b8c6e580;--select-line:#3c79d1;--highlight:#fbf289;--redline:#e83e3e;--hero-gradient:linear-gradient(180deg, #fc0b781a 18%, #f867a103 84%);--sans:"Inter", "Helvetica Neue", Arial, sans-serif;--serif:"Libre Baskerville", Baskerville, Georgia, serif;--container:1120px;--mono:"JetBrains Mono",ui-monospace,monospace}
+:root{--ink:#424141;--ink-soft:#666;--black:#000;--plum:#860044;--plum-deep:#69375d;--mint-bg:#f0fff0;--mint-ink:#0e770c;--select-fill:#fbf2f6;--select-line:#860044;--highlight:#ffc381;--hero-gradient:linear-gradient(180deg, #fc0b781a 18%, #f867a103 84%);--sans:"Inter", "Helvetica Neue", Arial, sans-serif;--serif:"Libre Baskerville", Baskerville, Georgia, serif;--container:1120px;--mono:"JetBrains Mono",ui-monospace,monospace}
 *{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-font-smoothing:antialiased}
+html{-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{font-family:var(--sans);color:var(--black);background:#f4f4f4}
 a{color:inherit;text-decoration:none}
 button{font:inherit;cursor:pointer;background:0 0;border:0}
+/* Touch: no double-tap wait on controls, and a long press doesn't select a button's label */
+a,button,[role=button]{touch-action:manipulation}
+button,[role=button]{-webkit-user-select:none;user-select:none}
 @media (prefers-reduced-motion:reduce){*,:before,:after{transition-duration:.001ms!important;animation-duration:.001ms!important;animation-iteration-count:1!important}
 }
-.container{width:100%;max-width:1640px;margin-inline:auto;padding-inline:100px}
-@media (width<=900px){.container{padding-inline:40px}
+.container{width:100%;max-width:1640px;margin-inline:auto;padding-inline:max(80px,env(safe-area-inset-left)) max(80px,env(safe-area-inset-right))}
+@media (width<=900px){.container{padding-inline:max(40px,env(safe-area-inset-left)) max(40px,env(safe-area-inset-right))}
 }
 @media (width<=640px){.container{padding-inline:24px}
 }

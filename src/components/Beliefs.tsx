@@ -6,6 +6,10 @@ import './beliefs.css'
 const ease = [0.22, 1, 0.36, 1] as const
 const isVideo = (s: string) => /\.(mp4|webm|mov)(\?|$)/i.test(s)
 
+/** '*Find* the problem' becomes <strong>Find</strong> the problem. */
+const emphasise = (s: string) =>
+  s.split('*').map((part, i) => (i % 2 ? <strong key={i}>{part}</strong> : part))
+
 function useReducedMotion() {
   const query = '(prefers-reduced-motion: reduce)'
   const [still, setStill] = useState(() => window.matchMedia(query).matches)
@@ -46,7 +50,7 @@ export default function Beliefs() {
             <motion.li key={b.num} className={`bf-row ${b.flip ? 'flip' : ''}`} {...reveal}>
               <div className="bf-text">
                 <p className="bf-num">{b.num}</p>
-                <h3 className="bf-title">{b.title}</h3>
+                <h3 className="bf-title">{b.title.map((l) => <span key={l} className="bf-line">{emphasise(l)} </span>)}</h3>
               </div>
               <div className="bf-media" style={{ ['--ar' as string]: b.media.ar, ['--bg' as string]: b.media.bg }}>
                 <Media m={b.media} />

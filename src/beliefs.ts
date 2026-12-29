@@ -12,7 +12,8 @@ import belief3Poster from './assets/beliefs/belief-3.jpg'
 
 export type Belief = {
   num: string
-  title: string
+  // One entry per line. Wrap words in *asterisks* to make them bolder.
+  title: string[]
   flip?: boolean // media on the left, text on the right
   media: { src: string; poster?: string; ar: string; bg: string; alt: string }
 }
@@ -23,19 +24,19 @@ export const beliefs = {
   items: [
     {
       num: '01',
-      title: 'Find the problem behind the problem.',
+      title: ['*Find* the problem', '*Behind* the problem.'],
       media: { src: belief1, poster: belief1Poster, ar: '1600 / 800', bg: '#f9f9f9', alt: 'From ambiguity to clarity: messy signals are organised into one root problem.' },
     },
     {
       num: '02',
-      title: 'Design the infrastructure. The screens sit on top.',
+      title: ['Design the *infrastructure.*', '*The screens sit on top.*'],
       flip: true,
       media: { src: belief2, poster: belief2Poster, ar: '1200 / 676', bg: '#f9f6f9', alt: 'Great design is built on strong foundations: an architecture diagram beside the finished interface.' },
     },
     {
       num: '03',
-      title: 'Design with AI.',
-      media: { src: belief3, poster: belief3Poster, ar: '2000 / 1074', bg: '#f7f5f8', alt: 'You ask, AI amplifies, you decide.' },
+      title: ['*AI as the accelerator*', '*Human as the steering wheel*'],
+      media: { src: belief3, poster: belief3Poster, ar: '573 / 363', bg: '#f6f3f7', alt: 'You ask, AI amplifies, you decide.' },
     },
   ] as Belief[],
 }

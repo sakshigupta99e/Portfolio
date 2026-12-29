@@ -6,11 +6,12 @@ My product design portfolio: a one-page site built with React, Vite, TypeScript 
 
 | Section | Component | Content file |
 |---|---|---|
-| Hero: animated sky, pixel crab on the "Humans" selection box, viewfinder video frame, clickable design-token tag | `src/components/Hero.tsx` | `src/hero.ts` |
+| Hero: animated sky, pixel crab on the "Humans" selection box, viewfinder photo frame, clickable design-token tag | `src/components/Hero.tsx` | `src/hero.ts` |
 | Case files: four flip cards with the story on the back | `src/components/CaseFiles.tsx` | `src/caseFiles.ts` |
 | The path: work history | `src/components/Path.tsx` | `src/path.ts` |
 | Three beliefs: looping illustrations | `src/components/Beliefs.tsx` | `src/beliefs.ts` |
 | Social proof: testimonials carousel | `src/components/Proof.tsx` | `src/proof.ts` |
+| Contact: email, LinkedIn, X and phone | `src/components/Contact.tsx` | `src/contact.ts` |
 
 To change words, links or media, edit the content file. The components don't need to change.
 
@@ -21,6 +22,18 @@ To change words, links or media, edit the content file. The components don't nee
 | Inventory Mgmt | `/case-study/inventory`, React component `src/components/InventoryCaseStudy.tsx` |
 | Glorifire Quotient | `/case-study/quotient`, React component `src/components/QuotientCaseStudy.tsx` |
 | Liquidity Dashboard | `/case-study/liquidity/`, a self-contained static page in `public/case-study/liquidity/` (copy of the Framer case study, full width, no header or footer) |
+
+## About page
+
+`/about/` is a self-contained static page in `public/about/`. The "About" link in the hero menu (`src/hero.ts`) opens it.
+
+## AI Exploration page
+
+`/ai-exploration/` is a static page in `public/ai-exploration/`, opened by "Explore Lab" on the AI Exploration card. Its projects are the `PROJECTS` list at the top of its `index.html`; the two games are separate files beside it.
+
+## Resume
+
+`public/Sakshi-Gupta-Product-Designer-Resume.pdf`. To update it, replace the file and keep the name. The About page links to it too.
 
 ## Run it
 
@@ -37,8 +50,4 @@ npm run preview  # serve the production build
 
 ## Still to do
 
-- Add `public/resume.pdf` (the "Resume" and "Download resume" links point to it).
-- Add your photo and the 60-second video in `src/hero.ts` (`photo`, `video`).
-- Swap the text stand-ins for the Case files logos with sharp SVG exports from Figma.
-- Add links for "See the real numbers" on the AI Projects card in `src/caseFiles.ts`, and proofread the card copy.
-- About, Contact and Footer sections.
+- Add the 60-second video in `src/hero.ts` (`video`). The play button appears once it is set.

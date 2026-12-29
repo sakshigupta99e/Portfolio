@@ -40,6 +40,9 @@ const DEFAULTS = {
   orbitCount: 4,
 }
 
+// Height / width of each ring: between an oval and a circle.
+const RING_ROUNDNESS = 0.86
+
 export function createHeroSpace(canvas: HTMLCanvasElement, section: HTMLElement, options: HeroSpaceOptions = {}) {
   const o = { ...DEFAULTS, ...options }
   const ctx = canvas.getContext('2d')
@@ -122,12 +125,15 @@ export function createHeroSpace(canvas: HTMLCanvasElement, section: HTMLElement,
       ctx.fillRect(m.x, m.y, size, size)
     }
 
+    // Ring size comes from a fixed pixel range, not the screen's shape, so the
+    // rings keep the same size and roundness on phones, tablets and desktops.
+    const ringUnit = Math.min(Math.max(width * 0.16, 200), 250)
     // Orbits: lower halves of concentric ellipses hanging from the anchor.
     ctx.lineWidth = 1
     for (let k = 1; k <= o.orbitCount; k++) {
       ctx.strokeStyle = `rgba(${o.ink},${Math.max(0, 0.15 - k * 0.025).toFixed(3)})`
       ctx.beginPath()
-      ctx.ellipse(ax, ay, width * 0.16 * k, height * 0.2 * k, 0, 0, Math.PI)
+      ctx.ellipse(ax, ay, ringUnit * k, ringUnit * RING_ROUNDNESS * k, 0, 0, Math.PI)
       ctx.stroke()
     }
 

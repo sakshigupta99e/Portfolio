@@ -1,18 +1,22 @@
 // Case files content. Edit this file to update the cards; no component changes needed.
+import centricity from './assets/logos/centricity-card.png'
+import fiitjeeRed from './assets/logos/fiitjee-card-red.png'
+import fiitjeeLight from './assets/logos/fiitjee-card-light.png'
 
 export type Theme = 'dark' | 'light'
 
 export type CaseFile = {
   id: string
-  title: string
+  title: string // a line break (\n) here breaks the title on the card
   tags: string[]
-  /** Until the sharp SVG logos are exported from Figma, `text` shows a typeset stand-in. Set `src` to use an image. */
-  logo?: { text: string; cls?: string; src?: string; width?: number; height?: number }
+  logo?: { src: string; alt: string; width: number; height: number }
   summary: string
   bg: string
   theme: Theme // dark = white text, light = dark text
+  btnLine: string // border colour of the card's buttons
   accent?: string // colour of the headings on the back of the card
   href?: string // link for "See the real numbers"; leave empty while the case study isn't ready
+  cta?: string // button text; defaults to "See the real numbers"
   comingSoon?: boolean
   // Shown on the back of the card when someone presses "Flip".
   back?: { brief: string; under: string; did: string[]; role: string }
@@ -24,11 +28,12 @@ export const caseFiles = {
   items: [
     {
       id: 'liquidity',
-      title: 'Liquidity Dashboard',
+      title: 'Liquidity\nDashboard',
       tags: ['Discovery', 'Fintech', 'Trust'],
-      logo: { text: 'Centricity' },
+      logo: { src: centricity, alt: 'Centricity', width: 227, height: 47 },
       summary: 'A confusing UX journey prevented the optimum utilisation of funds.',
       bg: '#232323',
+      btnLine: '#858585',
       theme: 'dark',
       accent: '#8fb8f5',
       href: '/case-study/liquidity/',
@@ -46,13 +51,14 @@ export const caseFiles = {
     },
     {
       id: 'inventory',
-      title: 'Inventory Mgmt',
+      title: 'Inventory\nManagement',
       tags: ['Discovery', 'Frameworks', 'Enterprise'],
-      logo: { text: 'FIITJEE', cls: 'red' },
+      logo: { src: fiitjeeRed, alt: 'FIITJEE', width: 228, height: 53 },
       summary: 'Manual work slowed everyone down. We set out to let the system handle the heavy lifting.',
-      bg: '#fff0c4',
+      bg: '#efda3a',
+      btnLine: '#ab960d',
       theme: 'light',
-      accent: '#b3261e',
+      accent: '#8a1410',
       href: '/case-study/inventory',
       back: {
         brief: 'Manual workflows slowed everyone down and created gaps in inventory production & distribution.',
@@ -68,20 +74,23 @@ export const caseFiles = {
     },
     {
       id: 'ai-projects',
-      title: 'AI Projects',
+      title: 'AI\nExploration',
       tags: ['AI Experiments', 'Vibe coded', 'Built with AI'],
       summary: 'I design with AI tools every day. These are products I designed and built end to end with Claude.',
-      bg: '#ffecf9',
+      bg: '#ff9add',
+      btnLine: '#c95ea8',
       theme: 'light',
-      comingSoon: true,
+      href: '/ai-exploration/',
+      cta: 'Explore Lab',
     },
     {
       id: 'quotient',
-      title: 'Glorifire Quotient',
+      title: 'Glorifire\nQuotient',
       tags: ['Discovery', 'Frameworks', 'Enterprise'],
-      logo: { text: 'FIITJEE' },
+      logo: { src: fiitjeeLight, alt: 'FIITJEE', width: 228, height: 53 },
       summary: 'All the metrics were present. It was just too scattered to see the full picture.',
       bg: '#0956ca',
+      btnLine: '#77a0dd',
       theme: 'dark',
       accent: '#e4ecff',
       href: '/case-study/quotient',

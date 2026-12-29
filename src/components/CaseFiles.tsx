@@ -9,7 +9,19 @@ const ease = [0.22, 1, 0.36, 1] as const
 const noJump = (href?: string) => (e: MouseEvent) => { if (!href) e.preventDefault() }
 
 function FlipIcon() {
-  return <span className="cf-flip-icon material-symbols-outlined" aria-hidden="true">screen_rotation_alt</span>
+  return (
+    <svg className="cf-flip-icon" viewBox="523 771 18 18" width="18" height="18" fill="currentColor" aria-hidden="true">
+      <path d="M532.131 787.05L525.812 780.75H527.949L533.199 786L536.949 782.25H534.999V780.75H539.499V785.25H537.999V783.3L534.249 787.05C533.962 787.338 533.609 787.481 533.19 787.481C532.771 787.481 532.418 787.338 532.131 787.05ZM524.499 779.25V774.75H525.999V776.7L529.749 772.95C530.037 772.663 530.39 772.519 530.809 772.519C531.227 772.519 531.581 772.663 531.868 772.95L538.187 779.25H536.049L530.799 774L527.049 777.75H528.999V779.25H524.499Z" />
+    </svg>
+  )
+}
+
+function Arrow() {
+  return (
+    <svg className="cf-arrow" width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M1 6h13M9.5 1.5 14 6l-4.5 4.5" />
+    </svg>
+  )
 }
 
 function Card({ c, index }: { c: CaseFile; index: number }) {
@@ -41,7 +53,7 @@ function Card({ c, index }: { c: CaseFile; index: number }) {
   return (
     <motion.article
       className={`cf-card ${c.theme}`}
-      style={{ ['--card-bg' as string]: c.bg }}
+      style={{ ['--card-bg' as string]: c.bg, ['--btn-line' as string]: c.btnLine }}
       initial={{ opacity: 0, y: 48 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.2 }}
@@ -54,12 +66,11 @@ function Card({ c, index }: { c: CaseFile; index: number }) {
             <span className="cf-glare" />
             <div className="cf-top">
               <ul className="cf-tags">{c.tags.map((t) => <li key={t}>{t}</li>)}</ul>
-              {c.logo &&
-                (c.logo.src ? (
-                  <img className="cf-logo-img" src={c.logo.src} alt={c.logo.text} width={c.logo.width} height={c.logo.height} />
-                ) : (
-                  <div className={`cf-logo ${c.logo.cls ?? ''}`}>{c.logo.text}</div>
-                ))}
+              {c.logo && (
+                <div className="cf-logo">
+                  <img src={c.logo.src} alt={c.logo.alt} width={c.logo.width} height={c.logo.height} />
+                </div>
+              )}
             </div>
             <h3 className="cf-title">{c.title}</h3>
             <div className="cf-bottom">
@@ -69,10 +80,12 @@ function Card({ c, index }: { c: CaseFile; index: number }) {
                   <span className="cf-btn is-static">Coming Soon</span>
                 ) : (
                   <>
-                    <a className="cf-btn" href={c.href || '#'} onClick={noJump(c.href)} tabIndex={flipped ? -1 : 0}>See the real numbers</a>
-                    <button className="cf-btn" onClick={() => flip(true)} tabIndex={flipped ? -1 : 0}>
-                      <FlipIcon /> Flip
-                    </button>
+                    <a className="cf-btn cf-main" href={c.href || '#'} onClick={noJump(c.href)} tabIndex={flipped ? -1 : 0}>{c.cta ?? 'See the real numbers'}<Arrow /></a>
+                    {c.back && (
+                      <button className="cf-btn" onClick={() => flip(true)} tabIndex={flipped ? -1 : 0}>
+                        <FlipIcon /> Flip
+                      </button>
+                    )}
                   </>
                 )}
               </div>
@@ -93,7 +106,7 @@ function Card({ c, index }: { c: CaseFile; index: number }) {
               <div className="cf-bottom cf-back-bottom">
                 <p className="cf-role">My Role: {c.back.role}</p>
                 <div className="cf-actions">
-                  <a className="cf-btn" href={c.href || '#'} onClick={noJump(c.href)} tabIndex={flipped ? 0 : -1}>See the real numbers</a>
+                  <a className="cf-btn cf-main" href={c.href || '#'} onClick={noJump(c.href)} tabIndex={flipped ? 0 : -1}>{c.cta ?? 'See the real numbers'}<Arrow /></a>
                   <button className="cf-btn" onClick={() => flip(false)} tabIndex={flipped ? 0 : -1}>
                     <FlipIcon /> Flip
                   </button>
