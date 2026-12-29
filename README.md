@@ -23,6 +23,10 @@ To change words, links or media, edit the content file. The components don't nee
 | Glorifire Quotient | `/case-study/quotient`, React component `src/components/QuotientCaseStudy.tsx` |
 | Liquidity Dashboard | `/case-study/liquidity/`, a self-contained static page in `public/case-study/liquidity/` (copy of the Framer case study, full width, no header or footer) |
 
+## About page
+
+`/about/` is a self-contained static page in `public/about/`. The "About" link in the hero menu (`src/hero.ts`) opens it.
+
 ## Run it
 
 ```bash
@@ -41,4 +45,3 @@ npm run preview  # serve the production build
 - Add `public/resume.pdf` (the "Resume" and "Download resume" links point to it).
 - Add the 60-second video in `src/hero.ts` (`video`). The play button appears once it is set.
 - Add a link for the AI Exploration card in `src/caseFiles.ts`.
-- About section.

@@ -6,7 +6,7 @@ export const hero = {
   name: 'Sakshi Gupta',
   status: 'Open to Design Roles',
   nav: [
-    { label: 'About', href: '#about' },
+    { label: 'About', href: '/about/' },
     { label: 'Resume', href: '/resume.pdf' },
   ],
   headline: { line1: 'Designing', line2: 'experiences for', boxed: 'Humans', line3: 'that feel', highlight: 'obvious' },
