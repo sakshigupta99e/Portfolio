@@ -251,7 +251,10 @@ body.v7-lock #home{display:none}
 .v7-ct{position:absolute;left:18px;bottom:16px;z-index:2;background:#fff;border-radius:8px;padding:6px 10px;font:400 11px/1 var(--mono);letter-spacing:.72px}
 .v7-b{min-height:78vh;display:flex;flex-direction:column;justify-content:center;gap:16px;align-items:flex-start;opacity:.28;transition:opacity .5s ease-out}
 .v7-b.on{opacity:1}
-.v7-b:last-child{min-height:100svh}
+/* the last project stops level with the picture: its box is as tall as the space from the picture's top (32px) to the
+   end of the page, and the 3px of padding puts the title's capitals 10px below the picture's top edge */
+.v7-b:last-child{min-height:calc(100svh - var(--bar) - 64px);justify-content:flex-start;padding-top:3px}
+@media (width>900px){.sec{padding-bottom:32px}.v7-st .ph small{left:auto;right:18px}} /* the label moves right, clear of the Back button */
 .v7-b .n{font:400 italic 20px/1 var(--serif);color:var(--accent)}
 .v7-top{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;width:100%}
 .v7-top h3{flex:1 1 auto;min-width:0}
@@ -262,7 +265,7 @@ body.v7-lock #home{display:none}
 .v7-b h3{font-weight:600;font-size:40px;line-height:1.05;letter-spacing:-2px}
 .v7-b .desc{font-size:17px}
 .v7-im{display:none;position:relative;width:100%;aspect-ratio:16/10;border-radius:18px;overflow:hidden}
-@media (width<=900px){.v7{grid-template-columns:1fr}.v7-st{display:none}.v7-b{min-height:0;opacity:1;padding-bottom:64px}.v7-b:last-child{min-height:0}.v7-im{display:block}.v7-b h3{font-size:30px;letter-spacing:-1.4px}}`,
+@media (width<=900px){.v7{grid-template-columns:1fr}.v7-st{display:none}.v7-b{min-height:0;opacity:1;padding-bottom:64px}.v7-b:last-child{min-height:0;padding-top:0}.v7-im{display:block}.v7-b h3{font-size:30px;letter-spacing:-1.4px}}`,
   html: P => `${H.head()}<div class="v7"><div class="v7-st">${P.map((p, i) => `<div aria-hidden="true">${H.media(p, i)}</div>`).join('')}<button class="v7-fv" type="button" aria-label="Full view" title="Full view" hidden><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7V2.5H7M11 2.5h4.5V7M15.5 11v4.5H11M7 15.5H2.5V11"/></svg></button></div>
 <div>${P.map((p, i) => `<article class="v7-b"><div class="v7-im">${H.media(p, i)}${p.embed ? '<button class="v7-fv" type="button" aria-label="Full view" title="Full view"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7V2.5H7M11 2.5h4.5V7M15.5 11v4.5H11M7 15.5H2.5V11"/></svg></button>' : ''}</div><div class="v7-top${(p.tags && p.tags.length) ? '' : ' v7-top-soon'}"><h3>${H.esc(p.name)}</h3>${(p.tags && p.tags.length) ? H.tags(p) : (p.status && !p.linkUrl && !p.embed ? `<span class="v7-soon">${H.esc(p.status)}</span>` : '')}</div>${p.year ? `<span class="yr">${H.esc(p.year)}</span>` : ''}${p.description ? `<p class="desc">${H.esc(p.description)}</p>` : ''}${H.details(p)}${p.embed && !p.linkUrl ? `<button class="btn btn-sec v7-play" type="button" data-j="${i}">Play in picture</button>` : (!(p.tags && p.tags.length) && p.status && !p.linkUrl ? '' : H.cta(p))}</article>`).join('')}</div></div>`,
   init(root, P) {
