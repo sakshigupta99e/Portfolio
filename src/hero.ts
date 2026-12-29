@@ -2,17 +2,20 @@
 
 import photo from './assets/photo.jpg'
 
+// The PDF in public/. "Resume" opens it in the browser's own viewer; "Download resume" saves it.
+const resume = '/Sakshi-Gupta-Product-Designer-Resume.pdf'
+
 export const hero = {
   name: 'Sakshi Gupta',
   status: 'Open to Design Roles',
   nav: [
     { label: 'About', href: '/about/' },
-    { label: 'Resume', href: '/resume.pdf' },
+    { label: 'Resume', href: resume, newTab: true },
   ],
   headline: { line1: 'Designing', line2: 'experiences for', boxed: 'Humans', line3: 'that feel', highlight: 'obvious' },
   sub: 'Over 3.5 yrs of designing, I combine craft, systems thinking & AI to make the experience smooth',
   ctaPrimary: { label: 'Go straight to work', href: '#work' },
-  ctaSecondary: { label: 'Download resume', href: '/resume.pdf' },
+  ctaSecondary: { label: 'Download resume', href: resume },
   photo,
   video: '', // set to the 60-second video file once it exists, e.g. '/hello.mp4'
   videoCaption: 'A 60 second hello',

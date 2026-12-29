@@ -100,7 +100,9 @@ export default function Hero() {
         </a>
         <span className="status-pill"><span className="status-dot" />{Q.status}</span>
         <div className="nav-links">
-          {Q.nav.map((n) => <a key={n.label} href={n.href} className="nav-link">{n.label}</a>)}
+          {Q.nav.map((n) => (
+            <a key={n.label} href={n.href} className="nav-link" {...(n.newTab ? { target: '_blank', rel: 'noopener' } : {})}>{n.label}</a>
+          ))}
         </div>
       </motion.nav>
 

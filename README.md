@@ -27,6 +27,10 @@ To change words, links or media, edit the content file. The components don't nee
 
 `/about/` is a self-contained static page in `public/about/`. The "About" link in the hero menu (`src/hero.ts`) opens it.
 
+## Resume
+
+`public/Sakshi-Gupta-Product-Designer-Resume.pdf`. To update it, replace the file and keep the name. The About page links to it too.
+
 ## Run it
 
 ```bash
@@ -42,6 +46,5 @@ npm run preview  # serve the production build
 
 ## Still to do
 
-- Add `public/resume.pdf` (the "Resume" and "Download resume" links point to it).
 - Add the 60-second video in `src/hero.ts` (`video`). The play button appears once it is set.
 - Add a link for the AI Exploration card in `src/caseFiles.ts`.
