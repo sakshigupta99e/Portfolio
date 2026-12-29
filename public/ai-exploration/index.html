@@ -29,7 +29,7 @@ window.PROJECTS = [
     details: ["walk with a drag or the W A S D keys", "tap any plant for its fact card", "switch to a bird's-eye view", "shake for petals"],
     image: "garden.webp",
     imageAlt: "A 3D garden: a paved path between hedged flower beds, leading to a duck pond, with mountains behind",
-    linkUrl: "https://claude.ai/artifact/3hfLft8zN8cm2hV7a17wYd",
+    linkUrl: "garden/index.html",
     linkLabel: "Walk the garden"
   },
   {
@@ -167,6 +167,8 @@ img{display:block;max-width:100%}
 <style id="vcss"></style>
 </head>
 <body ontouchstart="">
+<a id="home" href="/" style="position:fixed;left:20px;bottom:20px;z-index:99;padding:12px 18px;border-radius:40px;background:#202020;color:#fff;font:500 14px/20px Inter,sans-serif">&larr; Back to portfolio</a>
+<button id="fv-back" type="button">&larr;&nbsp; Back to projects</button>
 <main id="stage"></main>
 
 <script>
@@ -185,7 +187,7 @@ window.H = (function(){
       ? `<img class="${cls || 'fill'}" src="${esc(p.image)}" alt="${esc(p.imageAlt || p.name)}" loading="lazy">`
       : `<div class="ph ${cls || 'fill'}" role="img" aria-label="${esc(p.imageAlt || p.name)}" style="--tint:${H.tint(p, i)}"><b>${initial(p)}</b><small>${esc(p.status || 'Image to come')}</small></div>`,
     cta: (p, small) => p.linkUrl
-      ? `<a class="btn btn-primary${small ? ' btn-sm' : ''}" href="${esc(p.linkUrl)}" target="_blank" rel="noopener noreferrer"><span>${esc(p.linkLabel || 'Open project')}</span><span class="arr" aria-hidden="true">&rarr;</span></a>`
+      ? `<a class="btn btn-primary${small ? ' btn-sm' : ''}" href="${esc(p.linkUrl)}"${/^https?:/.test(p.linkUrl) ? ' target="_blank" rel="noopener noreferrer"' : ''}><span>${esc(p.linkLabel || 'Open project')}</span><span class="arr" aria-hidden="true">&rarr;</span></a>`
       : `<span class="nolink${/live/i.test(p.status || '') ? ' live' : ''}"><i></i>${esc(p.status || 'Link coming soon')}</span>`,
     details: p => (p.details && p.details.length) ? `<div class="dt">${p.detailsTitle ? `<h4>${esc(p.detailsTitle)}</h4>` : ''}<ul>${p.details.map(d => `<li>${esc(d)}</li>`).join('')}</ul></div>` : '',
     head: (eyebrow) => `<header class="sec-head"><p class="eyebrow">${eyebrow || 'Side projects'}</p><h2 class="h2">Things I'm building <em>with AI</em></h2></header>`,
@@ -242,6 +244,10 @@ V.push({
 .v7-full .v7-fv{background:var(--text);color:#fff}
 .v7-st.v7-full,.v7-im.v7-full{position:fixed!important;inset:16px;z-index:300;height:auto;max-height:none;aspect-ratio:auto;width:auto;border-radius:20px;box-shadow:0 0 0 100vmax rgba(32,32,32,.6)}
 body.v7-lock{overflow:hidden}
+#fv-back{display:none;position:fixed;left:30px;top:30px;z-index:301;align-items:center;height:44px;padding:0 16px;border-radius:50px;background:#202020;color:#fff;font:600 14px/1 var(--sans);box-shadow:0 8px 20px -10px rgba(0,0,0,.5)}
+#fv-back:active{transform:scale(.97)}
+body.v7-lock #fv-back{display:inline-flex}
+body.v7-lock #home{display:none}
 .v7-ct{position:absolute;left:18px;bottom:16px;z-index:2;background:#fff;border-radius:8px;padding:6px 10px;font:400 11px/1 var(--mono);letter-spacing:.72px}
 .v7-b{min-height:78vh;display:flex;flex-direction:column;justify-content:center;gap:16px;align-items:flex-start;opacity:.28;transition:opacity .5s ease-out}
 .v7-b.on{opacity:1}
@@ -266,6 +272,8 @@ body.v7-lock{overflow:hidden}
     /* the frame's own colour drifts to each picture's average colour, so the edges blend during the change */
     const tone = pics.map((p, j) => { const v = P[j].image ? '' : H.tint(P[j], j); return v; });
     pics.forEach((p, j) => { const im = p.querySelector('img'); if (!im) return; const read = () => { try { const c = document.createElement('canvas'); c.width = c.height = 8; const x = c.getContext('2d'); x.drawImage(im, 0, 0, 8, 8); const d = x.getImageData(0, 0, 8, 8).data; let r = 0, g = 0, b = 0; for (let k = 0; k < d.length; k += 4) { r += d[k]; g += d[k + 1]; b += d[k + 2]; } const n = d.length / 4; tone[j] = `rgb(${r / n | 0},${g / n | 0},${b / n | 0})`; if (p.classList.contains('on')) root.querySelector('.v7-st').style.backgroundColor = tone[j]; } catch (e) {} }; im.complete && im.naturalWidth ? read() : im.addEventListener('load', read); });
+    /* a project that opens its own page: its picture opens it too */
+    [pics, ims].forEach(list => list.forEach((el, j) => { if (P[j].embed || !P[j].linkUrl) return; el.style.cursor = 'pointer'; el.addEventListener('click', () => blocks[j].querySelector('a.btn-primary').click()); }));
     let shown = -1, prevT = 0;
     const set = i => {
       const stEl = root.querySelector('.v7-st');
@@ -291,8 +299,12 @@ body.v7-lock{overflow:hidden}
     const EXP = '<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7V2.5H7M11 2.5h4.5V7M15.5 11v4.5H11M7 15.5H2.5V11"/></svg>', COL = '<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 2.5V7H2.5M15.5 7H11V2.5M11 15.5V11h4.5M2.5 11H7v4.5"/></svg>';
     const st = root.querySelector('.v7-st'), stBtn = st.querySelector('.v7-fv');
     let open = null;
-    const close = () => { if (!open) return; open.classList.remove('v7-full'); { const b0 = open.querySelector('.v7-fv'); b0.innerHTML = EXP; b0.setAttribute('aria-label', 'Full view'); b0.title = 'Full view'; } document.body.classList.remove('v7-lock'); const b = open.querySelector('.v7-fv'); open = null; b.focus({ preventScroll: true }); };
-    const full = box => { close(); open = box; box.classList.add('v7-full'); { const b1 = box.querySelector('.v7-fv'); b1.innerHTML = COL; b1.setAttribute('aria-label', 'Close full view'); b1.title = 'Close full view'; } document.body.classList.add('v7-lock'); };
+    const close = () => { if (!open) return; open.classList.remove('v7-full'); { const b0 = open.querySelector('.v7-fv'); b0.innerHTML = EXP; b0.setAttribute('aria-label', 'Full view'); b0.title = 'Full view'; } document.body.classList.remove('v7-lock'); const b = open.querySelector('.v7-fv'); open = null; b.focus({ preventScroll: true }); if (history.state && history.state.fullView) history.back(); };
+    const full = box => { close(); open = box; box.classList.add('v7-full'); { const b1 = box.querySelector('.v7-fv'); b1.innerHTML = COL; b1.setAttribute('aria-label', 'Close full view'); b1.title = 'Close full view'; } document.body.classList.add('v7-lock'); try { history.pushState({ fullView: 1 }, ''); } catch (e) {} };
+    /* in full view the way back is to this page: the button at the top left and the browser's own Back both collapse the picture */
+    const backBtn = document.getElementById('fv-back');
+    backBtn.addEventListener('click', () => close());
+    addEventListener('popstate', () => close());
     root.querySelectorAll('.v7-fv').forEach(b => b.addEventListener('click', () => { const box = b.parentElement; open === box ? close() : full(box); }));
     const offKey = H.on(document, 'keydown', e => { if (e.key === 'Escape') close(); });
     /* the secondary button opens that game in full view */
