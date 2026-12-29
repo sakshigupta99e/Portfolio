@@ -68,7 +68,7 @@ to{opacity:0;transform:scale(2.6)}
 .media-empty{color:#888;font-size:12px}
 .play{width:52px;height:52px;color:var(--plum);background:#ffffffe6;border-radius:50%;place-items:center;padding-left:3px;transition:transform .3s;display:grid;position:relative}
 @media (hover:hover) and (pointer:fine){.media-poster:hover .play{transform:scale(1.08)}}
-.media-caption{font-family:var(--serif);color:var(--plum-deep);font-size:16px;font-style:italic;font-weight:500}
+.media-caption{font-family:var(--sans);color:var(--plum-deep);font-size:16px;font-weight:400}
 @media (width<=1040px){.hero-grid{grid-template-columns:1fr;gap:48px}
 .media{justify-self:center;margin:0}
 }

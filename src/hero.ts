@@ -18,7 +18,7 @@ export const hero = {
   ctaSecondary: { label: 'Download resume', href: resume },
   photo,
   video: '', // set to the 60-second video file once it exists, e.g. '/hello.mp4'
-  videoCaption: '', // line under the photo; empty = no line
+  videoCaption: 'The human behind the pixels', // line under the photo; empty = no line
   // Clicking the tag cycles through these design tokens and restyles your name.
   // `ink` colours the animated name; a token without it shows a still name styled by `cls` instead.
   tokens: [
