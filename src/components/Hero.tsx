@@ -81,6 +81,14 @@ function Media() {
   )
 }
 
+// "Home" in the header: already on this page, so go to its top instead of reloading
+function toTop(e: React.MouseEvent) {
+  if (e.metaKey || e.ctrlKey || e.shiftKey) return
+  e.preventDefault()
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches
+  window.scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' })
+}
+
 export default function Hero() {
   const h = Q.headline
   const { t, next } = useTokens()
@@ -101,7 +109,7 @@ export default function Hero() {
         <span className="status-pill"><span className="status-dot" />{Q.status}</span>
         <div className="nav-links">
           {Q.nav.map((n) => (
-            <a key={n.label} href={n.href} className="nav-link" {...(n.newTab ? { target: '_blank', rel: 'noopener' } : {})}>{n.label}</a>
+            <a key={n.label} href={n.href} className="nav-link" {...(n.href === '/' ? { 'aria-current': 'page' as const, onClick: toTop } : {})}>{n.label}</a>
           ))}
         </div>
       </motion.nav>

@@ -12,6 +12,7 @@ to{opacity:0;transform:scale(2.6)}
 .nav-links{justify-self:end;gap:33px;font-size:16px;line-height:23.25px;display:flex}
 .nav-link{position:relative}
 .nav-link:after{content:"";transform-origin:100%;background:currentColor;height:1px;transition:transform .35s cubic-bezier(.22,1,.36,1);position:absolute;bottom:-2px;left:0;right:0;transform:scaleX(0)}
+.nav-link[aria-current]:after{transform:scaleX(1)}
 @media (hover:hover) and (pointer:fine){.nav-link:hover:after{transform-origin:0;transform:scaleX(1)}}
 .hero-grid{grid-template-columns:minmax(0,605px) 339px;justify-content:space-between;align-items:start;padding-top:41px;padding-bottom:80px;display:grid}
 .hero-copy{flex-direction:column;align-items:flex-start;display:flex}

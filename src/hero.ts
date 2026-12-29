@@ -2,15 +2,15 @@
 
 import photo from './assets/photo.jpg'
 
-// The PDF in public/. "Resume" opens it in the browser's own viewer; "Download Resume" saves it.
+// The PDF in public/. The hero button "Download Resume" saves it.
 const resume = '/Sakshi-Gupta-Product-Designer-Resume.pdf'
 
 export const hero = {
   name: 'Sakshi Gupta',
   status: 'Open to Design Roles',
   nav: [
+    { label: 'Home', href: '/' },
     { label: 'About', href: '/about/' },
-    { label: 'Resume', href: resume, newTab: true },
   ],
   headline: { line1: 'Designing', line2: 'experiences for', boxed: 'Humans', line3: 'that feel', highlight: 'obvious' },
   sub: 'Over 3.5 yrs of designing, I combine craft, systems thinking & AI to make the experience smooth',
