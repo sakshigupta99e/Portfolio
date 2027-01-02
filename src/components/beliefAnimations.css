@@ -13,8 +13,12 @@
 .qc .bt{position:absolute;left:16px;right:16px;bottom:16px;display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:16px;font-weight:500}.qc .bt span{display:grid;place-items:center;height:44px;border-radius:12px}.qc .bt .no{color:#4c3c43}.qc .bt .ok{background:#f5edf1;color:#713f4e}
 .qc .mid{display:flex;flex-direction:column;justify-content:center;gap:8px;opacity:0}.qc .mid small{font-size:15px;color:#7b6b72}.qc .mid h4{font-size:23px;letter-spacing:-.025em}
 .qc .dot{position:absolute;left:302px;top:284px;width:34px;height:34px;border-radius:50%;background:#4a25311f;box-shadow:inset 0 0 0 1.5px #4a253133;opacity:0}
+/* no frame around it, so the page fades out instead of ending in a flat cut */
+.qc .pg{-webkit-mask-image:linear-gradient(#000 255px,transparent 362px);mask-image:linear-gradient(#000 255px,transparent 362px)}
 /* Belief 02: the terraces (styles from terraces.html) */
 .tc svg{display:block;width:100%;height:100%;font-family:var(--sans)}
+/* each new layer fades in as it drops, since there is no frame for it to come from behind */
+.tc svg{-webkit-mask-image:linear-gradient(transparent 1%,#000 15%);mask-image:linear-gradient(transparent 1%,#000 15%)}
 .tc .h{cursor:grab;touch-action:none;outline:none}
 .tc .h.on{cursor:grabbing}
 .tc .hr{transition:opacity .2s ease}
