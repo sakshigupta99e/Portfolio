@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Descent</title>
+<style>
+html,body{margin:0;height:100%;background:#000;overflow:hidden;-webkit-tap-highlight-color:transparent}
+/* the whole upright film is always shown; its sides melt into the black around it */
+video{display:block;margin:auto;height:100%;max-width:100%;aspect-ratio:9/16;object-fit:contain;cursor:pointer}
+@media (min-aspect-ratio:10/16){video{-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}}
+button{position:fixed;right:14px;bottom:14px;width:44px;height:44px;display:grid;place-items:center;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;cursor:pointer;touch-action:manipulation;transition:transform .16s cubic-bezier(.23,1,.32,1),background-color .18s ease}
+button:active{transform:scale(.97)}
+button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@media (hover:hover) and (pointer:fine){button:hover{background:rgba(255,255,255,.28)}}
+.play{display:none}.still .play{display:block}.still .pause{display:none}
+</style>
+</head>
+<body>
+<video src="descent.mp4" poster="descent.webp" muted loop playsinline preload="auto" aria-label="Descent, a 22-second silent film: a fingerprint, a strand of DNA, a yin and yang, and a spiral galaxy, each drawn in light"></video>
+<button type="button"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path class="pause" d="M3.500 2h3v12h-3zM9.500 2h3v12h-3z"/><path class="play" d="M4 1.800 14 8 4 14.200z"/></svg></button>
+<script>
+const v = document.querySelector('video'), b = document.querySelector('button')
+const show = () => { document.body.classList.toggle('still', v.paused); b.setAttribute('aria-label', v.paused ? 'Play the film' : 'Pause the film') }
+const flip = () => { v.paused ? v.play().catch(show) : v.pause() }
+v.addEventListener('play', show); v.addEventListener('pause', show)
+b.addEventListener('click', flip); v.addEventListener('click', flip)
+/* starts by itself, except for people who ask for reduced motion */
+if (!matchMedia('(prefers-reduced-motion:reduce)').matches) v.play().catch(show)
+show()
+/* Escape closes the full view, which belongs to the page around this one */
+addEventListener('keydown', e => { if (e.key === 'Escape') parent.postMessage('close-full-view', '*') })
+</script>
+</body>
+</html>

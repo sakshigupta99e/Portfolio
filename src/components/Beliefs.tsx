@@ -1,7 +1,10 @@
 import { motion } from 'framer-motion'
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { beliefs, type Belief } from '../beliefs'
+import { startQuietCard } from './quiet-card.js'
+import { startTerraces } from './terraces.js'
 import './beliefs.css'
+import './beliefAnimations.css'
 
 const ease = [0.22, 1, 0.36, 1] as const
 const isVideo = (s: string) => /\.(mp4|webm|mov)(\?|$)/i.test(s)
@@ -22,8 +25,22 @@ function useReducedMotion() {
   return still
 }
 
+/* The drawn animations. Each start function returns its own clean-up. */
+const drawn: Record<string, { cls: string; role: string; start: (el: HTMLElement) => () => void }> = {
+  'quiet-card': { cls: 'qc', role: 'img', start: startQuietCard },
+  terraces: { cls: 'tc', role: 'group', start: startTerraces },
+}
+
+function Drawn({ name, alt }: { name: string; alt: string }) {
+  const el = useRef<HTMLDivElement>(null)
+  const { cls, role, start } = drawn[name]
+  useEffect(() => start(el.current!), [start])
+  return <div ref={el} className={cls} role={role} aria-label={alt} />
+}
+
 function Media({ m }: { m: Belief['media'] }) {
   const still = useReducedMotion()
+  if (drawn[m.src]) return <Drawn name={m.src} alt={m.alt} />
   if (isVideo(m.src) && !still) {
     return <video src={m.src} poster={m.poster} autoPlay muted loop playsInline aria-label={m.alt} />
   }

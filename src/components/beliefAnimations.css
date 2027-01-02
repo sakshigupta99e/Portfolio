@@ -1,0 +1,31 @@
+/* Belief 01: the quiet card (styles from quiet-card.html) */
+.qc .fit{position:relative;height:100%;overflow:hidden;background:#fff}
+.qc .root{position:absolute;left:0;top:0;width:800px;height:450px;transform-origin:0 0;color:#2b1c23;font:400 16px/1.45 Inter,system-ui,sans-serif;text-align:left;overflow:hidden}
+.qc .root *{margin:0;letter-spacing:inherit}
+.qc .root svg{width:auto;background:none;flex:none}
+.qc .pg{isolation:isolate;position:absolute;left:120px;top:44px;width:560px;height:420px;border:1px solid #ebe4e8;border-radius:16px 16px 0 0;overflow:hidden;background:#fff}
+.qc .pg .bar{position:relative;z-index:1;display:flex;align-items:center;gap:9px;height:46px;padding:0 30px;background:#fff;font-size:15px}.qc .pg .bar i{width:13px;height:13px;border-radius:50%;background:#824f5e}.qc .pg .bar b{font-weight:600;letter-spacing:-.01em}
+.qc .sc{position:absolute;left:30px;top:58px;width:500px}.qc .sk,.qc .ld{position:absolute;left:0;top:0;width:500px}.qc .sk s{position:absolute;border-radius:7px;background:#f4eff2}.qc .ld{opacity:0}
+.qc .ld h3{font-size:30px;line-height:1.1;font-weight:600;letter-spacing:-.03em}.qc .ld small{display:block;margin-top:9px;font-size:15px;color:#7b6b72}.qc .ld .im{margin:16px 0 20px;height:190px;border-radius:10px;overflow:hidden}.qc .root .ld .im svg{width:100%;height:100%}.qc .ld p{margin-bottom:14px;font-size:16px;line-height:1.55;color:#4c3c43}
+.qc .card{position:absolute;left:235px;top:112px;width:330px;height:226px;border-radius:22px;background:#fff;box-shadow:0 0 0 1px #4a25310f,0 1px 2px #4a25310d,0 8px 20px -6px #4a253114,0 28px 56px -20px #4a25312e}
+.qc .f{position:absolute;inset:0;padding:26px 24px 20px;text-align:center}.qc .ic{display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:#f8f1f4;flex:none}.qc .f .ic{margin:0 auto 13px}
+.qc .f h4{font-size:19px;line-height:1.28;font-weight:600;letter-spacing:-.02em}.qc .f p{margin-top:5px;font-size:15px;color:#75666c}
+.qc .bt{position:absolute;left:16px;right:16px;bottom:16px;display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:16px;font-weight:500}.qc .bt span{display:grid;place-items:center;height:44px;border-radius:12px}.qc .bt .no{color:#4c3c43}.qc .bt .ok{background:#f5edf1;color:#713f4e}
+.qc .mid{display:flex;flex-direction:column;justify-content:center;gap:8px;opacity:0}.qc .mid small{font-size:15px;color:#7b6b72}.qc .mid h4{font-size:23px;letter-spacing:-.025em}
+.qc .dot{position:absolute;left:302px;top:284px;width:34px;height:34px;border-radius:50%;background:#4a25311f;box-shadow:inset 0 0 0 1.5px #4a253133;opacity:0}
+/* no frame around it, so the page fades out instead of ending in a flat cut */
+.qc .pg{-webkit-mask-image:linear-gradient(#000 255px,transparent 362px);mask-image:linear-gradient(#000 255px,transparent 362px)}
+/* Belief 02: the terraces (styles from terraces.html) */
+.tc svg{display:block;width:100%;height:100%;font-family:var(--sans)}
+/* each new layer fades in as it drops, since there is no frame for it to come from behind */
+.tc svg{-webkit-mask-image:linear-gradient(transparent 1%,#000 15%);mask-image:linear-gradient(transparent 1%,#000 15%)}
+.tc .h{cursor:grab;touch-action:none;outline:none}
+.tc .h.on{cursor:grabbing}
+.tc .hr{transition:opacity .2s ease}
+.tc .h:focus-visible .hr,.tc .h.on .hr{opacity:1}
+@media (hover:hover) and (pointer:fine){.tc .h:hover .hr{opacity:1}}
+.tc,.qc{position:absolute;inset:0}
+@media (max-width:640px){
+.tc text{font-size:23px}
+.tc text.y{font-size:20px}
+}
