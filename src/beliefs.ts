@@ -21,12 +21,12 @@ export const beliefs = {
   items: [
     {
       num: '01',
-      title: ['*Find* the problem', '*Behind* the problem.'],
+      title: ['*Find the problem*', '*Behind the problem.*'],
       media: { src: 'quiet-card', ar: '800 / 450', bg: '#fff', alt: 'A notification request is turned down. It is recorded as “Not interested”. What they meant was “You asked before I’d seen anything.”' },
     },
     {
       num: '02',
-      title: ['Design the *infrastructure.*', '*The screens sit on top.*'],
+      title: ['*Design the infrastructure.*', '*The screens sit on top.*'],
       flip: true,
       media: { src: 'terraces', ar: '800 / 450', bg: '#fff', alt: 'Layers for each year settle on a base of colour, type, space and components. Move a point on the base and every layer above follows.' },
     },
