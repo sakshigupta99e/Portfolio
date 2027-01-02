@@ -1,12 +1,9 @@
 // "Three beliefs" content. Swap the animations here.
 //   src:    the file to show. .gif, .png, .jpg, .webp show as an image; .mp4 or .webm play as a looping silent video.
+//            'quiet-card' and 'terraces' are the two drawn animations in src/components.
 //   poster: still image shown before a video starts, and to people who turn off motion. Optional.
 //   ar:     the slot's shape (width / height). Keep it, or match your new file.
 //   bg:     colour behind the file.
-import belief1 from './assets/beliefs/belief-1.mp4'
-import belief1Poster from './assets/beliefs/belief-1.jpg'
-import belief2 from './assets/beliefs/belief-2.mp4'
-import belief2Poster from './assets/beliefs/belief-2.jpg'
 import belief3 from './assets/beliefs/belief-3.mp4'
 import belief3Poster from './assets/beliefs/belief-3.jpg'
 
@@ -25,13 +22,13 @@ export const beliefs = {
     {
       num: '01',
       title: ['*Find* the problem', '*Behind* the problem.'],
-      media: { src: belief1, poster: belief1Poster, ar: '1600 / 800', bg: '#f9f9f9', alt: 'From ambiguity to clarity: messy signals are organised into one root problem.' },
+      media: { src: 'quiet-card', ar: '800 / 450', bg: '#fff', alt: 'A notification request is turned down. It is recorded as “Not interested”. What they meant was “You asked before I’d seen anything.”' },
     },
     {
       num: '02',
       title: ['Design the *infrastructure.*', '*The screens sit on top.*'],
       flip: true,
-      media: { src: belief2, poster: belief2Poster, ar: '1200 / 676', bg: '#f9f6f9', alt: 'Great design is built on strong foundations: an architecture diagram beside the finished interface.' },
+      media: { src: 'terraces', ar: '800 / 450', bg: '#fff', alt: 'Layers for each year settle on a base of colour, type, space and components. Move a point on the base and every layer above follows.' },
     },
     {
       num: '03',

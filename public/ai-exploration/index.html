@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#ffffff">
 <title>AI Exploration · Sakshi</title>
-<meta name="claude:search" content="A portfolio section of personal AI side projects. The picture on the left stays in place and changes as you scroll down the projects on the right; the two pond games can be played right in the picture, each with its name, tags, description, what it does and a link or a coming-soon note. Clean white styling with Inter, an italic serif accent and a plum highlight.">
+<meta name="claude:search" content="A portfolio section of personal AI side projects. The picture on the left stays in place and changes as you scroll down the projects on the right; the two pond games and a short film play right in the picture, each with its name, tags, description, what it does and a link or a coming-soon note. Clean white styling with Inter, an italic serif accent and a plum highlight.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,600&family=Libre+Baskerville:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
@@ -13,7 +13,7 @@
 <script>
 /* =====================================================================
    PROJECTS: the only place to edit. Every version is built from this list.
-   Optional fields: tags, year, status, detailsTitle, details, image,
+   Optional fields: playLabel, fit, tags, year, status, detailsTitle, details, image,
    linkUrl. With no linkUrl a project shows its status (or "Link coming
    soon") in place of a button.
    ===================================================================== */
@@ -61,6 +61,23 @@ window.PROJECTS = [
     imageAlt: "A watercolour pond with frogs on lily pads, ringed by trees",
     linkUrl: "",
     linkLabel: "Visit the pond"
+  },
+  {
+    id: "descent",
+    name: "Descent",
+    tags: ["AI", "Claude", "Video"],
+    year: "",
+    status: "",
+    description: "A short film about the essence of life, made with Claude. It starts with a human, goes down to the DNA we are made of and the good and evil inside it, then lets it all merge with the energy of the universe.",
+    detailsTitle: "Four scenes",
+    details: ["The Human: a fingerprint", "The Code Within: a strand of DNA", "Good & Evil Within: a turning yin and yang", "Merges with Universe: a spiral galaxy"],
+    image: "descent.webp",
+    fit: "contain",
+    embed: "descent.html",
+    imageAlt: "A glowing red fingerprint on black, made of thousands of fine strokes",
+    linkUrl: "",
+    linkLabel: "",
+    playLabel: "Watch in full view"
   },
   {
     id: "trip-spender",
@@ -158,6 +175,7 @@ img{display:block;max-width:100%}
 .ph b{font:400 italic clamp(40px,8vw,96px)/1 var(--serif);color:rgba(32,32,32,.42);letter-spacing:-2px}
 .ph small{position:absolute;left:14px;bottom:12px;font:400 10px/1 var(--mono);letter-spacing:.72px;text-transform:uppercase;color:rgba(32,32,32,.5)}
 .fill{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fill.whole{object-fit:contain;background:#000}
 .rv{opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
 .rv.in{opacity:1;transform:none}
 .empty{padding:48px 0;color:var(--muted);font-size:15px}
@@ -184,7 +202,7 @@ window.H = (function(){
     tags: p => (p.tags && p.tags.length) ? `<ul class="tg">${p.tags.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : '',
     meta: p => (p.tags && p.tags.length) || p.year ? `<div class="meta">${H.tags(p)}${p.year ? `<span class="yr">${esc(p.year)}</span>` : ''}</div>` : '',
     media: (p, i, cls) => p.image
-      ? `<img class="${cls || 'fill'}" src="${esc(p.image)}" alt="${esc(p.imageAlt || p.name)}" loading="lazy">`
+      ? `<img class="${cls || 'fill'}${p.fit === 'contain' ? ' whole' : ''}" src="${esc(p.image)}" alt="${esc(p.imageAlt || p.name)}" loading="lazy">`
       : `<div class="ph ${cls || 'fill'}" role="img" aria-label="${esc(p.imageAlt || p.name)}" style="--tint:${H.tint(p, i)}"><b>${initial(p)}</b><small>${esc(p.status || 'Image to come')}</small></div>`,
     cta: (p, small) => p.linkUrl
       ? `<a class="btn btn-primary${small ? ' btn-sm' : ''}" href="${esc(p.linkUrl)}"${/^https?:/.test(p.linkUrl) ? ' target="_blank" rel="noopener noreferrer"' : ''}><span>${esc(p.linkLabel || 'Open project')}</span><span class="arr" aria-hidden="true">&rarr;</span></a>`
@@ -265,9 +283,11 @@ body.v7-lock #home{display:none}
 .v7-b h3{font-weight:600;font-size:40px;line-height:1.05;letter-spacing:-2px}
 .v7-b .desc{font-size:17px}
 .v7-im{display:none;position:relative;width:100%;aspect-ratio:16/10;border-radius:18px;overflow:hidden}
+/* an upright film keeps its shape on phones instead of being cut to a wide picture */
+.v7-tall{aspect-ratio:9/16;max-height:min(80svh,680px);background:#000}
 @media (width<=900px){.v7{grid-template-columns:1fr}.v7-st{display:none}.v7-b{min-height:0;opacity:1;padding-bottom:64px}.v7-b:last-child{min-height:0;padding-top:0}.v7-im{display:block}.v7-b h3{font-size:30px;letter-spacing:-1.4px}}`,
   html: P => `${H.head()}<div class="v7"><div class="v7-st">${P.map((p, i) => `<div aria-hidden="true">${H.media(p, i)}</div>`).join('')}<button class="v7-fv" type="button" aria-label="Full view" title="Full view" hidden><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7V2.5H7M11 2.5h4.5V7M15.5 11v4.5H11M7 15.5H2.5V11"/></svg></button></div>
-<div>${P.map((p, i) => `<article class="v7-b"><div class="v7-im">${H.media(p, i)}${p.embed ? '<button class="v7-fv" type="button" aria-label="Full view" title="Full view"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7V2.5H7M11 2.5h4.5V7M15.5 11v4.5H11M7 15.5H2.5V11"/></svg></button>' : ''}</div><div class="v7-top${(p.tags && p.tags.length) ? '' : ' v7-top-soon'}"><h3>${H.esc(p.name)}</h3>${(p.tags && p.tags.length) ? H.tags(p) : (p.status && !p.linkUrl && !p.embed ? `<span class="v7-soon">${H.esc(p.status)}</span>` : '')}</div>${p.year ? `<span class="yr">${H.esc(p.year)}</span>` : ''}${p.description ? `<p class="desc">${H.esc(p.description)}</p>` : ''}${H.details(p)}${p.embed && !p.linkUrl ? `<button class="btn btn-sec v7-play" type="button" data-j="${i}">Play in picture</button>` : (!(p.tags && p.tags.length) && p.status && !p.linkUrl ? '' : H.cta(p))}</article>`).join('')}</div></div>`,
+<div>${P.map((p, i) => `<article class="v7-b"><div class="v7-im${p.fit === 'contain' ? ' v7-tall' : ''}">${H.media(p, i)}${p.embed ? '<button class="v7-fv" type="button" aria-label="Full view" title="Full view"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7V2.5H7M11 2.5h4.5V7M15.5 11v4.5H11M7 15.5H2.5V11"/></svg></button>' : ''}</div><div class="v7-top${(p.tags && p.tags.length) ? '' : ' v7-top-soon'}"><h3>${H.esc(p.name)}</h3>${(p.tags && p.tags.length) ? H.tags(p) : (p.status && !p.linkUrl && !p.embed ? `<span class="v7-soon">${H.esc(p.status)}</span>` : '')}</div>${p.year ? `<span class="yr">${H.esc(p.year)}</span>` : ''}${p.description ? `<p class="desc">${H.esc(p.description)}</p>` : ''}${H.details(p)}${p.embed && !p.linkUrl ? `<button class="btn btn-sec v7-play" type="button" data-j="${i}">${H.esc(p.playLabel || 'Play in picture')}</button>` : (!(p.tags && p.tags.length) && p.status && !p.linkUrl ? '' : H.cta(p))}</article>`).join('')}</div></div>`,
   init(root, P) {
     const pics = [...root.querySelectorAll('.v7-st>div')], blocks = [...root.querySelectorAll('.v7-b')], ims = [...root.querySelectorAll('.v7-im')];
     const mob = matchMedia('(max-width:900px)');
@@ -312,6 +332,7 @@ body.v7-lock #home{display:none}
     addEventListener('popstate', () => close());
     root.querySelectorAll('.v7-fv').forEach(b => b.addEventListener('click', () => { const box = b.parentElement; open === box ? close() : full(box); }));
     const offKey = H.on(document, 'keydown', e => { if (e.key === 'Escape') close(); });
+    addEventListener('message', e => { if (e.data === 'close-full-view' && open && [...open.querySelectorAll('.v7-live')].some(f => f.contentWindow === e.source)) close(); });
     /* the secondary button opens that game in full view */
     root.querySelectorAll('.v7-play').forEach(b => b.addEventListener('click', () => {
       const j = +b.dataset.j;
