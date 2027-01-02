@@ -21,7 +21,7 @@
 .tc .h:focus-visible .hr,.tc .h.on .hr{opacity:1}
 @media (hover:hover) and (pointer:fine){.tc .h:hover .hr{opacity:1}}
 .tc,.qc{position:absolute;inset:0}
-@media (max-width:640px){.bf-media:has(.qc){aspect-ratio:520/400}
+@media (max-width:640px){.bf-media:has(.qc){aspect-ratio:600/420;border-radius:3.5% / 5%}
 .tc text{font-size:27px}
 .tc text.y{font-size:20px}
 }

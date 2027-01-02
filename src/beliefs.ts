@@ -33,7 +33,7 @@ export const beliefs = {
     {
       num: '03',
       title: ['*AI as the accelerator*', '*Human as the steering wheel*'],
-      media: { src: belief3, poster: belief3Poster, ar: '573 / 363', bg: '#f6f3f7', alt: 'You ask, AI amplifies, you decide.' },
+      media: { src: belief3, poster: belief3Poster, ar: '800 / 450', bg: '#fff', alt: 'You ask, AI amplifies, you decide.' },
     },
   ] as Belief[],
 }

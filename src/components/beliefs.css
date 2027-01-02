@@ -18,6 +18,9 @@
 .bf-title strong{font-weight:600}
 .bf-line{display:block}
 .bf-media{position:relative;width:100%;aspect-ratio:var(--ar);background:var(--bg,#f9f9f8);overflow:hidden;justify-self:end}
+/* the same rounded outline on all three; the terraces (.tc) draw their own, at the same size */
+.bf-media:not(:has(.tc)){border-radius:3.5% / 6.222%}
+.bf-media:not(:has(.tc)):after{content:"";position:absolute;inset:0;border:1.2px solid #e4dade;border-radius:inherit;pointer-events:none}
 .bf-row.flip .bf-media{justify-self:start}
 .bf-media img,.bf-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
 @media (max-width:900px){

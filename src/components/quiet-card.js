@@ -22,8 +22,8 @@ const V=[
   const p=press(t,2.75);no.style.transform=`scale(${1-.04*p})`;no.style.background=p>.02?`rgba(130,79,94,${.1*p})`:'';sty(d,fadeIn(t,1.9,.3)*(1-fadeIn(t,3,.25)),mix(60,24,seg(t,1.9,2.6)),mix(36,0,seg(t,1.9,2.6)),1-.16*p,null);
   const x=seg(t,3.15,3.5,lin),y=seg(t,3.35,3.75,lin),z=seg(t,5.2,5.6,lin),w=seg(t,5.45,5.95,lin);sty(a,1-x,0,0,1,3*x);sty(b,y*(1-z),0,5*(1-spring(t,3.35)),1,3*Math.max(1-y,z));sty(c,w,0,5*(1-spring(t,5.45)),1,3*(1-w))}}]
 ];
-const make=(el,i)=>{el.innerHTML=`<div class="fit"><div class="root" aria-hidden="true">${V[i][2]()}</div></div>`;const root=el.querySelector('.root'),f=V[i][3](s=>[...root.querySelectorAll(s)]),fit=()=>{const w=el.clientWidth||800,near=w<480,k=w/(near?520:800);/* phones: closer in on the card, so its words stay readable */
-  root.style.scale=k;root.style.left=near?-140*k+'px':'0';root.style.top=near?-30*k+'px':'0'},ro=new ResizeObserver(fit);ro.observe(el);fit();
+const make=(el,i)=>{el.innerHTML=`<div class="fit"><div class="root" aria-hidden="true">${V[i][2]()}</div></div>`;const root=el.querySelector('.root'),f=V[i][3](s=>[...root.querySelectorAll(s)]),fit=()=>{const w=el.clientWidth||800,near=w<480,k=w/(near?600:800);/* phones: closer in on the card, so its words stay readable */
+  root.style.scale=k;root.style.left=near?-100*k+'px':'0';root.style.top=near?-30*k+'px':'0'},ro=new ResizeObserver(fit);ro.observe(el);fit();
  const draw=t=>{f(t);root.style.opacity=Math.min(seg(t,0,.4,lin),1-seg(t,T-.6,T,lin))};
  return{draw,stop:()=>ro.disconnect()}};
 export function startQuietCard(stage){
