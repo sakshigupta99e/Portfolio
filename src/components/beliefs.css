@@ -6,10 +6,10 @@
 .bf-heading{margin:0;font-weight:600;font-size:49px;line-height:52.92px;letter-spacing:-2.695px}
 .bf-heading em{font-family:var(--serif);font-weight:400;font-style:italic;letter-spacing:-2px}
 .bf-list{list-style:none;margin:121px 0 0;padding:0}
-.bf-row{display:grid;grid-template-columns:minmax(0,409fr) minmax(0,691fr);align-items:center;gap:20px;padding-bottom:60px}
+/* --frame: every animation frame has this width, so the three are the same size */
+.bf-row{--frame:53.3%;display:grid;grid-template-columns:minmax(0,1fr) var(--frame);align-items:center;gap:16px;padding-bottom:60px}
 .bf-row + .bf-row{border-top:1px solid #d4d4d4;padding-top:58px}
-.bf-row.flip{grid-template-columns:minmax(0,597fr) minmax(0,410fr);gap:113px;padding-bottom:69px}
-.bf-row.flip + .bf-row{grid-template-columns:minmax(0,527fr) minmax(0,573fr)}
+.bf-row.flip{grid-template-columns:var(--frame) minmax(0,1fr);gap:clamp(40px,8.8vw,113px);padding-bottom:69px}
 .bf-row:not(:first-child).flip{padding-top:69px}
 .bf-row:last-child{padding-bottom:0}
 .bf-row.flip .bf-text{order:2}
@@ -24,7 +24,7 @@
 .bf-row.flip .bf-media{justify-self:start}
 .bf-media img,.bf-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
 @media (max-width:900px){
-  .bf-row,.bf-row.flip,.bf-row.flip + .bf-row{grid-template-columns:minmax(0,1fr);gap:24px;padding-bottom:48px}
+  .bf-row,.bf-row.flip{grid-template-columns:minmax(0,1fr);gap:24px;padding-bottom:48px}
   .bf-row + .bf-row,.bf-row:not(:first-child).flip{padding-top:40px}
   .bf-row.flip .bf-text{order:0}
   .bf-media,.bf-row.flip .bf-media{justify-self:stretch}
