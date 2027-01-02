@@ -22,7 +22,7 @@
 .bf-media:not(:has(.tc)){border-radius:3.5% / 6.222%}
 .bf-media:not(:has(.tc)):after{content:"";position:absolute;inset:0;border:1.2px solid #e4dade;border-radius:inherit;pointer-events:none}
 .bf-row.flip .bf-media{justify-self:start}
-.bf-media img,.bf-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
+.bf-media img,.bf-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block;transform:translateY(1%) scale(1.12)} /* fills its frame as much as 01 and 02 do */
 @media (max-width:900px){
   .bf-row,.bf-row.flip{grid-template-columns:minmax(0,1fr);gap:24px;padding-bottom:48px}
   .bf-row + .bf-row,.bf-row:not(:first-child).flip{padding-top:40px}
